@@ -1,0 +1,2438 @@
+[
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 46.70000000298023,
+        "heapBefore": 2977115,
+        "heapAfter": 5832266
+      },
+      {
+        "name": "identify",
+        "ms": 53.599999994039536,
+        "heapBefore": 5832978,
+        "heapAfter": 5910169
+      },
+      {
+        "name": "compare",
+        "ms": 1.4000000059604645,
+        "heapBefore": 5910461,
+        "heapAfter": 5917306
+      },
+      {
+        "name": "checkout",
+        "ms": 1.5,
+        "heapBefore": 5917598,
+        "heapAfter": 5925523
+      },
+      {
+        "name": "approve",
+        "ms": 6.799999997019768,
+        "heapBefore": 6000859,
+        "heapAfter": 6017451
+      },
+      {
+        "name": "receipt",
+        "ms": 0.7999999970197678,
+        "heapBefore": 6017939,
+        "heapAfter": 6027328
+      }
+    ],
+    "delay": 59.5,
+    "clickToReceipt": 171.79999999701977,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "745969b5-b137-4b74-b7a4-519edee0cd2a",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 5.543458999999984,
+          "before": {
+            "rss": 93011968,
+            "heapUsed": 14018544,
+            "external": 5032228
+          },
+          "after": {
+            "rss": 95141888,
+            "heapUsed": 14049192,
+            "external": 6032228
+          },
+          "sampledPeakRSS": 95141888
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 36.02300000000014,
+          "before": {
+            "rss": 95141888,
+            "heapUsed": 14051944,
+            "external": 6032228
+          },
+          "after": {
+            "rss": 109608960,
+            "heapUsed": 18640000,
+            "external": 6506877
+          },
+          "sampledPeakRSS": 109608960
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 2.9485830000000988,
+          "before": {
+            "rss": 109608960,
+            "heapUsed": 18644056,
+            "external": 6506877
+          },
+          "after": {
+            "rss": 110182400,
+            "heapUsed": 10558208,
+            "external": 5038949
+          },
+          "sampledPeakRSS": 110182400
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 2.2207919999998467,
+          "before": {
+            "rss": 110182400,
+            "heapUsed": 10640648,
+            "external": 5038949
+          },
+          "after": {
+            "rss": 110247936,
+            "heapUsed": 10974440,
+            "external": 5835719
+          },
+          "sampledPeakRSS": 110247936
+        },
+        {
+          "name": "identify",
+          "ms": 49.398750000000064,
+          "before": {
+            "rss": 92798976,
+            "heapUsed": 13938488,
+            "external": 4990922
+          },
+          "after": {
+            "rss": 110280704,
+            "heapUsed": 10991928,
+            "external": 5835719
+          },
+          "sampledPeakRSS": 110280704
+        },
+        {
+          "name": "compare",
+          "ms": 0.6165000000000873,
+          "before": {
+            "rss": 110297088,
+            "heapUsed": 11076336,
+            "external": 5835721
+          },
+          "after": {
+            "rss": 110346240,
+            "heapUsed": 11105576,
+            "external": 5835721
+          },
+          "sampledPeakRSS": 110346240
+        },
+        {
+          "name": "checkout",
+          "ms": 0.5134170000001177,
+          "before": {
+            "rss": 110395392,
+            "heapUsed": 11184240,
+            "external": 5835723
+          },
+          "after": {
+            "rss": 110411776,
+            "heapUsed": 11203464,
+            "external": 5835723
+          },
+          "sampledPeakRSS": 110411776
+        },
+        {
+          "name": "approve",
+          "ms": 0.5213329999999132,
+          "before": {
+            "rss": 110477312,
+            "heapUsed": 11281072,
+            "external": 5835725
+          },
+          "after": {
+            "rss": 110526464,
+            "heapUsed": 11299528,
+            "external": 5835725
+          },
+          "sampledPeakRSS": 110526464
+        },
+        {
+          "name": "receipt",
+          "ms": 0.15908300000000963,
+          "before": {
+            "rss": 110526464,
+            "heapUsed": 11332160,
+            "external": 5835727
+          },
+          "after": {
+            "rss": 110542848,
+            "heapUsed": 11344552,
+            "external": 5835727
+          },
+          "sampledPeakRSS": 110542848
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 2.1678329999999733
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 31.80000001192093,
+        "heapBefore": 6131441,
+        "heapAfter": 7483025
+      },
+      {
+        "name": "identify",
+        "ms": 33.29999999701977,
+        "heapBefore": 7483381,
+        "heapAfter": 7549233
+      },
+      {
+        "name": "compare",
+        "ms": 1,
+        "heapBefore": 7549525,
+        "heapAfter": 7556390
+      },
+      {
+        "name": "checkout",
+        "ms": 0.8999999910593033,
+        "heapBefore": 7556902,
+        "heapAfter": 7571615
+      },
+      {
+        "name": "approve",
+        "ms": 16.100000008940697,
+        "heapBefore": 7620775,
+        "heapAfter": 7635211
+      },
+      {
+        "name": "receipt",
+        "ms": 0.8999999910593033,
+        "heapBefore": 7635503,
+        "heapAfter": 7643476
+      }
+    ],
+    "delay": 49.400000005960464,
+    "clickToReceipt": 133.59999999403954,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "b1a77628-364f-4acc-a6c9-fee4d1602525",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 2.6420419999999467,
+          "before": {
+            "rss": 110542848,
+            "heapUsed": 11537984,
+            "external": 5931420
+          },
+          "after": {
+            "rss": 110641152,
+            "heapUsed": 11554928,
+            "external": 6931420
+          },
+          "sampledPeakRSS": 110641152
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 24.39279099999999,
+          "before": {
+            "rss": 110641152,
+            "heapUsed": 11556472,
+            "external": 6931420
+          },
+          "after": {
+            "rss": 111099904,
+            "heapUsed": 19093536,
+            "external": 7642392
+          },
+          "sampledPeakRSS": 111099904
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 1.695084000000179,
+          "before": {
+            "rss": 111099904,
+            "heapUsed": 19096144,
+            "external": 7642392
+          },
+          "after": {
+            "rss": 111951872,
+            "heapUsed": 11396976,
+            "external": 7674500
+          },
+          "sampledPeakRSS": 111951872
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 2.189000000000078,
+          "before": {
+            "rss": 111951872,
+            "heapUsed": 11461416,
+            "external": 7674500
+          },
+          "after": {
+            "rss": 112066560,
+            "heapUsed": 11806376,
+            "external": 8471270
+          },
+          "sampledPeakRSS": 112066560
+        },
+        {
+          "name": "identify",
+          "ms": 31.976917000000185,
+          "before": {
+            "rss": 110542848,
+            "heapUsed": 11494792,
+            "external": 5890154
+          },
+          "after": {
+            "rss": 112066560,
+            "heapUsed": 11812992,
+            "external": 8471270
+          },
+          "sampledPeakRSS": 112066560
+        },
+        {
+          "name": "compare",
+          "ms": 0.3581669999998667,
+          "before": {
+            "rss": 112066560,
+            "heapUsed": 11842000,
+            "external": 8471272
+          },
+          "after": {
+            "rss": 112066560,
+            "heapUsed": 11851096,
+            "external": 8471272
+          },
+          "sampledPeakRSS": 112066560
+        },
+        {
+          "name": "checkout",
+          "ms": 0.2557919999999285,
+          "before": {
+            "rss": 112082944,
+            "heapUsed": 11907864,
+            "external": 8471274
+          },
+          "after": {
+            "rss": 112082944,
+            "heapUsed": 11928400,
+            "external": 8471274
+          },
+          "sampledPeakRSS": 112082944
+        },
+        {
+          "name": "approve",
+          "ms": 0.9310839999998279,
+          "before": {
+            "rss": 112132096,
+            "heapUsed": 11990792,
+            "external": 8471276
+          },
+          "after": {
+            "rss": 112132096,
+            "heapUsed": 12004672,
+            "external": 8471276
+          },
+          "sampledPeakRSS": 112132096
+        },
+        {
+          "name": "receipt",
+          "ms": 0.18116600000007566,
+          "before": {
+            "rss": 112132096,
+            "heapUsed": 12035896,
+            "external": 8471278
+          },
+          "after": {
+            "rss": 112132096,
+            "heapUsed": 12045296,
+            "external": 8471278
+          },
+          "sampledPeakRSS": 112132096
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 2.1722500000000764
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 32.80000001192093,
+        "heapBefore": 7718635,
+        "heapAfter": 8885891
+      },
+      {
+        "name": "identify",
+        "ms": 27.69999998807907,
+        "heapBefore": 8886247,
+        "heapAfter": 8947275
+      },
+      {
+        "name": "compare",
+        "ms": 1.4000000059604645,
+        "heapBefore": 8947567,
+        "heapAfter": 8954442
+      },
+      {
+        "name": "checkout",
+        "ms": 0.7999999970197678,
+        "heapBefore": 8954734,
+        "heapAfter": 8962034
+      },
+      {
+        "name": "approve",
+        "ms": 16.100000008940697,
+        "heapBefore": 9007006,
+        "heapAfter": 9021454
+      },
+      {
+        "name": "receipt",
+        "ms": 1.2000000029802322,
+        "heapBefore": 9021746,
+        "heapAfter": 9029733
+      }
+    ],
+    "delay": 36.8999999910593,
+    "clickToReceipt": 117.1000000089407,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "5f5ecca4-92cd-4cf6-b721-d79beb11aa08",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 2.942249999999831,
+          "before": {
+            "rss": 112132096,
+            "heapUsed": 12282800,
+            "external": 8566971
+          },
+          "after": {
+            "rss": 112148480,
+            "heapUsed": 12298888,
+            "external": 9566971
+          },
+          "sampledPeakRSS": 112148480
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 18.513125000000173,
+          "before": {
+            "rss": 112148480,
+            "heapUsed": 12300496,
+            "external": 9566971
+          },
+          "after": {
+            "rss": 114376704,
+            "heapUsed": 14577144,
+            "external": 10252139
+          },
+          "sampledPeakRSS": 114376704
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 1.7677920000000995,
+          "before": {
+            "rss": 114376704,
+            "heapUsed": 14578648,
+            "external": 10252139
+          },
+          "after": {
+            "rss": 115408896,
+            "heapUsed": 14600816,
+            "external": 10291997
+          },
+          "sampledPeakRSS": 115408896
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 1.9452499999999873,
+          "before": {
+            "rss": 115408896,
+            "heapUsed": 14658336,
+            "external": 10291997
+          },
+          "after": {
+            "rss": 115408896,
+            "heapUsed": 14928904,
+            "external": 11088767
+          },
+          "sampledPeakRSS": 115408896
+        },
+        {
+          "name": "identify",
+          "ms": 26.329167000000098,
+          "before": {
+            "rss": 112132096,
+            "heapUsed": 12245712,
+            "external": 8525705
+          },
+          "after": {
+            "rss": 115408896,
+            "heapUsed": 14935272,
+            "external": 11088767
+          },
+          "sampledPeakRSS": 115408896
+        },
+        {
+          "name": "compare",
+          "ms": 0.6422910000001139,
+          "before": {
+            "rss": 115408896,
+            "heapUsed": 14964224,
+            "external": 11088769
+          },
+          "after": {
+            "rss": 115408896,
+            "heapUsed": 14983832,
+            "external": 11088769
+          },
+          "sampledPeakRSS": 115408896
+        },
+        {
+          "name": "checkout",
+          "ms": 0.303957999999966,
+          "before": {
+            "rss": 115408896,
+            "heapUsed": 15012920,
+            "external": 11088771
+          },
+          "after": {
+            "rss": 115408896,
+            "heapUsed": 15026128,
+            "external": 11088771
+          },
+          "sampledPeakRSS": 115408896
+        },
+        {
+          "name": "approve",
+          "ms": 0.444582999999966,
+          "before": {
+            "rss": 115408896,
+            "heapUsed": 15055600,
+            "external": 11088773
+          },
+          "after": {
+            "rss": 115408896,
+            "heapUsed": 15069216,
+            "external": 11088773
+          },
+          "sampledPeakRSS": 115408896
+        },
+        {
+          "name": "receipt",
+          "ms": 0.36291700000015226,
+          "before": {
+            "rss": 115408896,
+            "heapUsed": 15100240,
+            "external": 11088775
+          },
+          "after": {
+            "rss": 115425280,
+            "heapUsed": 15126312,
+            "external": 11088775
+          },
+          "sampledPeakRSS": 115425280
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 1.9255409999998392
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 32.1000000089407,
+        "heapBefore": 9088988,
+        "heapAfter": 10040012
+      },
+      {
+        "name": "identify",
+        "ms": 28.200000002980232,
+        "heapBefore": 10040420,
+        "heapAfter": 10151842
+      },
+      {
+        "name": "compare",
+        "ms": 0.8999999910593033,
+        "heapBefore": 10152134,
+        "heapAfter": 10159009
+      },
+      {
+        "name": "checkout",
+        "ms": 0.7000000029802322,
+        "heapBefore": 10159301,
+        "heapAfter": 10166603
+      },
+      {
+        "name": "approve",
+        "ms": 16.099999994039536,
+        "heapBefore": 10205363,
+        "heapAfter": 10219838
+      },
+      {
+        "name": "receipt",
+        "ms": 0.7999999970197678,
+        "heapBefore": 10220130,
+        "heapAfter": 10228120
+      }
+    ],
+    "delay": 37.80000001192093,
+    "clickToReceipt": 116.70000000298023,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "120122ac-9e10-490e-9e3c-7a911be85c04",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 3.107292000000143,
+          "before": {
+            "rss": 115425280,
+            "heapUsed": 15293856,
+            "external": 11184468
+          },
+          "after": {
+            "rss": 115458048,
+            "heapUsed": 15301272,
+            "external": 12184468
+          },
+          "sampledPeakRSS": 115458048
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 18.56895899999995,
+          "before": {
+            "rss": 115458048,
+            "heapUsed": 15302800,
+            "external": 12184468
+          },
+          "after": {
+            "rss": 117129216,
+            "heapUsed": 17437088,
+            "external": 12887690
+          },
+          "sampledPeakRSS": 117129216
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 1.8137919999999212,
+          "before": {
+            "rss": 117129216,
+            "heapUsed": 17438592,
+            "external": 12887690
+          },
+          "after": {
+            "rss": 118374400,
+            "heapUsed": 17462928,
+            "external": 12927548
+          },
+          "sampledPeakRSS": 118374400
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 2.0730839999998807,
+          "before": {
+            "rss": 118374400,
+            "heapUsed": 17520520,
+            "external": 12927548
+          },
+          "after": {
+            "rss": 118407168,
+            "heapUsed": 17826344,
+            "external": 13724318
+          },
+          "sampledPeakRSS": 118407168
+        },
+        {
+          "name": "identify",
+          "ms": 26.84445800000003,
+          "before": {
+            "rss": 115425280,
+            "heapUsed": 15266240,
+            "external": 11143202
+          },
+          "after": {
+            "rss": 118407168,
+            "heapUsed": 17832744,
+            "external": 13724318
+          },
+          "sampledPeakRSS": 118407168
+        },
+        {
+          "name": "compare",
+          "ms": 0.25912500000004,
+          "before": {
+            "rss": 118407168,
+            "heapUsed": 17865896,
+            "external": 13724320
+          },
+          "after": {
+            "rss": 118407168,
+            "heapUsed": 17875816,
+            "external": 13724320
+          },
+          "sampledPeakRSS": 118407168
+        },
+        {
+          "name": "checkout",
+          "ms": 0.24520800000004783,
+          "before": {
+            "rss": 118407168,
+            "heapUsed": 17904784,
+            "external": 13724322
+          },
+          "after": {
+            "rss": 118407168,
+            "heapUsed": 17917128,
+            "external": 13724322
+          },
+          "sampledPeakRSS": 118407168
+        },
+        {
+          "name": "approve",
+          "ms": 1.7982499999998254,
+          "before": {
+            "rss": 118407168,
+            "heapUsed": 17946536,
+            "external": 13724324
+          },
+          "after": {
+            "rss": 118407168,
+            "heapUsed": 17959536,
+            "external": 13724324
+          },
+          "sampledPeakRSS": 118407168
+        },
+        {
+          "name": "receipt",
+          "ms": 0.21199999999998909,
+          "before": {
+            "rss": 118407168,
+            "heapUsed": 17989336,
+            "external": 13724326
+          },
+          "after": {
+            "rss": 118407168,
+            "heapUsed": 17998800,
+            "external": 13724326
+          },
+          "sampledPeakRSS": 118407168
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 2.0461660000000848
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 32,
+        "heapBefore": 10307659,
+        "heapAfter": 10830707
+      },
+      {
+        "name": "identify",
+        "ms": 27.80000001192093,
+        "heapBefore": 10831071,
+        "heapAfter": 10892080
+      },
+      {
+        "name": "compare",
+        "ms": 1,
+        "heapBefore": 10892372,
+        "heapAfter": 10899216
+      },
+      {
+        "name": "checkout",
+        "ms": 0.8999999910593033,
+        "heapBefore": 10899508,
+        "heapAfter": 10906802
+      },
+      {
+        "name": "approve",
+        "ms": 16,
+        "heapBefore": 10945674,
+        "heapAfter": 10960129
+      },
+      {
+        "name": "receipt",
+        "ms": 0.8999999910593033,
+        "heapBefore": 10960421,
+        "heapAfter": 10968415
+      }
+    ],
+    "delay": 37.79999999701977,
+    "clickToReceipt": 116.5,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "144dbd60-4dfc-4b94-89eb-e32b41dc2c54",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 3.0529999999998836,
+          "before": {
+            "rss": 118407168,
+            "heapUsed": 18195384,
+            "external": 13820019
+          },
+          "after": {
+            "rss": 119275520,
+            "heapUsed": 18203072,
+            "external": 14820019
+          },
+          "sampledPeakRSS": 119275520
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 18.533333000000084,
+          "before": {
+            "rss": 119275520,
+            "heapUsed": 18204600,
+            "external": 14820019
+          },
+          "after": {
+            "rss": 120586240,
+            "heapUsed": 20352328,
+            "external": 15523241
+          },
+          "sampledPeakRSS": 120586240
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 1.7496660000001611,
+          "before": {
+            "rss": 120586240,
+            "heapUsed": 20353832,
+            "external": 15523241
+          },
+          "after": {
+            "rss": 121372672,
+            "heapUsed": 12933592,
+            "external": 15555349
+          },
+          "sampledPeakRSS": 121372672
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 1.7525000000000546,
+          "before": {
+            "rss": 121372672,
+            "heapUsed": 12991080,
+            "external": 15555349
+          },
+          "after": {
+            "rss": 121372672,
+            "heapUsed": 13040656,
+            "external": 16352119
+          },
+          "sampledPeakRSS": 121372672
+        },
+        {
+          "name": "identify",
+          "ms": 26.429167000000007,
+          "before": {
+            "rss": 118407168,
+            "heapUsed": 18167392,
+            "external": 13778753
+          },
+          "after": {
+            "rss": 121372672,
+            "heapUsed": 13047120,
+            "external": 16352119
+          },
+          "sampledPeakRSS": 121372672
+        },
+        {
+          "name": "compare",
+          "ms": 0.3321249999999054,
+          "before": {
+            "rss": 121372672,
+            "heapUsed": 13075768,
+            "external": 16352121
+          },
+          "after": {
+            "rss": 121372672,
+            "heapUsed": 13090648,
+            "external": 16352121
+          },
+          "sampledPeakRSS": 121372672
+        },
+        {
+          "name": "checkout",
+          "ms": 0.4812500000000455,
+          "before": {
+            "rss": 121372672,
+            "heapUsed": 13119624,
+            "external": 16352123
+          },
+          "after": {
+            "rss": 121372672,
+            "heapUsed": 13132432,
+            "external": 16352123
+          },
+          "sampledPeakRSS": 121372672
+        },
+        {
+          "name": "approve",
+          "ms": 0.7041250000002037,
+          "before": {
+            "rss": 121372672,
+            "heapUsed": 13162096,
+            "external": 16352125
+          },
+          "after": {
+            "rss": 121389056,
+            "heapUsed": 13190496,
+            "external": 16352125
+          },
+          "sampledPeakRSS": 121389056
+        },
+        {
+          "name": "receipt",
+          "ms": 0.20737499999995634,
+          "before": {
+            "rss": 121389056,
+            "heapUsed": 13220144,
+            "external": 16352127
+          },
+          "after": {
+            "rss": 121389056,
+            "heapUsed": 13230016,
+            "external": 16352127
+          },
+          "sampledPeakRSS": 121389056
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 1.7347500000000764
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 28.100000008940697,
+        "heapBefore": 11027318,
+        "heapAfter": 13723290
+      },
+      {
+        "name": "identify",
+        "ms": 25,
+        "heapBefore": 13723654,
+        "heapAfter": 12166715
+      },
+      {
+        "name": "compare",
+        "ms": 1.5999999940395355,
+        "heapBefore": 12167007,
+        "heapAfter": 12173883
+      },
+      {
+        "name": "checkout",
+        "ms": 2,
+        "heapBefore": 12174175,
+        "heapAfter": 12181440
+      },
+      {
+        "name": "approve",
+        "ms": 17,
+        "heapBefore": 12219988,
+        "heapAfter": 12234446
+      },
+      {
+        "name": "receipt",
+        "ms": 1,
+        "heapBefore": 12234738,
+        "heapAfter": 12242727
+      }
+    ],
+    "delay": 42.599999994039536,
+    "clickToReceipt": 117.40000000596046,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "f8037a48-290a-461c-bae3-9827452d149a",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 2.5245409999999993,
+          "before": {
+            "rss": 121389056,
+            "heapUsed": 13475392,
+            "external": 16447820
+          },
+          "after": {
+            "rss": 121683968,
+            "heapUsed": 13482976,
+            "external": 17447820
+          },
+          "sampledPeakRSS": 121683968
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 16.3330840000001,
+          "before": {
+            "rss": 121683968,
+            "heapUsed": 13484504,
+            "external": 17447820
+          },
+          "after": {
+            "rss": 123535360,
+            "heapUsed": 15513032,
+            "external": 18109692
+          },
+          "sampledPeakRSS": 123535360
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 2.002958000000035,
+          "before": {
+            "rss": 123535360,
+            "heapUsed": 15514536,
+            "external": 18109692
+          },
+          "after": {
+            "rss": 124272640,
+            "heapUsed": 15548656,
+            "external": 18149550
+          },
+          "sampledPeakRSS": 124272640
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 1.850791000000072,
+          "before": {
+            "rss": 124272640,
+            "heapUsed": 15606144,
+            "external": 18149550
+          },
+          "after": {
+            "rss": 124370944,
+            "heapUsed": 15669568,
+            "external": 18946320
+          },
+          "sampledPeakRSS": 124370944
+        },
+        {
+          "name": "identify",
+          "ms": 23.568500000000085,
+          "before": {
+            "rss": 121389056,
+            "heapUsed": 13447840,
+            "external": 16406554
+          },
+          "after": {
+            "rss": 124387328,
+            "heapUsed": 15675952,
+            "external": 18946320
+          },
+          "sampledPeakRSS": 124387328
+        },
+        {
+          "name": "compare",
+          "ms": 0.9938329999999951,
+          "before": {
+            "rss": 124387328,
+            "heapUsed": 15705432,
+            "external": 18946322
+          },
+          "after": {
+            "rss": 124387328,
+            "heapUsed": 15714632,
+            "external": 18946322
+          },
+          "sampledPeakRSS": 124387328
+        },
+        {
+          "name": "checkout",
+          "ms": 1.520917000000054,
+          "before": {
+            "rss": 124387328,
+            "heapUsed": 15744288,
+            "external": 18946324
+          },
+          "after": {
+            "rss": 124387328,
+            "heapUsed": 15756792,
+            "external": 18946324
+          },
+          "sampledPeakRSS": 124387328
+        },
+        {
+          "name": "approve",
+          "ms": 0.6310829999997623,
+          "before": {
+            "rss": 124387328,
+            "heapUsed": 15786424,
+            "external": 18946326
+          },
+          "after": {
+            "rss": 124387328,
+            "heapUsed": 15799760,
+            "external": 18946326
+          },
+          "sampledPeakRSS": 124387328
+        },
+        {
+          "name": "receipt",
+          "ms": 0.19033300000000963,
+          "before": {
+            "rss": 124387328,
+            "heapUsed": 15829408,
+            "external": 18946328
+          },
+          "after": {
+            "rss": 124387328,
+            "heapUsed": 15839096,
+            "external": 18946328
+          },
+          "sampledPeakRSS": 124387328
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 1.8335000000001855
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 34.5,
+        "heapBefore": 12301239,
+        "heapAfter": 14512579
+      },
+      {
+        "name": "identify",
+        "ms": 29,
+        "heapBefore": 14512943,
+        "heapAfter": 14573973
+      },
+      {
+        "name": "compare",
+        "ms": 1,
+        "heapBefore": 14574265,
+        "heapAfter": 14581143
+      },
+      {
+        "name": "checkout",
+        "ms": 1.0999999940395355,
+        "heapBefore": 14581435,
+        "heapAfter": 14588739
+      },
+      {
+        "name": "approve",
+        "ms": 16.099999994039536,
+        "heapBefore": 14627263,
+        "heapAfter": 14641712
+      },
+      {
+        "name": "receipt",
+        "ms": 0.9000000059604645,
+        "heapBefore": 14642004,
+        "heapAfter": 14649984
+      }
+    ],
+    "delay": 34.6000000089407,
+    "clickToReceipt": 117.30000001192093,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "7a37bdb2-218f-418c-bf1c-7b3304f717a4",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 3.2506250000001273,
+          "before": {
+            "rss": 123830272,
+            "heapUsed": 16029408,
+            "external": 19042021
+          },
+          "after": {
+            "rss": 124862464,
+            "heapUsed": 16036680,
+            "external": 20042021
+          },
+          "sampledPeakRSS": 124862464
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 19.300958000000264,
+          "before": {
+            "rss": 124862464,
+            "heapUsed": 16038208,
+            "external": 20042021
+          },
+          "after": {
+            "rss": 126271488,
+            "heapUsed": 18019184,
+            "external": 20745243
+          },
+          "sampledPeakRSS": 126271488
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 1.8378750000001673,
+          "before": {
+            "rss": 126271488,
+            "heapUsed": 18020688,
+            "external": 20745243
+          },
+          "after": {
+            "rss": 127025152,
+            "heapUsed": 18042040,
+            "external": 20785101
+          },
+          "sampledPeakRSS": 127025152
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 1.8133749999997235,
+          "before": {
+            "rss": 127025152,
+            "heapUsed": 18099296,
+            "external": 20785101
+          },
+          "after": {
+            "rss": 127123456,
+            "heapUsed": 18148096,
+            "external": 21581871
+          },
+          "sampledPeakRSS": 127123456
+        },
+        {
+          "name": "identify",
+          "ms": 27.611374999999953,
+          "before": {
+            "rss": 123830272,
+            "heapUsed": 16001616,
+            "external": 19000755
+          },
+          "after": {
+            "rss": 127123456,
+            "heapUsed": 18154480,
+            "external": 21581871
+          },
+          "sampledPeakRSS": 127123456
+        },
+        {
+          "name": "compare",
+          "ms": 0.40083400000003166,
+          "before": {
+            "rss": 127123456,
+            "heapUsed": 18183128,
+            "external": 21581873
+          },
+          "after": {
+            "rss": 127123456,
+            "heapUsed": 18192024,
+            "external": 21581873
+          },
+          "sampledPeakRSS": 127123456
+        },
+        {
+          "name": "checkout",
+          "ms": 0.5271250000000691,
+          "before": {
+            "rss": 127123456,
+            "heapUsed": 18220992,
+            "external": 21581875
+          },
+          "after": {
+            "rss": 127123456,
+            "heapUsed": 18233792,
+            "external": 21581875
+          },
+          "sampledPeakRSS": 127123456
+        },
+        {
+          "name": "approve",
+          "ms": 0.4230830000001333,
+          "before": {
+            "rss": 126795776,
+            "heapUsed": 18263200,
+            "external": 21581877
+          },
+          "after": {
+            "rss": 126795776,
+            "heapUsed": 18276568,
+            "external": 21581877
+          },
+          "sampledPeakRSS": 126795776
+        },
+        {
+          "name": "receipt",
+          "ms": 0.19916700000021592,
+          "before": {
+            "rss": 126795776,
+            "heapUsed": 18306216,
+            "external": 21581879
+          },
+          "after": {
+            "rss": 126795776,
+            "heapUsed": 18315888,
+            "external": 21581879
+          },
+          "sampledPeakRSS": 126795776
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 1.7956250000002
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 28.700000002980232,
+        "heapBefore": 14708592,
+        "heapAfter": 16974908
+      },
+      {
+        "name": "identify",
+        "ms": 25.099999994039536,
+        "heapBefore": 16975272,
+        "heapAfter": 17036291
+      },
+      {
+        "name": "compare",
+        "ms": 0.9000000059604645,
+        "heapBefore": 17036583,
+        "heapAfter": 17043462
+      },
+      {
+        "name": "checkout",
+        "ms": 0.8999999910593033,
+        "heapBefore": 17043754,
+        "heapAfter": 17051059
+      },
+      {
+        "name": "approve",
+        "ms": 16.200000002980232,
+        "heapBefore": 17089619,
+        "heapAfter": 17104081
+      },
+      {
+        "name": "receipt",
+        "ms": 1.1000000089406967,
+        "heapBefore": 17104373,
+        "heapAfter": 17112354
+      }
+    ],
+    "delay": 43.900000005960464,
+    "clickToReceipt": 116.90000000596046,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "70aec690-6b2d-4798-b0d8-6ddef5a560d1",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 2.865458999999646,
+          "before": {
+            "rss": 126812160,
+            "heapUsed": 18549384,
+            "external": 21677572
+          },
+          "after": {
+            "rss": 127107072,
+            "heapUsed": 18556656,
+            "external": 22677572
+          },
+          "sampledPeakRSS": 127107072
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 16.535542000000078,
+          "before": {
+            "rss": 127107072,
+            "heapUsed": 18558184,
+            "external": 22677572
+          },
+          "after": {
+            "rss": 129089536,
+            "heapUsed": 20508640,
+            "external": 23364410
+          },
+          "sampledPeakRSS": 129089536
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 1.640165999999681,
+          "before": {
+            "rss": 129089536,
+            "heapUsed": 20510144,
+            "external": 23364410
+          },
+          "after": {
+            "rss": 130023424,
+            "heapUsed": 20539512,
+            "external": 23404268
+          },
+          "sampledPeakRSS": 130023424
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 1.6999580000001515,
+          "before": {
+            "rss": 130039808,
+            "heapUsed": 20641152,
+            "external": 23404268
+          },
+          "after": {
+            "rss": 130039808,
+            "heapUsed": 20696760,
+            "external": 24201038
+          },
+          "sampledPeakRSS": 130039808
+        },
+        {
+          "name": "identify",
+          "ms": 23.830457999999908,
+          "before": {
+            "rss": 126795776,
+            "heapUsed": 18515872,
+            "external": 21636306
+          },
+          "after": {
+            "rss": 130039808,
+            "heapUsed": 20703144,
+            "external": 24201038
+          },
+          "sampledPeakRSS": 130039808
+        },
+        {
+          "name": "compare",
+          "ms": 0.23787499999980355,
+          "before": {
+            "rss": 130039808,
+            "heapUsed": 20731792,
+            "external": 24201040
+          },
+          "after": {
+            "rss": 130039808,
+            "heapUsed": 20741688,
+            "external": 24201040
+          },
+          "sampledPeakRSS": 130039808
+        },
+        {
+          "name": "checkout",
+          "ms": 0.4307499999999891,
+          "before": {
+            "rss": 130039808,
+            "heapUsed": 20770656,
+            "external": 24201042
+          },
+          "after": {
+            "rss": 130039808,
+            "heapUsed": 20783144,
+            "external": 24201042
+          },
+          "sampledPeakRSS": 130039808
+        },
+        {
+          "name": "approve",
+          "ms": 0.4644170000001395,
+          "before": {
+            "rss": 130039808,
+            "heapUsed": 20812560,
+            "external": 24201044
+          },
+          "after": {
+            "rss": 130039808,
+            "heapUsed": 20825944,
+            "external": 24201044
+          },
+          "sampledPeakRSS": 130039808
+        },
+        {
+          "name": "receipt",
+          "ms": 0.20724999999993088,
+          "before": {
+            "rss": 130007040,
+            "heapUsed": 20855640,
+            "external": 24201046
+          },
+          "after": {
+            "rss": 130007040,
+            "heapUsed": 20865072,
+            "external": 24201046
+          },
+          "sampledPeakRSS": 130007040
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 1.6826660000001539
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 30.099999994039536,
+        "heapBefore": 17171276,
+        "heapAfter": 19360620
+      },
+      {
+        "name": "identify",
+        "ms": 26.80000001192093,
+        "heapBefore": 19360984,
+        "heapAfter": 19422014
+      },
+      {
+        "name": "compare",
+        "ms": 0.699999988079071,
+        "heapBefore": 19422322,
+        "heapAfter": 19429200
+      },
+      {
+        "name": "checkout",
+        "ms": 1.1000000089406967,
+        "heapBefore": 19429492,
+        "heapAfter": 19436795
+      },
+      {
+        "name": "approve",
+        "ms": 15.100000008940697,
+        "heapBefore": 19475483,
+        "heapAfter": 19489943
+      },
+      {
+        "name": "receipt",
+        "ms": 1.0999999940395355,
+        "heapBefore": 19490235,
+        "heapAfter": 19498226
+      }
+    ],
+    "delay": 41.29999999701977,
+    "clickToReceipt": 116.5,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "129ab4c4-dc29-4f09-826f-e161501b908c",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 3.038875000000189,
+          "before": {
+            "rss": 130023424,
+            "heapUsed": 14466976,
+            "external": 23492211
+          },
+          "after": {
+            "rss": 130105344,
+            "heapUsed": 14474800,
+            "external": 24492211
+          },
+          "sampledPeakRSS": 130105344
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 17.46374999999989,
+          "before": {
+            "rss": 130105344,
+            "heapUsed": 14476328,
+            "external": 24492211
+          },
+          "after": {
+            "rss": 132087808,
+            "heapUsed": 16275648,
+            "external": 25999961
+          },
+          "sampledPeakRSS": 132087808
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 1.7427499999998872,
+          "before": {
+            "rss": 132087808,
+            "heapUsed": 16277568,
+            "external": 25999961
+          },
+          "after": {
+            "rss": 133021696,
+            "heapUsed": 16308184,
+            "external": 26039819
+          },
+          "sampledPeakRSS": 133021696
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 1.7434579999999187,
+          "before": {
+            "rss": 133120000,
+            "heapUsed": 16376432,
+            "external": 26039819
+          },
+          "after": {
+            "rss": 133136384,
+            "heapUsed": 16425952,
+            "external": 26836589
+          },
+          "sampledPeakRSS": 133136384
+        },
+        {
+          "name": "identify",
+          "ms": 25.42595799999981,
+          "before": {
+            "rss": 130007040,
+            "heapUsed": 21004912,
+            "external": 24255473
+          },
+          "after": {
+            "rss": 133152768,
+            "heapUsed": 16444144,
+            "external": 26836589
+          },
+          "sampledPeakRSS": 133152768
+        },
+        {
+          "name": "compare",
+          "ms": 0.23816699999997581,
+          "before": {
+            "rss": 133152768,
+            "heapUsed": 16472960,
+            "external": 26836591
+          },
+          "after": {
+            "rss": 133169152,
+            "heapUsed": 16488040,
+            "external": 26836591
+          },
+          "sampledPeakRSS": 133169152
+        },
+        {
+          "name": "checkout",
+          "ms": 0.513166999999612,
+          "before": {
+            "rss": 133169152,
+            "heapUsed": 16517040,
+            "external": 26836593
+          },
+          "after": {
+            "rss": 133169152,
+            "heapUsed": 16530424,
+            "external": 26836593
+          },
+          "sampledPeakRSS": 133169152
+        },
+        {
+          "name": "approve",
+          "ms": 0.5428750000000946,
+          "before": {
+            "rss": 133169152,
+            "heapUsed": 16564704,
+            "external": 26836595
+          },
+          "after": {
+            "rss": 133169152,
+            "heapUsed": 16584816,
+            "external": 26836595
+          },
+          "sampledPeakRSS": 133169152
+        },
+        {
+          "name": "receipt",
+          "ms": 0.20341699999971752,
+          "before": {
+            "rss": 133169152,
+            "heapUsed": 16614464,
+            "external": 26836597
+          },
+          "after": {
+            "rss": 133169152,
+            "heapUsed": 16624136,
+            "external": 26836597
+          },
+          "sampledPeakRSS": 133169152
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 1.7251249999999345
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 30.30000001192093,
+        "heapBefore": 19557422,
+        "heapAfter": 17721026
+      },
+      {
+        "name": "identify",
+        "ms": 29.5,
+        "heapBefore": 17721390,
+        "heapAfter": 17782404
+      },
+      {
+        "name": "compare",
+        "ms": 0.8999999910593033,
+        "heapBefore": 17782696,
+        "heapAfter": 17789556
+      },
+      {
+        "name": "checkout",
+        "ms": 1,
+        "heapBefore": 17789848,
+        "heapAfter": 17797144
+      },
+      {
+        "name": "approve",
+        "ms": 16.5,
+        "heapBefore": 17835736,
+        "heapAfter": 17850188
+      },
+      {
+        "name": "receipt",
+        "ms": 0.800000011920929,
+        "heapBefore": 17850480,
+        "heapAfter": 17858449
+      }
+    ],
+    "delay": 37.70000000298023,
+    "clickToReceipt": 116.80000001192093,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "b693de70-8b5b-4406-8559-932e8b080ad0",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 3.0995410000000447,
+          "before": {
+            "rss": 133169152,
+            "heapUsed": 16831496,
+            "external": 26932290
+          },
+          "after": {
+            "rss": 134021120,
+            "heapUsed": 16838992,
+            "external": 27932290
+          },
+          "sampledPeakRSS": 134021120
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 18.963332999999693,
+          "before": {
+            "rss": 134021120,
+            "heapUsed": 16840520,
+            "external": 27932290
+          },
+          "after": {
+            "rss": 152436736,
+            "heapUsed": 26880536,
+            "external": 28635512
+          },
+          "sampledPeakRSS": 152436736
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 2.203667000000223,
+          "before": {
+            "rss": 152436736,
+            "heapUsed": 26882104,
+            "external": 28635512
+          },
+          "after": {
+            "rss": 153092096,
+            "heapUsed": 11290400,
+            "external": 5055333
+          },
+          "sampledPeakRSS": 153092096
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 1.7832499999999527,
+          "before": {
+            "rss": 153092096,
+            "heapUsed": 11354320,
+            "external": 5055333
+          },
+          "after": {
+            "rss": 153108480,
+            "heapUsed": 11412144,
+            "external": 5852103
+          },
+          "sampledPeakRSS": 153108480
+        },
+        {
+          "name": "identify",
+          "ms": 28.136457999999948,
+          "before": {
+            "rss": 133169152,
+            "heapUsed": 16803288,
+            "external": 26891024
+          },
+          "after": {
+            "rss": 153108480,
+            "heapUsed": 11426120,
+            "external": 5852103
+          },
+          "sampledPeakRSS": 153108480
+        },
+        {
+          "name": "compare",
+          "ms": 0.26695799999970404,
+          "before": {
+            "rss": 153108480,
+            "heapUsed": 11460016,
+            "external": 5852105
+          },
+          "after": {
+            "rss": 153108480,
+            "heapUsed": 11472088,
+            "external": 5852105
+          },
+          "sampledPeakRSS": 153108480
+        },
+        {
+          "name": "checkout",
+          "ms": 0.5784159999998337,
+          "before": {
+            "rss": 153108480,
+            "heapUsed": 11501048,
+            "external": 5852107
+          },
+          "after": {
+            "rss": 153108480,
+            "heapUsed": 11516144,
+            "external": 5852107
+          },
+          "sampledPeakRSS": 153108480
+        },
+        {
+          "name": "approve",
+          "ms": 0.46566600000005565,
+          "before": {
+            "rss": 153108480,
+            "heapUsed": 11546048,
+            "external": 5852109
+          },
+          "after": {
+            "rss": 153108480,
+            "heapUsed": 11562032,
+            "external": 5852109
+          },
+          "sampledPeakRSS": 153108480
+        },
+        {
+          "name": "receipt",
+          "ms": 0.17558400000007168,
+          "before": {
+            "rss": 153108480,
+            "heapUsed": 11591704,
+            "external": 5852111
+          },
+          "after": {
+            "rss": 153108480,
+            "heapUsed": 11601856,
+            "external": 5852111
+          },
+          "sampledPeakRSS": 153108480
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 1.76037499999984
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 31.599999994039536,
+        "heapBefore": 17917183,
+        "heapAfter": 20141155
+      },
+      {
+        "name": "identify",
+        "ms": 31.200000002980232,
+        "heapBefore": 20141519,
+        "heapAfter": 20202538
+      },
+      {
+        "name": "compare",
+        "ms": 4.0999999940395355,
+        "heapBefore": 20202830,
+        "heapAfter": 20209706
+      },
+      {
+        "name": "checkout",
+        "ms": 0.800000011920929,
+        "heapBefore": 20209998,
+        "heapAfter": 20217286
+      },
+      {
+        "name": "approve",
+        "ms": 16.099999994039536,
+        "heapBefore": 20255846,
+        "heapAfter": 20270289
+      },
+      {
+        "name": "receipt",
+        "ms": 0.7999999970197678,
+        "heapBefore": 20270581,
+        "heapAfter": 20278553
+      }
+    ],
+    "delay": 48.79999999701977,
+    "clickToReceipt": 133.3999999910593,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "8294bc15-b1a5-4064-a837-4ab37ffbb7f9",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 3.0337499999996,
+          "before": {
+            "rss": 153108480,
+            "heapUsed": 11773280,
+            "external": 5947804
+          },
+          "after": {
+            "rss": 153108480,
+            "heapUsed": 11781768,
+            "external": 6947804
+          },
+          "sampledPeakRSS": 153108480
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 22.202792000000045,
+          "before": {
+            "rss": 153108480,
+            "heapUsed": 11783296,
+            "external": 6947804
+          },
+          "after": {
+            "rss": 153206784,
+            "heapUsed": 15361616,
+            "external": 7658776
+          },
+          "sampledPeakRSS": 153206784
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 1.7608749999999418,
+          "before": {
+            "rss": 153206784,
+            "heapUsed": 15364200,
+            "external": 7658776
+          },
+          "after": {
+            "rss": 153206784,
+            "heapUsed": 15388200,
+            "external": 7698634
+          },
+          "sampledPeakRSS": 153206784
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 1.7469999999998436,
+          "before": {
+            "rss": 153206784,
+            "heapUsed": 15445680,
+            "external": 7698634
+          },
+          "after": {
+            "rss": 153206784,
+            "heapUsed": 15494576,
+            "external": 8495404
+          },
+          "sampledPeakRSS": 153206784
+        },
+        {
+          "name": "identify",
+          "ms": 29.87637500000028,
+          "before": {
+            "rss": 153108480,
+            "heapUsed": 11742224,
+            "external": 5906538
+          },
+          "after": {
+            "rss": 153206784,
+            "heapUsed": 15501408,
+            "external": 8495404
+          },
+          "sampledPeakRSS": 153206784
+        },
+        {
+          "name": "compare",
+          "ms": 3.3799999999996544,
+          "before": {
+            "rss": 153206784,
+            "heapUsed": 15530040,
+            "external": 8495406
+          },
+          "after": {
+            "rss": 153206784,
+            "heapUsed": 15544576,
+            "external": 8495406
+          },
+          "sampledPeakRSS": 153206784
+        },
+        {
+          "name": "checkout",
+          "ms": 0.3924170000000231,
+          "before": {
+            "rss": 153206784,
+            "heapUsed": 15573528,
+            "external": 8495408
+          },
+          "after": {
+            "rss": 153206784,
+            "heapUsed": 15586360,
+            "external": 8495408
+          },
+          "sampledPeakRSS": 153206784
+        },
+        {
+          "name": "approve",
+          "ms": 0.8628329999996822,
+          "before": {
+            "rss": 153206784,
+            "heapUsed": 15615696,
+            "external": 8495410
+          },
+          "after": {
+            "rss": 153206784,
+            "heapUsed": 15628872,
+            "external": 8495410
+          },
+          "sampledPeakRSS": 153206784
+        },
+        {
+          "name": "receipt",
+          "ms": 0.18266700000003766,
+          "before": {
+            "rss": 153206784,
+            "heapUsed": 15659128,
+            "external": 8495412
+          },
+          "after": {
+            "rss": 153206784,
+            "heapUsed": 15668800,
+            "external": 8495412
+          },
+          "sampledPeakRSS": 153206784
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 1.7298749999999927
+        },
+        "bytes": 39858
+      }
+    }
+  },
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 32.5,
+        "heapBefore": 20337387,
+        "heapAfter": 22528699
+      },
+      {
+        "name": "identify",
+        "ms": 27.900000005960464,
+        "heapBefore": 22529063,
+        "heapAfter": 22590091
+      },
+      {
+        "name": "compare",
+        "ms": 0.9000000059604645,
+        "heapBefore": 22590383,
+        "heapAfter": 22597258
+      },
+      {
+        "name": "checkout",
+        "ms": 0.8999999910593033,
+        "heapBefore": 22597550,
+        "heapAfter": 22604863
+      },
+      {
+        "name": "approve",
+        "ms": 15.799999997019768,
+        "heapBefore": 22643411,
+        "heapAfter": 22657869
+      },
+      {
+        "name": "receipt",
+        "ms": 0.9000000059604645,
+        "heapBefore": 22658161,
+        "heapAfter": 22666138
+      }
+    ],
+    "delay": 37.79999999701977,
+    "clickToReceipt": 116.80000001192093,
+    "receipt": {
+      "ok": true,
+      "mode": "control",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "b8d3e533-bfe5-4d37-aad9-354eb34f793c",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 3.3258749999999964,
+          "before": {
+            "rss": 153206784,
+            "heapUsed": 15899472,
+            "external": 8591105
+          },
+          "after": {
+            "rss": 153206784,
+            "heapUsed": 15906792,
+            "external": 9591105
+          },
+          "sampledPeakRSS": 153206784
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 18.260291999999936,
+          "before": {
+            "rss": 153206784,
+            "heapUsed": 15908320,
+            "external": 9591105
+          },
+          "after": {
+            "rss": 153272320,
+            "heapUsed": 17470016,
+            "external": 10245227
+          },
+          "sampledPeakRSS": 153272320
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 1.7701660000002448,
+          "before": {
+            "rss": 153272320,
+            "heapUsed": 17471568,
+            "external": 10245227
+          },
+          "after": {
+            "rss": 153272320,
+            "heapUsed": 17492744,
+            "external": 10285085
+          },
+          "sampledPeakRSS": 153272320
+        },
+        {
+          "name": "local thumbnail lookup",
+          "ms": 1.834458000000268,
+          "before": {
+            "rss": 153288704,
+            "heapUsed": 17550016,
+            "external": 10285085
+          },
+          "after": {
+            "rss": 153354240,
+            "heapUsed": 17598928,
+            "external": 11081855
+          },
+          "sampledPeakRSS": 153354240
+        },
+        {
+          "name": "identify",
+          "ms": 26.521000000000186,
+          "before": {
+            "rss": 153206784,
+            "heapUsed": 15871888,
+            "external": 8549839
+          },
+          "after": {
+            "rss": 153354240,
+            "heapUsed": 17605376,
+            "external": 11081855
+          },
+          "sampledPeakRSS": 153354240
+        },
+        {
+          "name": "compare",
+          "ms": 0.2325420000001941,
+          "before": {
+            "rss": 153354240,
+            "heapUsed": 17634848,
+            "external": 11081857
+          },
+          "after": {
+            "rss": 153354240,
+            "heapUsed": 17643664,
+            "external": 11081857
+          },
+          "sampledPeakRSS": 153354240
+        },
+        {
+          "name": "checkout",
+          "ms": 0.4979580000003807,
+          "before": {
+            "rss": 153354240,
+            "heapUsed": 17672656,
+            "external": 11081859
+          },
+          "after": {
+            "rss": 153354240,
+            "heapUsed": 17685160,
+            "external": 11081859
+          },
+          "sampledPeakRSS": 153354240
+        },
+        {
+          "name": "approve",
+          "ms": 0.7431249999999636,
+          "before": {
+            "rss": 153354240,
+            "heapUsed": 17714568,
+            "external": 11081861
+          },
+          "after": {
+            "rss": 153354240,
+            "heapUsed": 17728128,
+            "external": 11081861
+          },
+          "sampledPeakRSS": 153354240
+        },
+        {
+          "name": "receipt",
+          "ms": 0.17229199999974298,
+          "before": {
+            "rss": 153354240,
+            "heapUsed": 17758200,
+            "external": 11081863
+          },
+          "after": {
+            "rss": 153354240,
+            "heapUsed": 17767632,
+            "external": 11081863
+          },
+          "sampledPeakRSS": 153354240
+        }
+      ],
+      "evidence": {
+        "calls": 0,
+        "http": [],
+        "mode": "control",
+        "catalog": "snapshot",
+        "match": {
+          "category": "milk",
+          "sku": "amul",
+          "method": "local-thumbnail",
+          "rmse": 2.767855542754274,
+          "elapsedMs": 1.8144999999999527
+        },
+        "bytes": 39858
+      }
+    }
+  }
+]

@@ -1,0 +1,166 @@
+{
+  "time": "2026-12-19T13:32:22.370Z",
+  "scope": "Mac browser JS heap only. Public catalogue photo, separate OCR fixture and demo payment. No phone or live bank.",
+  "limits": {
+    "total": 7,
+    "threshold": 1,
+    "external": 0,
+    "costINR": 0,
+    "timeoutMs": 10000,
+    "loadMs": 125000
+  },
+  "passed": 7,
+  "total": 7,
+  "external": 0,
+  "ok": true,
+  "trace": [
+    {
+      "tool": "Start local recognition",
+      "input": "public fixture",
+      "expected": true,
+      "actual": true,
+      "latencyMs": 24703.8,
+      "maxMs": 125000,
+      "jsHeapBytes": {
+        "before": null,
+        "after": null
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass",
+      "calls": []
+    },
+    {
+      "tool": "Temporary wallet",
+      "input": "virtual passkey",
+      "expected": "₹500",
+      "actual": "₹500",
+      "latencyMs": 703.77,
+      "maxMs": 10000,
+      "jsHeapBytes": {
+        "before": 617928,
+        "after": 3096156
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass",
+      "calls": [
+        "/auth/state",
+        "/auth/new",
+        "/auth/enroll",
+        "/api/circle-state",
+        "/api/state",
+        "/api/health"
+      ]
+    },
+    {
+      "tool": "Search from wallet",
+      "input": "search for this",
+      "expected": true,
+      "actual": true,
+      "latencyMs": 112.04,
+      "maxMs": 10000,
+      "jsHeapBytes": {
+        "before": 3096156,
+        "after": 3737080
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass",
+      "calls": []
+    },
+    {
+      "tool": "Local product photo",
+      "input": "reframed public carton, no filename hint",
+      "expected": [
+        true,
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        0
+      ],
+      "latencyMs": 353.1,
+      "maxMs": 10000,
+      "jsHeapBytes": {
+        "before": 3740792,
+        "after": 5127704
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass",
+      "calls": [
+        "/api/product-photo"
+      ]
+    },
+    {
+      "tool": "Offer review",
+      "input": "within a day",
+      "expected": [
+        true,
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        0
+      ],
+      "latencyMs": 61.43,
+      "maxMs": 10000,
+      "jsHeapBytes": {
+        "before": 5127704,
+        "after": 5299108
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass",
+      "calls": [
+        "/api/propose"
+      ]
+    },
+    {
+      "tool": "One approved demo debit",
+      "input": "test click",
+      "expected": [
+        "₹423",
+        1
+      ],
+      "actual": [
+        "₹423",
+        1
+      ],
+      "latencyMs": 837.85,
+      "maxMs": 10000,
+      "jsHeapBytes": {
+        "before": 5299108,
+        "after": 5595516
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass",
+      "calls": [
+        "/auth/approve",
+        "/api/confirm"
+      ]
+    },
+    {
+      "tool": "Independent text recognition",
+      "input": "Generated label, outside reference matcher",
+      "expected": "nandini",
+      "actual": "nandini",
+      "latencyMs": 297.15,
+      "maxMs": 10000,
+      "jsHeapBytes": {
+        "before": 5595516,
+        "after": 5595516
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass",
+      "calls": []
+    }
+  ]
+}

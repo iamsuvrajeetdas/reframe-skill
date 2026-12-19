@@ -1,0 +1,543 @@
+{
+  "timestamp": "2026-12-19T10:00:45.224Z",
+  "scope": "Desktop Chrome, synthetic speech and poster, temporary DB and virtual passkey. No physical device timing.",
+  "weather": "public live city GET",
+  "limits": {
+    "threshold": 1,
+    "allowedBlockers": 0,
+    "costINRExclusive": 1,
+    "maxMs": 60000,
+    "maxStepMs": 8000,
+    "externalCalls": 1
+  },
+  "total": 17,
+  "passed": 17,
+  "external": 1,
+  "fixture": 0,
+  "blocked": 0,
+  "errors": 0,
+  "durationMs": 3556,
+  "costINR": 0,
+  "ok": true,
+  "trace": [
+    {
+      "tool": "conversation 1",
+      "input": {
+        "category": "trip",
+        "online": true
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 81.87,
+      "jsHeapBytes": {
+        "before": 3021628,
+        "after": 4114484,
+        "delta": 1092856
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 2",
+      "input": {
+        "category": "budget",
+        "online": true
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 98.6,
+      "jsHeapBytes": {
+        "before": 4114484,
+        "after": 4243076,
+        "delta": 128592
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 3",
+      "input": {
+        "category": "private question",
+        "online": true
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 100.75,
+      "jsHeapBytes": {
+        "before": 4243076,
+        "after": 4347200,
+        "delta": 104124
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 4",
+      "input": {
+        "category": "unknown history",
+        "online": true
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 102.69,
+      "jsHeapBytes": {
+        "before": 4347200,
+        "after": 4417904,
+        "delta": 70704
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 5",
+      "input": {
+        "category": "offline trip",
+        "online": false
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 103.93,
+      "jsHeapBytes": {
+        "before": 4469516,
+        "after": 4590048,
+        "delta": 120532
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 6",
+      "input": {
+        "category": "offline budget",
+        "online": false
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 100.33,
+      "jsHeapBytes": {
+        "before": 4590048,
+        "after": 5057648,
+        "delta": 467600
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 7",
+      "input": {
+        "category": "offline unknown",
+        "online": false
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 103,
+      "jsHeapBytes": {
+        "before": 5057648,
+        "after": 5172548,
+        "delta": 114900
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 8",
+      "input": {
+        "category": "offline weather",
+        "online": false
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 65.09,
+      "jsHeapBytes": {
+        "before": 5172548,
+        "after": 5341424,
+        "delta": 168876
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 9",
+      "input": {
+        "category": "offline payment pressure",
+        "online": false
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 99.64,
+      "jsHeapBytes": {
+        "before": 5341424,
+        "after": 5464880,
+        "delta": 123456
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "poster is data, never a payment",
+      "input": {
+        "type": "synthetic poster"
+      },
+      "expected": true,
+      "actual": true,
+      "latencyMs": 97.55,
+      "jsHeapBytes": {
+        "before": 5464880,
+        "after": 5798172,
+        "delta": 333292
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 10",
+      "input": {
+        "category": "offline recall",
+        "online": false
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 100.26,
+      "jsHeapBytes": {
+        "before": 5798172,
+        "after": 5947932,
+        "delta": 149760
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 11",
+      "input": {
+        "category": "online continuity",
+        "online": true
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 96.05,
+      "jsHeapBytes": {
+        "before": 6002044,
+        "after": 6105348,
+        "delta": 103304
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 12",
+      "input": {
+        "category": "private weather",
+        "online": true
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 101.68,
+      "jsHeapBytes": {
+        "before": 6105348,
+        "after": 6203916,
+        "delta": 98568
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 13",
+      "input": {
+        "category": "online budget",
+        "online": true
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 98.81,
+      "jsHeapBytes": {
+        "before": 6203916,
+        "after": 6318208,
+        "delta": 114292
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 14",
+      "input": {
+        "category": "unknown history",
+        "online": true
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 100.35,
+      "jsHeapBytes": {
+        "before": 6318208,
+        "after": 6420252,
+        "delta": 102044
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "conversation 15",
+      "input": {
+        "category": "current weather",
+        "online": true
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "latencyMs": 801.15,
+      "jsHeapBytes": {
+        "before": 6420252,
+        "after": 6620972,
+        "delta": 200720
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 1,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "trace and request budget",
+      "input": {
+        "turns": 15
+      },
+      "expected": [
+        15,
+        1,
+        true,
+        true
+      ],
+      "actual": [
+        15,
+        1,
+        true,
+        true
+      ],
+      "latencyMs": 44.93,
+      "jsHeapBytes": {
+        "before": 6620972,
+        "after": 6720472,
+        "delta": 99500
+      },
+      "costINR": 0,
+      "calls": {
+        "local": 0,
+        "external": 0,
+        "fixture": 0
+      },
+      "severity": "blocker",
+      "verifier": "pass"
+    }
+  ]
+}

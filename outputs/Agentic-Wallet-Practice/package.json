@@ -1,0 +1,25 @@
+{
+  "name": "agentic-wallet",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "dependencies": {
+    "@simplewebauthn/browser": "^13.3.0",
+    "@simplewebauthn/server": "^13.3.3",
+    "sharp": "0.35.6"
+  },
+  "scripts": {
+    "start": "node web.mjs",
+    "practice": "node practice.mjs",
+    "test": "node --test *.test.mjs",
+    "bench": "node bench.mjs",
+    "assurance": "node wallet-assurance.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "qrcode": "^1.5.4"
+  }
+}

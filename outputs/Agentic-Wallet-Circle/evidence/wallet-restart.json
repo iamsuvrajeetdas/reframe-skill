@@ -1,0 +1,16 @@
+{
+  "pass": true,
+  "scope": "Loopback fictional credits, two Node workers sharing SQLite, then one fresh process. No PSP, hardware or cloud.",
+  "started": "2026-12-19T10:25:15.780Z",
+  "wallets": 24,
+  "requests": 864,
+  "peakInFlight": 48,
+  "initialApprovalRequests": 288,
+  "competingApprovals": 144,
+  "superseded": 120,
+  "overCapBlocked": 144,
+  "postRestartReplays": 48,
+  "recoveredWallets": 24,
+  "verifiedReceipts": 48,
+  "verifiedDebitedPaise": 720000
+}

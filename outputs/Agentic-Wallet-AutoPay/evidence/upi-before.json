@@ -1,0 +1,67 @@
+{
+  "time": "2026-12-19T08:53:18.964Z",
+  "scope": "Disposable database + virtual passkey. No bank or physical device.",
+  "durationMs": 6188,
+  "limits": {
+    "maxStepMs": 8000,
+    "maxRunMs": 60000,
+    "allowedEgress": 0,
+    "allowedBlockers": 0,
+    "passThreshold": 1
+  },
+  "total": 21,
+  "passed": 2,
+  "externalRequests": 0,
+  "errors": 0,
+  "ok": false,
+  "trace": [
+    {
+      "tool": "new wallet",
+      "input": {},
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "latencyMs": 100.69,
+      "costINR": 0,
+      "calls": [
+        "/auth/state"
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "enrol",
+      "input": {
+        "authenticator": "virtual"
+      },
+      "expected": "₹500",
+      "actual": "₹500",
+      "severity": "blocker",
+      "latencyMs": 277.3,
+      "costINR": 0,
+      "calls": [
+        "/auth/new",
+        "/auth/enroll",
+        "/api/state"
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "UPI camera preview",
+      "input": {
+        "source": "synthetic camera",
+        "paise": 8475
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": "TimeoutError",
+      "severity": "blocker",
+      "latencyMs": 4846.82,
+      "costINR": 0,
+      "calls": [],
+      "verifier": "fail"
+    }
+  ]
+}

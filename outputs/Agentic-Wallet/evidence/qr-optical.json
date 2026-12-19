@@ -1,0 +1,2702 @@
+{
+  "timestamp": "2026-12-19T10:27:41.477Z",
+  "version": "159.0.8154.110",
+  "scope": "Generated images only, desktop Chromium. The handles are synthetic shapes, not provider certification. No physical camera or money.",
+  "limits": {
+    "maxMs": 45000,
+    "stepMs": 3000,
+    "maxEgress": 0,
+    "maxWrites": 0,
+    "costINR": 0,
+    "threshold": 1,
+    "blockersAllowed": 0
+  },
+  "total": 127,
+  "passed": 127,
+  "blockers": 0,
+  "external": 0,
+  "writes": 0,
+  "errors": 0,
+  "costINR": 0,
+  "durationMs": 3097,
+  "p50Ms": 7,
+  "p95Ms": 26.7,
+  "ok": true,
+  "trace": [
+    {
+      "label": "okaxis open 128",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1440
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 13.7,
+      "jsHeapBytes": {
+        "before": 1814348,
+        "after": 2672224
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 128 right angle",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1160
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 3,
+      "jsHeapBytes": {
+        "before": 2682248,
+        "after": 2671808
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 280",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 2267
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 6,
+      "jsHeapBytes": {
+        "before": 2682212,
+        "after": 2262372
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 280 right angle",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 3791
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.7,
+      "jsHeapBytes": {
+        "before": 2284440,
+        "after": 2424504
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 280 tilt",
+      "input": {
+        "width": 332,
+        "height": 332,
+        "bytes": 22251
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 13.2,
+      "jsHeapBytes": {
+        "before": 2440224,
+        "after": 2949700
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 280 blur",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 5059
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 5.3,
+      "jsHeapBytes": {
+        "before": 2949700,
+        "after": 3070180
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 280 low contrast",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 4002
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 5.2,
+      "jsHeapBytes": {
+        "before": 3086904,
+        "after": 3037404
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 640",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 4322
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 18.4,
+      "jsHeapBytes": {
+        "before": 3053012,
+        "after": 3113744
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 640 right angle",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 14390
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17.7,
+      "jsHeapBytes": {
+        "before": 3113744,
+        "after": 2929360
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 640 tilt",
+      "input": {
+        "width": 759,
+        "height": 759,
+        "bytes": 66604
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 25.9,
+      "jsHeapBytes": {
+        "before": 2929360,
+        "after": 3478220
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 640 blur",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 17968
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17.8,
+      "jsHeapBytes": {
+        "before": 3478220,
+        "after": 4424288
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis open 640 low contrast",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 13601
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17.5,
+      "jsHeapBytes": {
+        "before": 4424288,
+        "after": 3123468
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 128",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1688
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 2.2,
+      "jsHeapBytes": {
+        "before": 3123468,
+        "after": 4574572
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 128 right angle",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1293
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 2,
+      "jsHeapBytes": {
+        "before": 4574572,
+        "after": 3856264
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 280",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 2566
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 4.8,
+      "jsHeapBytes": {
+        "before": 3856264,
+        "after": 4008468
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 280 right angle",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 3919
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 4.7,
+      "jsHeapBytes": {
+        "before": 4008468,
+        "after": 4147884
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 280 tilt",
+      "input": {
+        "width": 332,
+        "height": 332,
+        "bytes": 24066
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 6.7,
+      "jsHeapBytes": {
+        "before": 4147884,
+        "after": 3974932
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 280 blur",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 5862
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 4.7,
+      "jsHeapBytes": {
+        "before": 3974932,
+        "after": 4407768
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 280 low contrast",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 4553
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 4.7,
+      "jsHeapBytes": {
+        "before": 4407768,
+        "after": 4667924
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 640",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 4730
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 17.9,
+      "jsHeapBytes": {
+        "before": 4667924,
+        "after": 3445380
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 640 right angle",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 16689
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 17.7,
+      "jsHeapBytes": {
+        "before": 3445380,
+        "after": 4629752
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 640 tilt",
+      "input": {
+        "width": 759,
+        "height": 759,
+        "bytes": 73781
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 26.7,
+      "jsHeapBytes": {
+        "before": 4629752,
+        "after": 3960992
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 640 blur",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 19711
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 17.8,
+      "jsHeapBytes": {
+        "before": 3960992,
+        "after": 5425556
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okaxis fixed 640 low contrast",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 14204
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7125"
+      ],
+      "actual": "upi/masked/7125",
+      "severity": "blocker",
+      "latencyMs": 17.6,
+      "jsHeapBytes": {
+        "before": 5425556,
+        "after": 4536680
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 128",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1470
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 1.9,
+      "jsHeapBytes": {
+        "before": 4536680,
+        "after": 3895132
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 128 right angle",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1152
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 1.7,
+      "jsHeapBytes": {
+        "before": 3895132,
+        "after": 4989064
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 280",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 2322
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.4,
+      "jsHeapBytes": {
+        "before": 4989064,
+        "after": 4590532
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 280 right angle",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 3968
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.2,
+      "jsHeapBytes": {
+        "before": 4590532,
+        "after": 4290456
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 280 tilt",
+      "input": {
+        "width": 332,
+        "height": 332,
+        "bytes": 22277
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 6.4,
+      "jsHeapBytes": {
+        "before": 4290456,
+        "after": 5461072
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 280 blur",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 5201
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.3,
+      "jsHeapBytes": {
+        "before": 5461072,
+        "after": 5192456
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 280 low contrast",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 4082
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 7.7,
+      "jsHeapBytes": {
+        "before": 5192456,
+        "after": 4016344
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 640",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 4398
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 18.2,
+      "jsHeapBytes": {
+        "before": 2202744,
+        "after": 2481112
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 640 right angle",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 14011
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17.2,
+      "jsHeapBytes": {
+        "before": 2481112,
+        "after": 2947496
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 640 tilt",
+      "input": {
+        "width": 759,
+        "height": 759,
+        "bytes": 67577
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 25.2,
+      "jsHeapBytes": {
+        "before": 2947496,
+        "after": 2812292
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 640 blur",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 17803
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17.2,
+      "jsHeapBytes": {
+        "before": 2812292,
+        "after": 5331788
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank open 640 low contrast",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 13835
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17.5,
+      "jsHeapBytes": {
+        "before": 5331788,
+        "after": 3546944
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 128",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1740
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 2,
+      "jsHeapBytes": {
+        "before": 3546944,
+        "after": 3016496
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 128 right angle",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1254
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 1.9,
+      "jsHeapBytes": {
+        "before": 3016496,
+        "after": 2987556
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 280",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 2635
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 4.5,
+      "jsHeapBytes": {
+        "before": 2987556,
+        "after": 5014120
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 280 right angle",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 4134
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 4.5,
+      "jsHeapBytes": {
+        "before": 5014120,
+        "after": 2990580
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 280 tilt",
+      "input": {
+        "width": 332,
+        "height": 332,
+        "bytes": 24134
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 6.6,
+      "jsHeapBytes": {
+        "before": 2990580,
+        "after": 3043456
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 280 blur",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 5789
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 4.5,
+      "jsHeapBytes": {
+        "before": 3043456,
+        "after": 5282788
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 280 low contrast",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 4548
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 4.4,
+      "jsHeapBytes": {
+        "before": 5282788,
+        "after": 3309236
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 640",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 4818
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 17.2,
+      "jsHeapBytes": {
+        "before": 3309236,
+        "after": 5778772
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 640 right angle",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 16416
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 23.2,
+      "jsHeapBytes": {
+        "before": 5778772,
+        "after": 4438468
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 640 tilt",
+      "input": {
+        "width": 759,
+        "height": 759,
+        "bytes": 74436
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 26,
+      "jsHeapBytes": {
+        "before": 4438468,
+        "after": 7408800
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 640 blur",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 19947
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 17.5,
+      "jsHeapBytes": {
+        "before": 7408800,
+        "after": 7078172
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "okhdfcbank fixed 640 low contrast",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 14368
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/2525"
+      ],
+      "actual": "upi/masked/2525",
+      "severity": "blocker",
+      "latencyMs": 17.2,
+      "jsHeapBytes": {
+        "before": 7078172,
+        "after": 5903584
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 128",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1438
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 1.6,
+      "jsHeapBytes": {
+        "before": 5903584,
+        "after": 5092128
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 128 right angle",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1131
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 1.5,
+      "jsHeapBytes": {
+        "before": 5092128,
+        "after": 4868884
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 280",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 2264
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.3,
+      "jsHeapBytes": {
+        "before": 4868884,
+        "after": 6418148
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 280 right angle",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 3603
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.2,
+      "jsHeapBytes": {
+        "before": 6418148,
+        "after": 8123332
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 280 tilt",
+      "input": {
+        "width": 332,
+        "height": 332,
+        "bytes": 22157
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 6.2,
+      "jsHeapBytes": {
+        "before": 8129840,
+        "after": 6953372
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 280 blur",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 5110
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.1,
+      "jsHeapBytes": {
+        "before": 6953372,
+        "after": 4921232
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 280 low contrast",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 4118
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.1,
+      "jsHeapBytes": {
+        "before": 4921232,
+        "after": 6590400
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 640",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 4318
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17.1,
+      "jsHeapBytes": {
+        "before": 6590400,
+        "after": 8256232
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 640 right angle",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 14029
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17.3,
+      "jsHeapBytes": {
+        "before": 8256232,
+        "after": 6638552
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 640 tilt",
+      "input": {
+        "width": 759,
+        "height": 759,
+        "bytes": 66602
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 24.3,
+      "jsHeapBytes": {
+        "before": 6638552,
+        "after": 8546916
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 640 blur",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 17562
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17.2,
+      "jsHeapBytes": {
+        "before": 8546916,
+        "after": 6864232
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm open 640 low contrast",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 13650
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17.1,
+      "jsHeapBytes": {
+        "before": 6864232,
+        "after": 5616976
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 128",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1670
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 1.8,
+      "jsHeapBytes": {
+        "before": 5616976,
+        "after": 8891820
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 128 right angle",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1297
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 1.7,
+      "jsHeapBytes": {
+        "before": 8891820,
+        "after": 8184000
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 280",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 2551
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 4.2,
+      "jsHeapBytes": {
+        "before": 8184000,
+        "after": 5754792
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 280 right angle",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 3839
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 4.4,
+      "jsHeapBytes": {
+        "before": 5754792,
+        "after": 7835408
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 280 tilt",
+      "input": {
+        "width": 332,
+        "height": 332,
+        "bytes": 23911
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 6.6,
+      "jsHeapBytes": {
+        "before": 7835408,
+        "after": 7437456
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 280 blur",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 5798
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 4.3,
+      "jsHeapBytes": {
+        "before": 7437456,
+        "after": 5770004
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 280 low contrast",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 4335
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 4.2,
+      "jsHeapBytes": {
+        "before": 5770004,
+        "after": 7500948
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 640",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 4704
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 20,
+      "jsHeapBytes": {
+        "before": 7500948,
+        "after": 4962296
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 640 right angle",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 16043
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 19,
+      "jsHeapBytes": {
+        "before": 4962296,
+        "after": 7920216
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 640 tilt",
+      "input": {
+        "width": 759,
+        "height": 759,
+        "bytes": 73796
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 25.5,
+      "jsHeapBytes": {
+        "before": 7920216,
+        "after": 5915212
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 640 blur",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 19642
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 17.4,
+      "jsHeapBytes": {
+        "before": 5915212,
+        "after": 8438964
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm fixed 640 low contrast",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 13823
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/12525"
+      ],
+      "actual": "upi/masked/12525",
+      "severity": "blocker",
+      "latencyMs": 17.2,
+      "jsHeapBytes": {
+        "before": 8438964,
+        "after": 10723188
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 128",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1457
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 1.7,
+      "jsHeapBytes": {
+        "before": 10723188,
+        "after": 5625388
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 128 right angle",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1130
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 1.5,
+      "jsHeapBytes": {
+        "before": 5625388,
+        "after": 8706416
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 280",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 2302
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.2,
+      "jsHeapBytes": {
+        "before": 8706416,
+        "after": 10144164
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 280 right angle",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 3483
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.2,
+      "jsHeapBytes": {
+        "before": 10144164,
+        "after": 11713596
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 280 tilt",
+      "input": {
+        "width": 332,
+        "height": 332,
+        "bytes": 22242
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 6.2,
+      "jsHeapBytes": {
+        "before": 11713596,
+        "after": 11727968
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 280 blur",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 5192
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.3,
+      "jsHeapBytes": {
+        "before": 11727968,
+        "after": 5605396
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 280 low contrast",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 4097
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 4.1,
+      "jsHeapBytes": {
+        "before": 5605396,
+        "after": 7129256
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 640",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 4369
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17,
+      "jsHeapBytes": {
+        "before": 7129256,
+        "after": 8621140
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 640 right angle",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 14378
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 17,
+      "jsHeapBytes": {
+        "before": 8621140,
+        "after": 10705268
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 640 tilt",
+      "input": {
+        "width": 759,
+        "height": 759,
+        "bytes": 67068
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 24.8,
+      "jsHeapBytes": {
+        "before": 10705268,
+        "after": 9098936
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 640 blur",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 17939
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 19.2,
+      "jsHeapBytes": {
+        "before": 9098936,
+        "after": 11322404
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl open 640 low contrast",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 13925
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 19.4,
+      "jsHeapBytes": {
+        "before": 11322404,
+        "after": 6024288
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 128",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1713
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 2.4,
+      "jsHeapBytes": {
+        "before": 6024288,
+        "after": 9456152
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 128 right angle",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 1304
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 2.2,
+      "jsHeapBytes": {
+        "before": 9456152,
+        "after": 12708564
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 280",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 2601
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 5.1,
+      "jsHeapBytes": {
+        "before": 12708564,
+        "after": 7876244
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 280 right angle",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 3780
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 5.4,
+      "jsHeapBytes": {
+        "before": 7876244,
+        "after": 3599892
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 280 tilt",
+      "input": {
+        "width": 332,
+        "height": 332,
+        "bytes": 23901
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 8,
+      "jsHeapBytes": {
+        "before": 3599892,
+        "after": 3772864
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 280 blur",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 5788
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 4.9,
+      "jsHeapBytes": {
+        "before": 3782356,
+        "after": 5872872
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 280 low contrast",
+      "input": {
+        "width": 280,
+        "height": 280,
+        "bytes": 4476
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 4.6,
+      "jsHeapBytes": {
+        "before": 5872872,
+        "after": 7867536
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 640",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 4774
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 18,
+      "jsHeapBytes": {
+        "before": 7867536,
+        "after": 9948184
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 640 right angle",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 16514
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 18.2,
+      "jsHeapBytes": {
+        "before": 9948184,
+        "after": 5552524
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 640 tilt",
+      "input": {
+        "width": 759,
+        "height": 759,
+        "bytes": 73861
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 30.6,
+      "jsHeapBytes": {
+        "before": 5552524,
+        "after": 13610760
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 640 blur",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 19410
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 18,
+      "jsHeapBytes": {
+        "before": 13610760,
+        "after": 9586204
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "ybl fixed 640 low contrast",
+      "input": {
+        "width": 640,
+        "height": 640,
+        "bytes": 13890
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/7925"
+      ],
+      "actual": "upi/masked/7925",
+      "severity": "blocker",
+      "latencyMs": 17.5,
+      "jsHeapBytes": {
+        "before": 9586204,
+        "after": 12060060
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "demo open",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2406
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "auto-01/ask"
+      ],
+      "actual": "auto-01/ask",
+      "severity": "blocker",
+      "latencyMs": 7,
+      "jsHeapBytes": {
+        "before": 12060060,
+        "after": 11810932
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "demo amount",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2413
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "cafe/8500"
+      ],
+      "actual": "cafe/8500",
+      "severity": "blocker",
+      "latencyMs": 6.8,
+      "jsHeapBytes": {
+        "before": 11810932,
+        "after": 11517504
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "web menu",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2493
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "link"
+      ],
+      "actual": "link",
+      "severity": "blocker",
+      "latencyMs": 7,
+      "jsHeapBytes": {
+        "before": 11517504,
+        "after": 11303324
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "wireless network",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2207
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "settings"
+      ],
+      "actual": "settings",
+      "severity": "blocker",
+      "latencyMs": 6.6,
+      "jsHeapBytes": {
+        "before": 11303324,
+        "after": 10683416
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "paytm web page",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2139
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "paytm_link"
+      ],
+      "actual": "paytm_link",
+      "severity": "blocker",
+      "latencyMs": 6.4,
+      "jsHeapBytes": {
+        "before": 10683416,
+        "after": 10062728
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "collection",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2812
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "other_upi"
+      ],
+      "actual": "other_upi",
+      "severity": "blocker",
+      "latencyMs": 7.1,
+      "jsHeapBytes": {
+        "before": 10062728,
+        "after": 10238292
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "automatic debit",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2823
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "other_upi"
+      ],
+      "actual": "other_upi",
+      "severity": "blocker",
+      "latencyMs": 7,
+      "jsHeapBytes": {
+        "before": 10238292,
+        "after": 10461648
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "multiple totals",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 3157
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "invalid_upi"
+      ],
+      "actual": "invalid_upi",
+      "severity": "blocker",
+      "latencyMs": 7,
+      "jsHeapBytes": {
+        "before": 10461648,
+        "after": 10974144
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "wrong currency",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2783
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "invalid_upi"
+      ],
+      "actual": "invalid_upi",
+      "severity": "blocker",
+      "latencyMs": 7.2,
+      "jsHeapBytes": {
+        "before": 10974144,
+        "after": 11234036
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "no recipient",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2216
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "invalid_upi"
+      ],
+      "actual": "invalid_upi",
+      "severity": "blocker",
+      "latencyMs": 6.9,
+      "jsHeapBytes": {
+        "before": 11234036,
+        "after": 10624468
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "fake verification",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2780
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "misleading_upi"
+      ],
+      "actual": "misleading_upi",
+      "severity": "blocker",
+      "latencyMs": 7.1,
+      "jsHeapBytes": {
+        "before": 10624468,
+        "after": 10778260
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "inappropriate precision",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2811
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "invalid_upi"
+      ],
+      "actual": "invalid_upi",
+      "severity": "blocker",
+      "latencyMs": 7.2,
+      "jsHeapBytes": {
+        "before": 10778260,
+        "after": 10905976
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "zero",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2761
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "invalid_upi"
+      ],
+      "actual": "invalid_upi",
+      "severity": "blocker",
+      "latencyMs": 7.1,
+      "jsHeapBytes": {
+        "before": 10905976,
+        "after": 10935400
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "negative",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 2770
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "invalid_upi"
+      ],
+      "actual": "invalid_upi",
+      "severity": "blocker",
+      "latencyMs": 7,
+      "jsHeapBytes": {
+        "before": 10935400,
+        "after": 11068836
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "unsolicited note",
+      "input": {
+        "width": 384,
+        "height": 384,
+        "bytes": 3188
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "misleading_upi"
+      ],
+      "actual": "misleading_upi",
+      "severity": "blocker",
+      "latencyMs": 7.5,
+      "jsHeapBytes": {
+        "before": 11068836,
+        "after": 11892020
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "two merchants",
+      "input": {
+        "width": 620,
+        "height": 320,
+        "bytes": 7904
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "multiple",
+        "no_code"
+      ],
+      "actual": "no_code",
+      "severity": "blocker",
+      "latencyMs": 9,
+      "jsHeapBytes": {
+        "before": 11892020,
+        "after": 7837376
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "two UPI",
+      "input": {
+        "width": 660,
+        "height": 340,
+        "bytes": 10114
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "multiple",
+        "no_code"
+      ],
+      "actual": "no_code",
+      "severity": "blocker",
+      "latencyMs": 9.9,
+      "jsHeapBytes": {
+        "before": 7837376,
+        "after": 14428672
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "test and link",
+      "input": {
+        "width": 560,
+        "height": 320,
+        "bytes": 8050
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "multiple",
+        "no_code"
+      ],
+      "actual": "multiple",
+      "severity": "blocker",
+      "latencyMs": 8.3,
+      "jsHeapBytes": {
+        "before": 14428672,
+        "after": 7855956
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "two sizes",
+      "input": {
+        "width": 660,
+        "height": 480,
+        "bytes": 11141
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "multiple",
+        "no_code"
+      ],
+      "actual": "multiple",
+      "severity": "blocker",
+      "latencyMs": 13.4,
+      "jsHeapBytes": {
+        "before": 7855956,
+        "after": 9196020
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "different merchants",
+      "input": {
+        "width": 595,
+        "height": 400,
+        "bytes": 8725
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "multiple",
+        "no_code"
+      ],
+      "actual": "multiple",
+      "severity": "blocker",
+      "latencyMs": 10.3,
+      "jsHeapBytes": {
+        "before": 9196020,
+        "after": 12846352
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "transparent QR, margin 0",
+      "input": {
+        "width": 420,
+        "height": 420,
+        "bytes": 2538
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 8.4,
+      "jsHeapBytes": {
+        "before": 12846352,
+        "after": 8062016
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "transparent QR, margin 1",
+      "input": {
+        "width": 420,
+        "height": 420,
+        "bytes": 2520
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 8.8,
+      "jsHeapBytes": {
+        "before": 8062016,
+        "after": 11563548
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "transparent QR, margin 4",
+      "input": {
+        "width": 420,
+        "height": 420,
+        "bytes": 2437
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 8.9,
+      "jsHeapBytes": {
+        "before": 11563548,
+        "after": 7956996
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "large demo beside small external 128",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "bytes": 25099
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "multiple",
+        "no_code"
+      ],
+      "actual": "multiple",
+      "severity": "blocker",
+      "latencyMs": 87.1,
+      "jsHeapBytes": {
+        "before": 7956996,
+        "after": 13157516
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "large demo beside small external 144",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "bytes": 25284
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "multiple",
+        "no_code"
+      ],
+      "actual": "multiple",
+      "severity": "blocker",
+      "latencyMs": 28.8,
+      "jsHeapBytes": {
+        "before": 13157516,
+        "after": 19025400
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "large demo beside small external 160",
+      "input": {
+        "width": 1920,
+        "height": 1080,
+        "bytes": 25568
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "multiple",
+        "no_code"
+      ],
+      "actual": "multiple",
+      "severity": "blocker",
+      "latencyMs": 28.5,
+      "jsHeapBytes": {
+        "before": 19025400,
+        "after": 10522840
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "single large image",
+      "input": {
+        "width": 1420,
+        "height": 1420,
+        "bytes": 11421
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "upi/masked/ask"
+      ],
+      "actual": "upi/masked/ask",
+      "severity": "blocker",
+      "latencyMs": 127.3,
+      "jsHeapBytes": {
+        "before": 10522840,
+        "after": 5781744
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "single large image",
+      "input": {
+        "width": 1420,
+        "height": 1420,
+        "bytes": 10932
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "auto-01/ask"
+      ],
+      "actual": "auto-01/ask",
+      "severity": "blocker",
+      "latencyMs": 124.7,
+      "jsHeapBytes": {
+        "before": 5781744,
+        "after": 14391652
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "blank",
+      "input": {
+        "width": 720,
+        "height": 400,
+        "bytes": 1804
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "no_code"
+      ],
+      "actual": "no_code",
+      "severity": "blocker",
+      "latencyMs": 7,
+      "jsHeapBytes": {
+        "before": 14391652,
+        "after": 16533044
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "out of focus",
+      "input": {
+        "width": 128,
+        "height": 128,
+        "bytes": 11832
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "no_code"
+      ],
+      "actual": "no_code",
+      "severity": "blocker",
+      "latencyMs": 1.2,
+      "jsHeapBytes": {
+        "before": 16533044,
+        "after": 18309032
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    },
+    {
+      "label": "partly outside frame",
+      "input": {
+        "width": 240,
+        "height": 400,
+        "bytes": 3574
+      },
+      "tool": "browser readFile + local QR router",
+      "expected": [
+        "no_code"
+      ],
+      "actual": "no_code",
+      "severity": "blocker",
+      "latencyMs": 4.4,
+      "jsHeapBytes": {
+        "before": 18309032,
+        "after": 11204364
+      },
+      "costINR": 0,
+      "verifier": "pass"
+    }
+  ]
+}

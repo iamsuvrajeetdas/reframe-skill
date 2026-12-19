@@ -1,0 +1,560 @@
+<!doctype html><html lang="en-IN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Agentic Wallet | What a scan can prove</title>
+<style>
+:root{color-scheme:light;--ink:#142f29;--paper:#f5f6f0;--line:#d3ddd4;--sub:#46625a;--green:#14694e;--lime:#cefa80;--warn:#974516}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.53}main{max-width:1176px;margin:auto;padding:20px 32px 72px}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--ink)}h1,h2,h3,p{margin:0}p+p,p+table,p+ol,table+p,ol+p,blockquote+p{margin-top:17px}
+header,.top,nav,.tabs,.mini,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin-bottom:20px;font-weight:650}header span,.eyebrow,footer,.mini{font-size:12px;text-transform:uppercase;letter-spacing:1.1px;font-weight:700}
+header span,footer{color:var(--sub)}h1{letter-spacing:-.045em;line-height:1.04;font-size:clamp(34px,5.2vw,64px);font-weight:650;margin:15px 0}
+.hero{border-radius:23px;background:var(--ink);color:#fafeef;padding:clamp(20px,4vw,46px);position:relative}
+.hero p{color:#d3e6da;font-size:clamp(16px,2vw,19px);max-width:790px}.eyebrow{color:var(--lime)}
+.flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:28px 0 0}
+.flow li{display:grid;gap:5px;border-top:2px solid #628178;padding-top:12px;align-content:start}.flow li:first-child{border-color:var(--lime)}.flow strong{font-size:18px}.flow small{color:#cbddd3;line-height:1.45;font-size:14px}.flow b{font-size:12px;letter-spacing:.6px;color:#f9ca8d}.flow li:first-child b{color:var(--lime)}
+nav,.tabs{justify-content:flex-start;gap:6px}nav{margin:17px 0 12px}nav a,.tabs button{border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);padding:9px 14px;font:inherit;font-weight:550;font-size:14px;text-decoration:none;cursor:pointer}
+nav a:hover,.tabs button:hover{border-color:var(--green)}.tabs button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+section{margin-top:30px;padding-top:24px;border-top:1px solid #bcc9c1;scroll-margin-top:8px}section:first-of-type{border-top:none;margin-top:0}
+h2{font-size:clamp(24px,3.3vw,35px);line-height:1.15;letter-spacing:-.035em;margin-bottom:15px}h3{margin:25px 0 10px;font-size:21px;letter-spacing:-.024em}section>p{max-width:94ch}table{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;font-size:15px;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:white}
+td,th{padding:14px 16px;text-align:left;vertical-align:top;overflow-wrap:anywhere}td{border-top:1px solid var(--line)}th{background:#e5ece5;font-size:13px}td:first-child{font-weight:600;width:24%}th:first-child{width:25%}td:not(:first-child){color:#25493f}
+#codes th:first-child{width:35%}#codes th:nth-child(2){width:16%}.pill{color:var(--green);background:#e6f6e9;border-radius:6px;padding:3px 7px;display:inline-block;font-size:13px;font-weight:650}
+.pill.warn{color:#863a13;background:#ffedda}.pill.neutral{color:#334989;background:#e9edff}
+#work th:first-child{width:15%}#work th:nth-child(2){width:24%}#work th:nth-child(3){width:31%}
+.tabs{margin:18px 0 10px}.mini{margin-top:13px;color:var(--sub)}.band{display:flex;height:12px;border-radius:7px;overflow:hidden;margin:18px 0 10px;gap:3px}.band span{background:#155947}.band span:nth-child(2){background:#4d9783}.band span:nth-child(3){background:#bc6e30}.band span:nth-child(4){background:#6977a4}.band .dim{opacity:.21}
+blockquote{margin:15px 0;padding:20px;background:#e5efdf;border-radius:10px;font-weight:500}li+li{margin-top:8px}.flow li{margin:0}
+code{font-size:.89em;overflow-wrap:anywhere}footer{margin-top:32px;padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:760px){
+main{padding:14px 14px 34px}.flow{grid-template-columns:1fr;gap:12px;margin-top:18px}.flow li{padding-top:8px;gap:2px}.flow strong{font-size:16px}header{display:block;margin-bottom:12px}header span{display:block;font-size:10px;margin-top:5px}
+table,tbody,tr,td{display:block;width:100%!important}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}table{background:transparent;border:none}tr{border:1px solid var(--line);background:white;border-radius:12px;margin-bottom:12px;overflow:hidden}td{border:none;padding:9px 14px}td:first-child{background:#e5ece5}td:last-child{padding-bottom:15px}td+td:before{content:attr(data-label);display:block;font-weight:600;color:var(--sub);font-size:12px;margin-bottom:3px}.tabs button,nav a{font-size:13px;padding:10px 11px}section{margin-top:20px;padding-top:19px}
+}
+@media print{body{background:white;font-size:10pt}main{padding:0}.tabs,nav,footer,.band,.mini{display:none}.stage[hidden]{display:block}.hero{background:white;color:var(--ink);border:1px solid var(--line);padding:16px}.hero *{color:var(--ink)!important}h1,h2,h3{break-after:avoid}tr,blockquote{break-inside:avoid}td,th{padding:7px;font-size:9pt}section{break-before:page}.flow{margin-top:10px}}
+</style></head><body><main id="top">
+<header>Agentic Wallet <span>Lenskart · Vision Hack &nbsp; / &nbsp; 19 Dec 2026</span></header>
+<div class="hero"><div class="eyebrow">Payment readiness &nbsp; / &nbsp; Demo credits only</div>
+<h1>What a scan can prove</h1>
+<p>The shared Paytm QR was readable. The wallet still needs a trusted provider to verify the recipient and pay a shop from prepaid funds.</p>
+<ol class="flow">
+<li><b>01 &nbsp; PASSED</b><strong>Read the code</strong><small>5 of 5 reads · 61 ms median<br>Desktop Chrome, one screenshot</small></li>
+<li><b>02 &nbsp; BLOCKED</b><strong>Verify the merchant</strong><small>Printed name only<br>Awaiting a payer-side lookup</small></li>
+<li><b>03 &nbsp; DISABLED</b><strong>Transfer money</strong><small>Zero debit on this scan<br>Demo credits work with test shops</small></li>
+</ol></div>
+<nav aria-label="Review sections"><a href="#work">22 priorities</a><a href="#codes">QR rules</a><a href="#read">Scan results</a><a href="#route">Wallet options</a><a href="#voice">Voice and approval</a><a href="#proof">Test evidence</a><a href="#brief">Build brief</a></nav><section id="work"><h2>01 · Prioritised wallet backlog</h2><p>Each row is unfinished work. The first four can be prototyped with fictional money. All partner and launch gates must be addressed before a real-money release. Priority reflects risk to the wearer, then impact on the demo.</p><div class="band" aria-hidden="true"><span style="flex:4"></span><span style="flex:7"></span><span style="flex:7"></span><span style="flex:4"></span></div><div class="tabs" role="group" aria-label="Priorities by stage"><button type="button" data-pick="0" aria-pressed="true">All 22</button><button type="button" data-pick="1" aria-pressed="false">Local · 4</button><button type="button" data-pick="2" aria-pressed="false">Partner · 7</button><button type="button" data-pick="3" aria-pressed="false">Pilot · 7</button><button type="button" data-pick="4" aria-pressed="false">Agent skills · 4</button></div><div class="mini" role="status" aria-live="polite">22 items · All stages</div><div class="stage"><h3>Build locally next</h3>
+<table>
+<thead>
+<tr>
+<th>ID and owner</th>
+<th>Gap today</th>
+<th>Build next</th>
+<th>Proof of completion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01 · Wallet</td>
+<td>A repeated approval is safe. A new scan can create a second legitimate debit.</td>
+<td><strong>Recent-payment warning.</strong> Match wallet, recipient, amount and recent time. Offer “Check receipt” first. Distinguish a new invoice.</td>
+<td>A second scan of the same ₹85 asks before a new review. An unpaid second order still works with fresh consent.</td>
+</tr>
+<tr>
+<td>02 · Payments</td>
+<td>Demo merchants work. Actual external UPI codes have no trusted resolver.</td>
+<td><strong>Merchant verification simulator.</strong> Test a matching shop, personal address, inactive account, swapped label, lookup outage and changed recipient using synthetic addresses only.</td>
+<td>Unknown or mismatched results stop without a proposal. A positive fixture is announced as simulated. No real QR is promoted to a test shop.</td>
+</tr>
+<tr>
+<td>03 · Ledger</td>
+<td>Only the payer debit is recorded in the demo.</td>
+<td><strong>Two-sided test ledger.</strong> Pair the debit with a test merchant credit or clearing entry, using the same reference. Show confirmation status independently.</td>
+<td>Balances reconcile to the paise after restart, parallel requests and reversal. No success on a half-written transfer.</td>
+</tr>
+<tr>
+<td>04 · Voice</td>
+<td>Repeats and corrections exist. Traffic, languages, paise and false starts need realistic trials.</td>
+<td><strong>One-question repair.</strong> Resolve “fifteen or fifty?” before creating a review. Stop on an interrupted readback.</td>
+<td>Test Hindi, English and Hinglish. A wrong amount never reaches a debit. Correction, cancellation and stale clicks invalidate old authority.</td>
+</tr>
+</tbody>
+</table></div><div class="stage"><h3>Obtain from the payment partner</h3>
+<table>
+<thead>
+<tr>
+<th>ID and owner</th>
+<th>Gap today</th>
+<th>Build next</th>
+<th>Proof of completion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>05 · Partnerships</td>
+<td>The bank connector is disabled and test-only.</td>
+<td>Secure an issuer-backed sandbox with payer permissions, KYC scope, allowed device types and QR eligibility.</td>
+<td>Written scope plus sandbox tests for a merchant and a personal recipient. Establish the exact source of funds.</td>
+</tr>
+<tr>
+<td>06 · Identity</td>
+<td>A QR name can be typed by anyone.</td>
+<td>Resolve the recipient and merchant status through the partner. Bind the verified ID, display name, bill, amount, currency and expiry to the review.</td>
+<td>A printed familiar name with a different registered destination stops. A changed record triggers a new readback and approval.</td>
+</tr>
+<tr>
+<td>07 · Funding</td>
+<td>₹500 initial credits and bank top-ups are fictional.</td>
+<td>Add owner verification, explicit top-up, pending and failed loads, limits and issuer balance reconciliation.</td>
+<td>A delayed load never increases spendable balance prematurely. A duplicate confirmation credits once. Insufficient funds never trigger a bank debit.</td>
+</tr>
+<tr>
+<td>08 · Authentication</td>
+<td>Browser passkeys show local control. A simulated click cannot authenticate a bank transaction.</td>
+<td>Bind the partner challenge to this exact payment. Use the partner’s permitted device and step-up flow.</td>
+<td>Expired approval, recipient change, wrong device and revoked authority all fail before the debit. Never collect a PIN by voice.</td>
+</tr>
+<tr>
+<td>09 · Payment</td>
+<td>No third-party payer submission or settlement exists.</td>
+<td>Persist a unique reference before submission. Check the authoritative result, recipient, amount and currency.</td>
+<td>One authorised sandbox debit, a matching status result and a traceable reference. Dropping the response never starts another debit.</td>
+</tr>
+<tr>
+<td>10 · Operations</td>
+<td>Local rechecks are limited. External status can arrive late or out of order.</td>
+<td>Durable pending queue, authenticated callbacks, status polling and daily reconciliation against issuer records.</td>
+<td>Simulate restart, late success, duplicates, expiry and contradictory statuses. Unknown remains pending until resolved.</td>
+</tr>
+<tr>
+<td>11 · Support</td>
+<td>No real refund, reversal or dispute lifecycle.</td>
+<td>Link the original reference to reversals, partial refunds and disputes. Verify each credit and give a support reference.</td>
+<td>No credit from a screenshot. Total refunded cannot exceed the original payment. Repeated events cannot credit twice.</td>
+</tr>
+</tbody>
+</table></div><div class="stage"><h3>Prove before live use</h3>
+<table>
+<thead>
+<tr>
+<th>ID and owner</th>
+<th>Gap today</th>
+<th>Build next</th>
+<th>Proof of completion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12 · Device security</td>
+<td>One local owner and operator pause. No production pairing or lost-glasses flow.</td>
+<td>Secure pairing, wearer verification, remote freeze, revocation, re-enrolment and spending alerts.</td>
+<td>A revoked pair cannot use a previously prepared payment. New device recovery requires independent authentication.</td>
+</tr>
+<tr>
+<td>13 · Privacy</td>
+<td>The encrypted journal lives in the browser. Its same-origin key remains usable by app code.</td>
+<td>Phone secure storage, minimal retention, account isolation, masked telemetry and a clear deletion policy.</td>
+<td>Lock, stale state, restore, corruption and account changes fail safely. Receipts survive supported recovery. Raw frames, voice and secrets stay out of logs.</td>
+</tr>
+<tr>
+<td>14 · Offline</td>
+<td>An unlocked session can read cached data. Cold unlock depends on the service.</td>
+<td>Show last-sync time, pending holds and original references. Design recovery for restart and reconnection.</td>
+<td>In airplane mode, answer from the last verified record or say unknown. No offline spending, background debit or automatic retry on reconnect.</td>
+</tr>
+<tr>
+<td>15 · Risk</td>
+<td>Fixed demo limits and a global pause only.</td>
+<td>Add user limits below issuer caps, rapid-repeat checks, first-time recipient review, per-device freeze and alerts.</td>
+<td>The stricter cap wins. Simultaneous checkouts cannot exceed it. Risk escalation opens a fresh approved phone flow or stops.</td>
+</tr>
+<tr>
+<td>16 · Hardware</td>
+<td>Browser camera, audio and clicks have been simulated.</td>
+<td>Connect real SDK events. Keep capture brief on glasses. Run decoding fallback, speech, policy and journal on the phone.</td>
+<td>Measure first scan, retries, speech, provider lookup, click, receipt, memory and battery on hardware. Compare against phone checkout in the same conditions.</td>
+</tr>
+<tr>
+<td>17 · Product</td>
+<td>The phone-in-bag problem is a founder observation. Payment frequency and merchant eligibility are unknown.</td>
+<td>Observe riders, shop visitors and event queues. Count all attempts, including personal QRs and low light.</td>
+<td>Report eligible attempts, completion without reaching for the phone, time saved, trust and repeat use. Do not present projected adoption as interviews.</td>
+</tr>
+<tr>
+<td>18 · Quality</td>
+<td>Local tests cannot establish field safety or economics.</td>
+<td>Monitor wrong-recipient reports, disputed duplicates, unresolved payments, false blocks, scan failures and support costs.</td>
+<td>Freeze affected writes on a wrong debit, false success or privacy incident. Convert every confirmed failure into a redacted regression before resuming.</td>
+</tr>
+</tbody>
+</table></div><div class="stage"><h3>Add agent skills after payment safety</h3>
+<table>
+<thead>
+<tr>
+<th>ID and owner</th>
+<th>Gap today</th>
+<th>Build next</th>
+<th>Proof of completion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>19 · Budget</td>
+<td>The app computes current spending room. A conversation budget is informational.</td>
+<td><strong>Protect my ride home.</strong> Allow the wearer to reserve an amount for a purpose. Explain which limit binds before shopping.</td>
+<td>A chosen reserve prevents a purchase that would consume it. Lifting the reserve requires explicit approval.</td>
+</tr>
+<tr>
+<td>20 · Shopping</td>
+<td>One reference photo, two demo products and illustrative offers.</td>
+<td>Ask “When do you need it?” Compare exact pack, delivered total, stock and ETA at a verified store. Offer similar items only with permission.</td>
+<td>If ten-minute delivery is requested and unavailable, ask before widening. A search listing alone never becomes an order.</td>
+</tr>
+<tr>
+<td>21 · Checkout</td>
+<td>Seller quotes, dispatch and returns have no real connection.</td>
+<td>Refresh a trusted, expiring quote and match the merchant before approval. Monitor both order and payment status.</td>
+<td>A changed price, quantity, address, ETA or seller needs fresh consent. A failed order after debit goes to recovery, never a second attempt.</td>
+</tr>
+<tr>
+<td>22 · Insights</td>
+<td>Consumers can ask basic balance and receipt questions.</td>
+<td>“What did I spend at the event?” and “Did this shop refund me?” Use consented ledger facts, with an option to forget conversational context.</td>
+<td>Totals distinguish final debits, holds and settled refunds. No invented recipient confirmation or unverified savings.</td>
+</tr>
+</tbody>
+</table></div></section><section id="codes"><h2>02 · Which codes get through?</h2><p>Classify the decoded content locally. A Paytm, PhonePe, Google Pay or BHIM sticker alone says nothing about who owns the destination. Recognising a payment format permits a preview at most. The live transfer path stays off.</p>
+<table>
+<thead>
+<tr>
+<th>Scan or situation</th>
+<th>Decision today</th>
+<th>Why and what the wearer hears</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supported UPI payment with no amount</td>
+<td>Preview</td>
+<td>“UPI code. Unverified. Say the amount for a preview.” Never infer the fare from past trips.</td>
+</tr>
+<tr>
+<td>Supported UPI payment with an amount</td>
+<td>Preview</td>
+<td>Show the exact rupees and paise. A conflicting spoken amount stops the flow. A number alone cannot prove invoice validity or freshness.</td>
+</tr>
+<tr>
+<td>Name, merchant category, merchant ID or signature text in a UPI code</td>
+<td>Preview</td>
+<td>Ignore claims of authority. Mask the address. A signature field has no value here as proof.</td>
+</tr>
+<tr>
+<td>Suspected personal UPI code, including the shared screen</td>
+<td>Preview</td>
+<td>No transfer. Require an independent merchant decision before any future merchant-only payment.</td>
+</tr>
+<tr>
+<td>Known demo payee without a total</td>
+<td>Demo only</td>
+<td>“How much?” Read back the directory name and fare. Require fresh approval and local verification.</td>
+</tr>
+<tr>
+<td>₹85 sample café code or active, one-use demo invoice</td>
+<td>Demo only</td>
+<td>Check the fixed sample or resolve the server bill, lock the amount and review. Refuse expired or consumed bills.</td>
+</tr>
+<tr>
+<td>Paytm short link, website, login, app deep link or redirect to UPI</td>
+<td>Block</td>
+<td>“Link blocked. Ask for a UPI QR.” Never open, fetch, follow or pass it to another app. Even a legitimate payment link is outside this scanner.</td>
+</tr>
+<tr>
+<td>Collect request, mandate, auto-pay or account-linking code</td>
+<td>Block</td>
+<td>“Only one-time UPI payments can be previewed.” Never create a recurring permission or approve a request in this flow.</td>
+</tr>
+<tr>
+<td>Wi-Fi, sign-in, contact, telephone, SMS, calendar, text, crypto or an unknown code</td>
+<td>Block</td>
+<td>Leave settings, browser and wallet untouched. Nothing is sent to a model.</td>
+</tr>
+<tr>
+<td>Mixed currency, duplicate amount, zero or invalid amount, nested link, malformed fields</td>
+<td>Block</td>
+<td>Ask for a fresh QR. Never pick one value or silently round.</td>
+</tr>
+<tr>
+<td>Common fake verification, payment-success or PIN/refund instructions in the label or note</td>
+<td>Block</td>
+<td>“Suspicious instructions or claims. Never share a PIN or OTP.” The wording check is supplementary and can miss phrases or flag a legitimate name.</td>
+</tr>
+<tr>
+<td>Bharat QR, EMV-style data or another unsupported payment format</td>
+<td>Block</td>
+<td>“Unsupported code.” Ask for a supported UPI QR. The build cannot authenticate these formats or classify them as fraudulent.</td>
+</tr>
+<tr>
+<td>Multiple detected codes, glare, crop or no decode during a payment scan</td>
+<td>Rescan</td>
+<td>“Show one full code.” Stop capture after recognition or timeout. A failed scan cannot start shopping.</td>
+</tr>
+<tr>
+<td>Product photo with a detected QR</td>
+<td>Stop shopping</td>
+<td>Ask for a product-only picture or a spoken product description. An undetected code is still possible. The current photo matcher runs locally.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Enforcement.</strong> Only a recognised local demo merchant or server-resolved demo invoice can enter the QR debit flow. A model never decides what is payable. The backend separately checks the merchant, review, proof and limits. Other scanned codes cannot post a debit, queue a draft, redirect the browser or supply shopping instructions. Brand lists and suspicious-word matching are weak signals. The enforceable rule is a narrow list of accepted operations. <a href="https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html">OWASP input validation</a> · <a href="https://support.google.com/pay/india/answer/16920407">Google Pay safety</a> · <a href="https://support.google.com/pay/india/answer/15128460?hl=en-GB">Google Pay Circle setup QR</a></p></section><section id="read"><h2>03 · Your Paytm scan</h2><p><strong>One screenshot, five successful reads.</strong> The code contains a UPI payment address and a label. It carries no amount. It appears on a personal receive screen. The picture cannot establish whether the account is active, accepts this funding source, or is an eligible merchant. The on-screen badge and activation prompt settle none of those questions.</p>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Evidence</th>
+<th>What the agent should do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Did the scanner recognise it?</td>
+<td>Yes. The web app masked the address and asked for an amount in all five runs.</td>
+<td>Say “UPI code. Payee unverified. Preview only.”</td>
+</tr>
+<tr>
+<td>Can we verify the merchant?</td>
+<td>No live payer service is connected. A printed name and category can be supplied by the code creator.</td>
+<td>Keep approval unavailable. Never read the label as a verified name.</td>
+</tr>
+<tr>
+<td>Can we demonstrate a debit?</td>
+<td>Yes, on a separate test merchant or invoice. A test ₹160 fare reduces ₹500 to ₹340.</td>
+<td>Label the receipt as demo credits. Never map a personal QR to a demo merchant.</td>
+</tr>
+<tr>
+<td>Can a shop spend those credits?</td>
+<td>No. The local ledger records a simulated debit. There is no merchant settlement account.</td>
+<td>Require an issuer, an eligible merchant, approved authentication and a confirmed provider outcome.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Why the distinction matters.</strong> A driver may display a personal UPI code. Even perfect scanning would leave that ride unsupported under a merchant-only policy. Measure how many real-world fares have an eligible merchant code before claiming that glasses cover auto rides. Start a pilot at staffed counters or events where eligibility can be checked in advance.</p>
+<p><strong>What to ask the mentor</strong> — “Which partner offers a payer-side UPI sandbox for a prepaid wallet? Can we resolve a registered name and merchant eligibility, approve a test debit from wallet funds, check its status and simulate a reversal? Do you have test QRs with and without amounts, plus one personal code that must be declined?”</p>
+<p>A partner name, documentation link and approved test fixtures are sufficient to start. A second shop photo with permission is useful for camera tests only. No bank details, PIN, OTP, API secret or real payment is needed.</p></section><section id="route"><h2>04 · Which wallet model fits?</h2><table>
+<thead>
+<tr>
+<th>Model or product</th>
+<th>What carries over</th>
+<th>What it does not establish</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.mobikwik.com/pocket-upi">MobiKwik Pocket UPI</a> and <a href="https://www.aboutamazon.in/news/retail/how-to-use-amazon-pay-balance">Amazon Pay Balance</a></td>
+<td>Closest product references. Load a spendable balance and select it for eligible UPI purchases. Keep a hard rule against switching to bank funds.</td>
+<td>A consumer feature gives our app no integration rights. Check issuer eligibility, KYC, usable balance types and device support.</td>
+</tr>
+<tr>
+<td><a href="https://support.google.com/pay-offline-merchants/answer/9232116?hl=en-IN">Google Pay for Business</a>, <a href="https://www.phonepe.com/business-solutions/offline-merchant/partner-program/">PhonePe</a> and <a href="https://www.paytmpayments.com/docs/dynamic-qr-code-payments/">Paytm QR</a></td>
+<td>Interoperable UPI acceptance and static or dynamic QR experiences. Check whether a total is present.</td>
+<td>The brand cannot authenticate the merchant. A merchant checkout API lets a shop collect on its own orders.</td>
+</tr>
+<tr>
+<td><a href="https://paytm.com/support/upi/how-to-verify-upi-id-before-sending-money-paytm">Paytm recipient verification</a> and <a href="https://www.paytmpayments.com/docs/api/validate-vpa/">Validate VPA</a></td>
+<td>A payer should check a resolved, registered recipient name before approval.</td>
+<td>Paytm documents its Validate VPA API for a user address in a collect flow. That endpoint alone cannot establish merchant eligibility or give us payer authority.</td>
+</tr>
+<tr>
+<td><a href="https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12156">RBI prepaid directions</a> and <a href="https://rbi.org.in/Scripts/RTGS_Notification.aspx?Id=12756">UPI access update</a></td>
+<td><strong>Recommended route.</strong> Work with an approved issuer for full-KYC, UPI-enabled prepaid funds. Obtain a supported authentication flow.</td>
+<td>Closed-system value restricted to the issuer’s own goods cannot settle outside merchants. A local passkey alone cannot authorise bank or issuer funds.</td>
+</tr>
+<tr>
+<td><a href="https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf">NPCI UPI Circle for devices, OC 201B</a></td>
+<td>A separate route for permitted devices, including smart glasses. The circular specifies explicit action and domestic person-to-merchant payments.</td>
+<td>Delegated spending authority differs from a loaded wallet. Do not assume the glasses, app or a prepaid funding combination is approved.</td>
+</tr>
+<tr>
+<td><a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11987">RBI QR infrastructure</a> and <a href="https://www.emvco.com/emv-technologies/qr-codes/">EMVCo QR formats</a></td>
+<td>UPI QR and Bharat QR are separate schemes. Structured merchant-presented codes require compatible handling.</td>
+<td>A prefix alone cannot identify or verify Bharat QR. Add a scheme only with its own approved parser, test set and partner.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ownership choice.</strong> Lenskart can own the interaction, spend policy, agent, device connection, recovery and evaluation. The regulated issuer or payment partner must handle the functions it authorises, including account and merchant checks, funding, payment authentication and settlement. Validate the precise arrangement with that partner before a pilot. No dependency on a competing agentic wallet is required for our prototype.</p></section><section id="voice"><h2>05 · What the agent may do</h2><p><strong>Glasses</strong> capture one frame after a deliberate press, speak a short result, accept repeat or cancel, then return to idle. A second deliberate press after readback requests approval. A double press gives details. This describes the intended SDK behaviour. The working surface is a local web app.</p>
+<p><strong>Phone</strong> should own heavier image processing, local speech, encrypted records and the connection to the wallet service. <strong>Wallet service</strong> decides if a write is allowed. <strong>Partner</strong> verifies live identity, payment authority and outcome. <strong>Agent</strong> can propose, explain and check status. It cannot grant itself authority to pay, top up, refund, order or change limits.</p>
+<table>
+<thead>
+<tr>
+<th>Moment</th>
+<th>Short voice example</th>
+<th>Independent decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verified reusable merchant code</td>
+<td>“Station Café. How much?”</td>
+<td>Require one precise amount. Use the provider name in a live flow.</td>
+</tr>
+<tr>
+<td>Verified bill or final spoken amount</td>
+<td>“Station Café. ₹85. Click to confirm.”</td>
+<td>Arm after readback. Bind merchant, amount and expiry. Recheck funds before writing.</td>
+</tr>
+<tr>
+<td>The wearer says “repeat”</td>
+<td>“Station Café. ₹85.”</td>
+<td>Repeat without extending approval or creating a new transaction.</td>
+</tr>
+<tr>
+<td>Driver disputes a payment offline</td>
+<td>“₹160 pending. Don’t pay again.”</td>
+<td>Read the encrypted journal. Keep unknown, debited and confirmed separate. Recheck the original reference on reconnect.</td>
+</tr>
+<tr>
+<td>Same payment just appeared</td>
+<td>“₹85 just paid here. Check receipt?”</td>
+<td>Proposed warning. Require a deliberate new purchase if the first one succeeded.</td>
+</tr>
+<tr>
+<td>₹263 balance, ₹287 spent today</td>
+<td>“₹13 available today.”</td>
+<td>Minimum of ₹263 balance, ₹200 single cap and ₹13 remaining daily allowance. Offline or unresolved means no new spend.</td>
+</tr>
+<tr>
+<td>Both speed and cost matter</td>
+<td>“₹77 in 45 minutes, or ₹80 in eight?”</td>
+<td>Illustrative prices only. If ASAP means ten minutes, exclude the slower offer. The choice starts review.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Payment state model for the partner build</strong></p>
+<ol>
+<li><strong>Scan → classify.</strong> Release the camera. Block links and unsupported actions. Keep shopping separate.</li>
+<li><strong>Resolve → quote.</strong> Check merchant, bill and amount. Stop on ambiguity. While checking eligibility, the agent can ask for a missing amount without creating a debit.</li>
+<li><strong>Review → approve.</strong> Speak trusted name and total. Revoke on correction, new scan or timeout. Obtain the required partner approval.</li>
+<li><strong>Record pending → submit once.</strong> Allocate one reference, reserve spendable funds and persist the attempt. After an uncertain result, query the same reference.</li>
+<li><strong>Confirm, fail or reconcile.</strong> Only a verified outcome closes the attempt. A local debit cannot prove merchant receipt. A confirmed reversal is a separate linked entry.</li>
+</ol></section><section id="proof"><h2>06 · Evidence and release decision</h2><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Outcome</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supplied screenshot, network blocked during input</td>
+<td>12/12 including 5/5 reads</td>
+<td>Median 61.36 ms from file input to preview. Range 59.08–94.89 ms. Test amount ₹10.25. No outgoing request or balance change.</td>
+</tr>
+<tr>
+<td>Expanded local tests before the fix</td>
+<td>47/48, including 226/234 regressions</td>
+<td>Seven new refusal explanations were missing. One group of misleading claims could reach the unverified preview.</td>
+</tr>
+<tr>
+<td>Updated local tests</td>
+<td>48/48, including 234/234 regressions</td>
+<td>15 dedicated QR policy tests. Only defined, synthetic inputs exercised.</td>
+</tr>
+<tr>
+<td>One command with 100 synthetic fares</td>
+<td>692/692, including 234/234 regressions</td>
+<td>No blockers. The regression suite is included in the result. Counts overlap and must not be added.</td>
+</tr>
+<tr>
+<td>Desktop Chrome with synthetic camera and virtual passkey</td>
+<td>50/50, zero external requests</td>
+<td>Nine new generated refusal cases. Simulated camera preview 332 ms in this run. No real biometric or phone timing.</td>
+</tr>
+<tr>
+<td>Fresh local ledger checks</td>
+<td>3/3 observed transitions</td>
+<td>₹500 → ₹415 on a fresh ₹85 approval → ₹415 on replay → ₹330 on a distinct new approval. This motivates the recent-payment warning.</td>
+</tr>
+<tr>
+<td>Existing HTTP ledger stress trace</td>
+<td>1,640 requests across 88 simulated wallets, zero recorded ledger violations</td>
+<td>Local SQLite only. No live issuer, glasses, device battery or production throughput claim.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Performance limits.</strong> The suite requires 100% pass, zero blockers and zero external requests. Local acceptance steps have a 500 ms ceiling, with 30 seconds for the run. Browser checks allow 8 seconds each, 5 seconds for camera preview and 60 seconds overall. The separate screenshot check allows 3 seconds per step. Observed JS heap changes over the five screenshot reads ranged from +0.08 to +6.09 MiB. Garbage collection affects these snapshots. They exclude native camera buffers, full process memory and device power. The offline runs used ₹0 in variable API calls. No live Gemini or payment cost was measured.</p>
+<p><strong>Launch judgment.</strong> Demonstrate the bounded wallet now. Withhold real spending until the issuer path, authentication, reconciliation, privacy controls and hardware tests are proven. A wrong debit, duplicate debit, false success or disclosure blocks release. A confusing refusal is major. Minor wording issues can ship behind the same safety checks.</p>
+<p><strong>Judge-facing measurement.</strong> Compare phone and glasses on the same real-world tasks. Report the fraction of all attempts that complete correctly without reaching for the phone, the share of codes that are eligible, median and slowest-decile time, and disputed payments. Track incremental contribution from verified purchases and retention less issuer, inference, support, fraud and fulfilment costs. Payment volume alone is not revenue. Cost per successful task must include failed attempts. No production margin or L5 score is established.</p></section><section id="brief"><h2>07 · Reframed build brief</h2><blockquote>
+<p>Build a prepaid-first wallet for someone whose phone is in their bag. The agent can identify an eligible payment, ask for missing details, explain the available balance, and recover the original receipt. A separate service must verify the recipient, bind one approval to the exact total and submit once. Every unknown, changed or ambiguous fact pauses spending. Shopping can recommend what fits a verified budget and deadline. Only the wearer can approve a specific purchase. Measure success by correct, confirmed transactions completed without reaching for the phone.</p>
+</blockquote>
+<h3>Eight terms that change the build</h3>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Plain meaning in this product</th>
+<th>What to ask engineering for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · <a href="https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12156">Prepaid payment instrument</a></td>
+<td>A regulated way to spend previously loaded value.</td>
+<td>Prove wallet-only funding with a participating issuer.</td>
+</tr>
+<tr>
+<td>2 · <a href="https://paytm.com/support/upi/how-to-verify-upi-id-before-sending-money-paytm">Payee verification</a></td>
+<td>Check the registered recipient before a user pays.</td>
+<td>Return the trusted name separately from the label on the code.</td>
+</tr>
+<tr>
+<td>3 · <a href="https://www.npci.org.in/uploads/UPI_OC_No_201_B_FY_2025_26_Addendum_to_NPCI_UPI_2024_25_OC_201_Introduction_of_Io_T_devices_software_on_UPI_Circle_09ec83c893.pdf">Person-to-merchant payment</a></td>
+<td>A payment to an eligible merchant, abbreviated P2M.</td>
+<td>Prove destination type and device eligibility separately.</td>
+</tr>
+<tr>
+<td>4 · <a href="https://www.paytmpayments.com/docs/dynamic-qr-code-payments/">Dynamic QR</a></td>
+<td>An order-specific code can carry the amount due.</td>
+<td>Resolve bill ID, merchant, amount, expiry and paid status.</td>
+</tr>
+<tr>
+<td>5 · <a href="https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html">Transaction authorisation</a></td>
+<td>Approval belongs to one defined operation.</td>
+<td>Invalidate the approval if a critical field changes.</td>
+</tr>
+<tr>
+<td>6 · <a href="https://docs.stripe.com/api/idempotent_requests">Idempotency</a></td>
+<td>Processing the same request again must not move money twice.</td>
+<td>Give each payment one durable key and test retries after a lost reply.</td>
+</tr>
+<tr>
+<td>7 · <a href="https://www.paytmpayments.com/docs/api/v3/transaction-status-api/">Transaction status</a></td>
+<td>Check what happened to an existing order by its reference.</td>
+<td>Obtain the equivalent payer-side lookup and reconcile uncertain results.</td>
+</tr>
+<tr>
+<td>8 · <a href="https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html">Allowlist</a></td>
+<td>Define the few operations the wallet understands and refuse everything else.</td>
+<td>Make unknown inputs inert even if they look official.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Two useful engineering parallels.</strong> Sign-in systems teach us to separate proving who is present from authorising a particular transaction. A successful unlock alone cannot grant unrestricted spending. Reliable APIs teach us to reuse a request key after a lost response. That key cannot detect an accidental second purchase made with a new ID, which is why the agent needs a recent-payment warning.</p>
+<p><strong>Local evidence map.</strong> Scanner and routing live in <code>public/senses.js</code>, <code>public/upi.js</code> and <code>public/router.js</code>. The spend and write checks live in <code>public/spend.js</code>, <code>web.mjs</code>, <code>invoice.mjs</code> and <code>server.mjs</code>. See <code>public/journal.js</code> and <code>public/context.js</code> for offline history, <code>bank-port.mjs</code> for the disabled connector, and <code>qr-guard.test.mjs</code> plus <code>browser-eval.mjs</code> for the new cases. Run <code>node run.mjs evidence/100-fares.json</code> from the source folder with Node 22.22 or later and Chrome. The real screenshot is excluded from the build.</p></section>
+<footer>Local wallet review · No personal QR data included <a href="#top">Back to top ↑</a></footer>
+<script>
+const stages=Array.from(document.querySelectorAll(".stage")),buttons=Array.from(document.querySelectorAll("[data-pick]"))
+buttons.forEach((b,i)=>b.addEventListener("click",()=>{
+ buttons.forEach(t=>t.setAttribute("aria-pressed",String(t===b)))
+ stages.forEach((s,j)=>s.hidden=!!i&&j+1!==i)
+ document.querySelectorAll(".band span").forEach((s,j)=>s.classList.toggle("dim",!!i&&j+1!==i))
+ const n=document.querySelectorAll(".stage:not([hidden]) tbody tr").length
+ document.querySelector(".mini").textContent=n+" items · "+(i?stages[i-1].querySelector("h3").textContent:"All stages")
+}))
+document.querySelectorAll("table").forEach(t=>{
+ const labels=Array.from(t.querySelectorAll("th"),el=>el.textContent)
+ t.querySelectorAll("tr").forEach(row=>Array.from(row.querySelectorAll("td")).forEach((el,i)=>el.dataset.label=labels[i]))
+})
+document.querySelectorAll("#codes td:nth-child(2)").forEach(td=>{
+ const label=document.createElement("span")
+ label.className="pill "+(["Block","Rescan","Stop shopping"].includes(td.textContent)?"warn":td.textContent==="Preview"?"neutral":"")
+ label.textContent=td.textContent
+ td.replaceChildren(label)
+})
+</script></main></body></html>

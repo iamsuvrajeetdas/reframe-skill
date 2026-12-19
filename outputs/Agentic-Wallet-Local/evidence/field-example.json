@@ -1,0 +1,11 @@
+{
+  "trials": [],
+  "assumptions": {
+    "monthlyEligibleWearers": 10000,
+    "monthlyAttempts": 20000,
+    "monthlyCorrectOutcomes": 18000,
+    "monthlyFixedPaise": 2000000,
+    "paisePerAttempt": 50,
+    "contributionPaisePerRetainedMonth": 25000
+  }
+}

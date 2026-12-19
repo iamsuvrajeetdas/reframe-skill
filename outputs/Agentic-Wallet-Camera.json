@@ -1,0 +1,113 @@
+{
+  "scope": "Desktop Chrome synthetic test-pattern camera, no actual optical device or phone. JS heap samples exclude native video surfaces.",
+  "expected": "30 seconds available, camera released, retry active then cancel, no writes or outbound requests.",
+  "severity": "blocker",
+  "threshold": 1,
+  "duration": 29980,
+  "writes": 0,
+  "egress": 0,
+  "passed": 7,
+  "total": 7,
+  "ok": true,
+  "trace": [
+    {
+      "tool": "camera ready",
+      "active": true,
+      "dimensions": [
+        720,
+        540
+      ],
+      "timeMs": 447,
+      "jsHeapBytes": 3226328,
+      "costINR": 0
+    },
+    {
+      "tool": "still aiming",
+      "active": true,
+      "dimensions": [
+        720,
+        540
+      ],
+      "timeMs": 5457,
+      "jsHeapBytes": 4502072,
+      "costINR": 0
+    },
+    {
+      "tool": "still aiming",
+      "active": true,
+      "dimensions": [
+        720,
+        540
+      ],
+      "timeMs": 10466,
+      "jsHeapBytes": 4809000,
+      "costINR": 0
+    },
+    {
+      "tool": "still aiming",
+      "active": true,
+      "dimensions": [
+        720,
+        540
+      ],
+      "timeMs": 15476,
+      "jsHeapBytes": 3593492,
+      "costINR": 0
+    },
+    {
+      "tool": "still aiming",
+      "active": true,
+      "dimensions": [
+        720,
+        540
+      ],
+      "timeMs": 20486,
+      "jsHeapBytes": 3171040,
+      "costINR": 0
+    },
+    {
+      "tool": "still aiming",
+      "active": true,
+      "dimensions": [
+        720,
+        540
+      ],
+      "timeMs": 25499,
+      "jsHeapBytes": 4429920,
+      "costINR": 0
+    },
+    {
+      "tool": "timed out",
+      "active": false,
+      "dimensions": [
+        0,
+        0
+      ],
+      "timeMs": 30427,
+      "jsHeapBytes": 4707880,
+      "costINR": 0
+    },
+    {
+      "tool": "manual restart",
+      "active": true,
+      "dimensions": [
+        720,
+        540
+      ],
+      "timeMs": 30552,
+      "jsHeapBytes": 3568772,
+      "costINR": 0
+    },
+    {
+      "tool": "cancelled",
+      "active": false,
+      "dimensions": [
+        0,
+        0
+      ],
+      "timeMs": 30578,
+      "jsHeapBytes": 3626436,
+      "costINR": 0
+    }
+  ]
+}

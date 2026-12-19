@@ -1,0 +1,282 @@
+{
+  "pass": true,
+  "scope": "Local SQLite HTTP on this host. Gemini transport mocked with 8 + 12 ms artificial delays. Synthetic images and fictional credits only.",
+  "ledger": {
+    "pass": true,
+    "scope": "HTTP test-credit ledger only. Client wall time includes queueing. Business declines are expected in negative tests.",
+    "wallets": 88,
+    "requests": 1640,
+    "durationMs": 247.46,
+    "requestsPerSec": 6627.33,
+    "latencyMs": {
+      "p50": 2.64,
+      "p95": 6.14,
+      "p99": 10.49
+    },
+    "errorCount": 0,
+    "ledgerSnapshotsChecked": 1624,
+    "ledgerViolations": 0,
+    "driverHeapBytes": {
+      "initial": 4566488,
+      "sampledPeak": 38735368,
+      "end": 23046400
+    },
+    "scenarios": [
+      {
+        "name": "concurrent duplicate confirmations",
+        "pass": true,
+        "wallets": 8,
+        "peakConcurrent": 48,
+        "volume": {
+          "prepare": 8,
+          "confirm": 128,
+          "state": 8
+        },
+        "requests": 144,
+        "durationMs": 49.94,
+        "requestsPerSec": 2883.49,
+        "latencyMs": {
+          "p50": 4.14,
+          "p95": 10.71,
+          "p99": 13.72
+        },
+        "errorCount": 0,
+        "errors": {},
+        "expectedDeclines": 0,
+        "discardedResponses": 0,
+        "ledgerSnapshotsChecked": 144,
+        "ledgerViolations": 0
+      },
+      {
+        "name": "daily cap contention",
+        "pass": true,
+        "wallets": 8,
+        "peakConcurrent": 24,
+        "volume": {
+          "prepare": 80,
+          "confirm": 72,
+          "state": 8
+        },
+        "requests": 160,
+        "durationMs": 44.24,
+        "requestsPerSec": 3616.86,
+        "latencyMs": {
+          "p50": 2.68,
+          "p95": 6.04,
+          "p99": 7.29
+        },
+        "errorCount": 0,
+        "errors": {},
+        "expectedDeclines": 8,
+        "discardedResponses": 0,
+        "ledgerSnapshotsChecked": 160,
+        "ledgerViolations": 0
+      },
+      {
+        "name": "concurrent duplicate funding",
+        "pass": true,
+        "wallets": 8,
+        "peakConcurrent": 48,
+        "volume": {
+          "fund": 136,
+          "state": 8
+        },
+        "requests": 144,
+        "durationMs": 21.21,
+        "requestsPerSec": 6789.26,
+        "latencyMs": {
+          "p50": 3.08,
+          "p95": 5.8,
+          "p99": 6.05
+        },
+        "errorCount": 0,
+        "errors": {},
+        "expectedDeclines": 8,
+        "discardedResponses": 0,
+        "ledgerSnapshotsChecked": 144,
+        "ledgerViolations": 0
+      },
+      {
+        "name": "lost confirmation body recovered by status",
+        "pass": true,
+        "wallets": 16,
+        "peakConcurrent": 8,
+        "volume": {
+          "prepare": 16,
+          "status": 32,
+          "confirm": 16
+        },
+        "requests": 64,
+        "durationMs": 15.23,
+        "requestsPerSec": 4202.7,
+        "latencyMs": {
+          "p50": 1.38,
+          "p95": 3.85,
+          "p99": 4.74
+        },
+        "errorCount": 0,
+        "errors": {},
+        "expectedDeclines": 0,
+        "discardedResponses": 16,
+        "ledgerSnapshotsChecked": 48,
+        "ledgerViolations": 0
+      },
+      {
+        "name": "approval substitution and wallet isolation",
+        "pass": true,
+        "wallets": 16,
+        "peakConcurrent": 28,
+        "volume": {
+          "prepare": 16,
+          "confirm": 64,
+          "state": 24
+        },
+        "requests": 104,
+        "durationMs": 19.78,
+        "requestsPerSec": 5258.25,
+        "latencyMs": {
+          "p50": 1.63,
+          "p95": 2.81,
+          "p99": 2.91
+        },
+        "errorCount": 0,
+        "errors": {},
+        "expectedDeclines": 56,
+        "discardedResponses": 0,
+        "ledgerSnapshotsChecked": 104,
+        "ledgerViolations": 0
+      },
+      {
+        "name": "parallel state reads",
+        "pass": true,
+        "wallets": 32,
+        "peakConcurrent": 32,
+        "volume": {
+          "state": 1024
+        },
+        "requests": 1024,
+        "durationMs": 96.63,
+        "requestsPerSec": 10597.21,
+        "latencyMs": {
+          "p50": 2.6,
+          "p95": 4.75,
+          "p99": 7.42
+        },
+        "errorCount": 0,
+        "errors": {},
+        "expectedDeclines": 0,
+        "discardedResponses": 0,
+        "ledgerSnapshotsChecked": 1024,
+        "ledgerViolations": 0
+      }
+    ]
+  },
+  "context": {
+    "wallets": 64,
+    "concurrentLookups": 1024,
+    "verifiedAfterRestart": 64
+  },
+  "orders": {
+    "images": 40,
+    "approvalRequests": 320,
+    "uniqueDebits": 40,
+    "verifiedAfterRestart": 40
+  },
+  "history": {
+    "posted": 250,
+    "returned": 100,
+    "summed": 250
+  },
+  "latencyMs": {
+    "ask": {
+      "n": 1153,
+      "p50": 5.49,
+      "p95": 8.81,
+      "p99": 10.42
+    },
+    "search": {
+      "n": 40,
+      "p50": 33.86,
+      "p95": 48.79,
+      "p99": 49.18
+    },
+    "recall": {
+      "n": 40,
+      "p50": 0.64,
+      "p95": 0.81,
+      "p99": 1.6
+    },
+    "checkout": {
+      "n": 40,
+      "p50": 1.17,
+      "p95": 2.19,
+      "p99": 3.39
+    },
+    "confirm": {
+      "n": 570,
+      "p50": 1.51,
+      "p95": 2.96,
+      "p99": 4.53
+    },
+    "prepare": {
+      "n": 250,
+      "p50": 0.34,
+      "p95": 0.46,
+      "p99": 0.97
+    },
+    "status": {
+      "n": 40,
+      "p50": 0.29,
+      "p95": 0.85,
+      "p99": 3.45
+    }
+  },
+  "serverMemoryBytes": {
+    "before": {
+      "requests": 1,
+      "peakSampledRSS": 91553792,
+      "rss": 91586560,
+      "heapTotal": 22593536,
+      "heapUsed": 13359472,
+      "external": 3874933,
+      "arrayBuffers": 150090
+    },
+    "afterLedger": {
+      "requests": 1642,
+      "peakSampledRSS": 114409472,
+      "rss": 114409472,
+      "heapTotal": 29687808,
+      "heapUsed": 15811192,
+      "external": 3892393,
+      "arrayBuffers": 165462
+    },
+    "afterMemory": {
+      "requests": 2731,
+      "peakSampledRSS": 120569856,
+      "rss": 120569856,
+      "heapTotal": 30474240,
+      "heapUsed": 12543784,
+      "external": 3881277,
+      "arrayBuffers": 154346
+    },
+    "afterShop": {
+      "requests": 3172,
+      "peakSampledRSS": 143523840,
+      "rss": 143523840,
+      "heapTotal": 34406400,
+      "heapUsed": 17131072,
+      "external": 16377805,
+      "arrayBuffers": 2018754
+    },
+    "afterHistory": {
+      "requests": 3674,
+      "peakSampledRSS": 146898944,
+      "rss": 146898944,
+      "heapTotal": 37027840,
+      "heapUsed": 21409552,
+      "external": 16351835,
+      "arrayBuffers": 1992784
+    }
+  },
+  "databaseBytes": 196608
+}

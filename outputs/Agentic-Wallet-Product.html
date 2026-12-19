@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-IN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Agentic Wallet · A product brief for Lenskart B</title>
+<style>
+:root{--ink:#12352e;--sub:#405e55;--green:#07694c;--pale:#e7f2e7;--line:#d2e0d8;--pop:#d2fa87}
+*{box-sizing:border-box}
+body{margin:0;background:#edf1ec;color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1050px;background:#fff;margin:22px auto;padding:32px 42px;border-radius:20px}
+p,h1,h2,h3{margin:0}
+h1,h2,h3{line-height:1.1;letter-spacing:-.035em}
+h2{font-size:26px}
+h3{font-size:19px}
+header,footer,.top,.brand,.pick{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.brand{font-size:17px;font-weight:700;gap:9px}
+header{margin-bottom:20px}
+.small,time,footer,.pick{font-size:11px;text-transform:uppercase;font-weight:700;letter-spacing:1.2px;color:var(--green)}
+time,footer{color:var(--sub)}
+.hero{position:relative;border-radius:17px;background:#123d32;padding:27px 31px;color:white;overflow:hidden}
+.hero .small{color:var(--pop)}
+.hero h1{font-size:clamp(36px,5.5vw,65px);letter-spacing:-.055em;margin:10px 0}
+.hero p{font-size:20px;font-weight:450;line-height:1.36;max-width:650px;color:#f0f7f3}
+.hero>div{position:relative;z-index:1;max-width:76%}
+.hero svg{position:absolute;right:2%;width:23%;height:auto;top:50%;transform:translateY(-50%)}
+.why,.steps,.proposal{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.why{padding:23px 0;border-bottom:1px solid var(--line)}
+.why p,.proposal p,.steps p,.limits p{color:var(--sub);font-size:15px;margin-top:6px}
+section{margin-top:23px}
+.steps{grid-template-columns:repeat(3,1fr);gap:20px;margin-top:15px}
+.steps h3{display:flex;gap:9px;align-items:center}
+.steps span{display:grid;place-items:center;color:var(--ink);background:var(--pop);height:27px;width:27px;border-radius:50%;font-size:14px;flex-shrink:0}
+.figure{padding:21px 25px;border:1px solid var(--line);border-radius:17px;background:#f6f9f5}
+.pick{gap:6px;letter-spacing:.7px}
+button{border:1px solid #b7cdbf;background:white;color:#0f4234;font:600 14px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;border-radius:9px;padding:11px 14px;cursor:pointer}
+button:hover{border-color:var(--ink)}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.caption{font-size:14px;color:var(--sub);margin:7px 0 17px}
+.scenario{display:grid;grid-template-columns:1.65fr 1fr;gap:25px;align-items:stretch;font-variant-numeric:tabular-nums}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:112px 1fr 52px;align-items:center;font-size:14px;gap:12px}
+.bar strong{text-align:right;font-size:16px}
+.track{background:#e4ebe5;height:20px;border-radius:0 5px 5px 0}
+.track div{height:100%;background:#528270;border-radius:0 5px 5px 0}
+.bar:nth-child(3) .track div{background:#448769}
+.bar:nth-child(4) .track div{background:#104636}
+.axis{display:flex;justify-content:space-between;color:var(--sub);font-size:11px;margin-left:124px;margin-right:64px;border-top:1px solid #c4d3c9;padding-top:4px}
+.room{background:var(--pale);border-radius:12px;padding:16px 20px;display:grid;align-content:center}
+.room b{font-size:42px;line-height:1.1;letter-spacing:-.05em;margin:4px 0}
+.room p{color:#2f5045;font-size:14px}
+[hidden]{display:none!important}
+.proposal{border-bottom:1px solid var(--line);padding-bottom:20px}
+.proposal h3{margin-top:5px}
+.limits{margin-top:17px;display:grid;gap:14px;grid-template-columns:146px 1fr;align-items:baseline}
+.limits h3{color:#87461e}
+.limits p{margin:0}
+footer{border-top:1px solid var(--line);padding-top:14px;margin-top:20px;letter-spacing:.65px}
+@media screen and (max-width:800px){
+main{margin:0 auto;padding:22px;border-radius:0}.hero{padding:25px}.hero p{font-size:18px}.scenario{gap:16px;grid-template-columns:1.45fr 1fr}
+}
+@media screen and (max-width:690px){
+body{font-size:15px}main{padding:14px}.hero h1{font-size:clamp(32px,8.5vw,44px)}.hero p{font-size:17px}.hero{padding:20px}.hero>div{max-width:100%}.hero svg{display:none}header{margin:3px 0 14px;gap:6px}h2{font-size:23px}
+.why,.steps,.proposal,.limits,.scenario{grid-template-columns:1fr;gap:16px}
+.why,.proposal{padding:17px 0}.proposal{padding-top:0}
+.steps p{margin-left:36px}.figure{padding:16px}
+.pick{width:100%;gap:5px}.pick button{min-height:44px;flex:1;padding:8px 5px}.pick span{display:none}
+.bar{grid-template-columns:93px minmax(0,1fr) 42px;font-size:13px;gap:7px}.bar strong{font-size:14px}.axis{margin-left:100px;margin-right:49px}
+.limits{gap:5px}footer{gap:7px}.caption{font-size:14px}
+}
+@page{size:A4;margin:0}
+@media print{
+ body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}main{margin:0;max-width:none;width:210mm;padding:10mm 11mm 8mm}
+ header{margin-bottom:14px}.brand{font-size:15px}.small,time,footer{font-size:10px}
+ .pick{display:none}.hero{padding:22px 25px}.hero h1{font-size:47px;margin:7px 0}.hero p{font-size:17px}
+ h2{font-size:22px}h3{font-size:16px}.why,.proposal{gap:22px}.why{padding:17px 0}
+ .why p,.steps p,.proposal p,.limits p{font-size:13.5px;line-height:1.38}
+ section{margin-top:17px}.steps{margin-top:12px;gap:16px}.steps span{height:23px;width:23px;font-size:12px}
+ .figure{padding:16px 19px}.caption{margin:6px 0 13px;font-size:13px}.scenario{gap:16px}
+ .bar{grid-template-columns:100px 1fr 44px;gap:8px;font-size:13px}.bar strong{font-size:14px}.track{height:16px}
+ .axis{margin-left:108px;margin-right:52px}.bars{gap:6px}
+ .room{padding:13px 16px}.room b{font-size:34px}.room p{font-size:13px}
+ .proposal{padding-bottom:13px}.limits{margin-top:13px;grid-template-columns:120px 1fr}footer{margin-top:15px;padding-top:10px}
+ .scenario[hidden]:first-child{display:grid!important}.scenario:not(:first-child){display:none!important}
+}
+</style></head><body>
+<main>
+<header>
+<div class="brand"><svg width="43" height="26" viewBox="0 0 43 26" fill="none" aria-hidden="true"><rect width="43" height="26" rx="8" fill="#123d32"/><path stroke="#d2fa87" stroke-width="2.2" stroke-linejoin="round" d="M5 9h13l-1 6q-.8 3-4 3h-4q-2.2 0-3-3Zm33 0H25l1 6q.8 3 4 3h4q2.2 0 3-3Zm-20 3q3.5-3 7 0"/></svg>Lenskart B &nbsp; / &nbsp; Vision Hack</div>
+<time datetime="2026-12-19">Product brief &nbsp; · &nbsp; 19 Dec 2026</time>
+</header>
+<div class="hero"><div>
+<div class="small">Smart glasses &nbsp; / &nbsp; Test credits only</div>
+<h1>Agentic Wallet</h1>
+<p>A prepaid wallet for B glasses and a paired phone. The goal is to pay once and check the result without reaching for the phone.</p>
+</div>
+<svg viewBox="0 0 208 158" fill="none" stroke="#cdf48c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M62 15h-24v24m108-24h24v24M38 118v24h24m108-24v24h-24" opacity=".65"/>
+<path d="M17 56h56q17 0 14 14l-6 28q-3 11-15 11H44q-11 0-14-11L20 62h-5zm174 0h-56q-17 0-14 14l6 28q3 11 15 11h22q11 0 14-11l10-36h5zM87 70q17-14 34 0"/>
+<path d="M44 89l17-17m-5 21 10-10" opacity=".6"/>
+<path d="m141 82 9 9 16-18" stroke-width="5"/>
+</svg></div>
+<div class="why">
+<div><h3>Who needs it?</h3><p>Start with a passenger stepping out of an auto, hands full. Finding a phone takes effort. A driver asking “Did it go through?” can lead to a second payment.</p></div>
+<div><h3>Why Lenskart B?</h3><p>The wearer is already looking at the QR. A camera and a short spoken check could remove a step. Test whether that convenience gives people a reason to wear B more often.</p></div>
+</div>
+<section><h2>How the wearer stays in control</h2>
+<div class="steps">
+<div><h3><span>1</span>Scan one code</h3><p>Check the demo merchant. Use the bill total or ask “How much?” in English, Hindi or Hinglish.</p></div>
+<div><h3><span>2</span>Hear it, then decide</h3><p>“Ramesh Auto, ₹160.” Repeat, correct or cancel. Tap Send and verify with a passkey. Speech alone cannot pay.</p></div>
+<div><h3><span>3</span>Check the receipt</h3><p>Offline, check the unlocked wallet’s encrypted record. If pending, reconnect and check the same reference. Never resend.</p></div>
+</div></section>
+<section class="figure">
+<div class="top"><h2>What can I spend next?</h2><div class="pick" role="group" aria-label="Compare a demo fare in rupees"><span>Try a fare</span><button type="button" aria-controls="case-160" aria-pressed="true">₹160</button><button type="button" aria-controls="case-85" aria-pressed="false">₹85</button><button type="button" aria-controls="case-200" aria-pressed="false">₹200</button><button type="button" aria-controls="case-201" aria-pressed="false">₹201</button></div></div>
+<p class="caption">A fresh wallet starts with ₹500. Linking Vision Test Bank and adding ₹50 each require approval. The demo caps spending at ₹200 per payment and ₹300 per day.</p>
+<div id="examples" aria-live="polite"><div class="scenario" id="case-160">
+ <div class="bars"><div class="small">Recorded demo &nbsp; / &nbsp; ₹160 fare</div><div class="bar"><span>Fresh wallet</span><div class="track" aria-hidden="true"><div style="width:83.33333333333334%"></div></div><strong>₹500</strong></div><div class="bar"><span>Top-up +₹50</span><div class="track" aria-hidden="true"><div style="width:91.66666666666666%"></div></div><strong>₹550</strong></div><div class="bar"><span>Fare −₹160</span><div class="track" aria-hidden="true"><div style="width:65%"></div></div><strong>₹390</strong></div>
+ <div class="axis" aria-hidden="true"><span>₹0</span><span>₹300</span><span>₹600</span></div></div>
+ <div class="room"><div class="small">Max next payment</div><b>₹140</b><p>₹300 daily limit minus ₹160 spent. The rest stays in the wallet.</p></div>
+ </div><div class="scenario" id="case-85" hidden>
+ <div class="bars"><div class="small">What if &nbsp; / &nbsp; ₹85 fare</div><div class="bar"><span>Fresh wallet</span><div class="track" aria-hidden="true"><div style="width:83.33333333333334%"></div></div><strong>₹500</strong></div><div class="bar"><span>Top-up +₹50</span><div class="track" aria-hidden="true"><div style="width:91.66666666666666%"></div></div><strong>₹550</strong></div><div class="bar"><span>Fare −₹85</span><div class="track" aria-hidden="true"><div style="width:77.5%"></div></div><strong>₹465</strong></div>
+ <div class="axis" aria-hidden="true"><span>₹0</span><span>₹300</span><span>₹600</span></div></div>
+ <div class="room"><div class="small">Max next payment</div><b>₹200</b><p>The ₹200 single-payment limit applies. ₹215 remains under the daily limit.</p></div>
+ </div><div class="scenario" id="case-200" hidden>
+ <div class="bars"><div class="small">What if &nbsp; / &nbsp; ₹200 fare</div><div class="bar"><span>Fresh wallet</span><div class="track" aria-hidden="true"><div style="width:83.33333333333334%"></div></div><strong>₹500</strong></div><div class="bar"><span>Top-up +₹50</span><div class="track" aria-hidden="true"><div style="width:91.66666666666666%"></div></div><strong>₹550</strong></div><div class="bar"><span>Fare −₹200</span><div class="track" aria-hidden="true"><div style="width:58.333333333333336%"></div></div><strong>₹350</strong></div>
+ <div class="axis" aria-hidden="true"><span>₹0</span><span>₹300</span><span>₹600</span></div></div>
+ <div class="room"><div class="small">Max next payment</div><b>₹100</b><p>₹300 daily limit minus ₹200 spent. The rest stays in the wallet.</p></div>
+ </div><div class="scenario" id="case-201" hidden>
+ <div class="bars"><div class="small">What if &nbsp; / &nbsp; ₹201 fare</div><div class="bar"><span>Fresh wallet</span><div class="track" aria-hidden="true"><div style="width:83.33333333333334%"></div></div><strong>₹500</strong></div><div class="bar"><span>Top-up +₹50</span><div class="track" aria-hidden="true"><div style="width:91.66666666666666%"></div></div><strong>₹550</strong></div><div class="bar"><span>Fare declined</span><div class="track" aria-hidden="true"><div style="width:91.66666666666666%"></div></div><strong>₹550</strong></div>
+ <div class="axis" aria-hidden="true"><span>₹0</span><span>₹300</span><span>₹600</span></div></div>
+ <div class="room"><div class="small">Max next payment</div><b>₹200</b><p>₹201 exceeds the ₹200 limit. No debit. The balance stays at ₹550.</p></div>
+ </div></div>
+</section>
+<section class="proposal">
+<div><div class="small">Strategy</div><h3>Start at known counters</h3><p>Test eligible shop and event QRs first. Count how many drivers use personal codes. Add shopping later, with verified sellers, delivered prices and a fresh approval.</p></div>
+<div><div class="small">Success measures</div><h3>Compare with phone checkout</h3><p>Measure correct payments without reaching for a phone, time saved, retries and every touch, including passkeys. Compare repeat use and cost per success before expanding.</p></div>
+</section>
+<div class="limits"><h3>Launch limits</h3><p>Today’s local browser demo uses fictional credits. Supported external UPI codes are preview-only. Real funds require a payment partner and device testing. Stop on a wrong, duplicate or unauthorised debit, false success or privacy breach.</p></div>
+<footer><span>Decision requested &nbsp; / &nbsp; Supervised trial with test credits</span><span>Chart · Graphy</span></footer>
+</main>
+<script>
+const controls=Array.from(document.querySelectorAll('button')),scenarios=Array.from(document.querySelectorAll('.scenario'))
+controls.forEach((button,i)=>button.onclick=()=>{
+ controls.forEach((el,j)=>el.setAttribute('aria-pressed',String(i===j)))
+ scenarios.forEach((scene,j)=>scene.hidden=i!==j)
+})
+</script>
+</body></html>

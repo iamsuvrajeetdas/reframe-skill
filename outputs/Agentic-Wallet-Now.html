@@ -1,0 +1,464 @@
+<!doctype html><html lang="en-IN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Agentic Wallet · Build status · Vision Hack</title>
+<style>
+:root{--ink:#102e28;--muted:#516760;--line:#dae2db;--bg:#f5f7f1;--paper:#fff;--lime:#d2f887;--brand:#125747}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.52 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;margin:0;-webkit-font-smoothing:antialiased}
+main{max-width:1220px;margin:auto}
+#overview{background:var(--bg);padding:28px 40px 25px}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{letter-spacing:-.038em;line-height:1.13}
+.top,.identity,.meta,.header,.flag,.nav,.filters,.group,.bottom{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top,.header,.nav,.bottom{justify-content:space-between}
+.top{margin-bottom:22px}
+.identity{font-size:18px;font-weight:700;letter-spacing:-.3px}
+.meta,.kicker,h4,.flag,.number{font-size:12px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase}
+.meta{color:var(--muted);gap:16px}
+.meta span{border-left:1px solid #b6c4bc;padding-left:16px}
+.hero{background:#103b32;color:#fff;padding:32px 36px 34px;border-radius:22px}
+.flag{color:var(--lime);gap:9px}
+.flag:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--lime)}
+h1{font-size:clamp(38px,5vw,62px);margin:12px 0;letter-spacing:-.05em}
+.lead{font-size:20px;max-width:80ch;color:#edf7f1;line-height:1.4}
+.lead strong{color:var(--lime);font-weight:600}
+.twocol{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;margin:20px 0}
+.box,.gate,.list,.journey{background:var(--paper);border:1px solid var(--line);border-radius:18px}
+.box{padding:26px 28px}
+h2{font-size:27px}
+.kicker,h4{color:var(--brand);font-size:11px}
+.kicker{margin-bottom:8px}
+.header small,.muted,.area,.index,.bottom{color:var(--muted)}
+.header small{font-size:14px}
+.row0{--tone:#167259;--light:#e0f4e8;--dark:#10523e}
+.row1{--tone:#ce841a;--light:#fff1d9;--dark:#764607}
+.row2{--tone:#7683a8;--light:#edf0fa;--dark:#384773}
+.chart{margin-top:24px;display:grid;gap:16px}
+.bar{display:grid;align-items:center;grid-template-columns:114px minmax(0,1fr) 33px;gap:15px;font-weight:550}
+.axis{height:22px;background:#f1f4ef;border-radius:0 5px 5px 0;overflow:hidden}
+.axis i{display:block;background:var(--tone);height:100%;border-radius:0 5px 5px 0}
+.bar b{font-variant-numeric:tabular-nums;text-align:right;font-size:21px;line-height:1.1}
+.ticks{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:6px;margin-left:129px;margin-right:48px;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.legend{font-size:14px;color:var(--muted);margin-top:15px;line-height:1.45}
+.actions{display:grid;gap:15px;margin-top:22px}
+.next{display:grid;grid-template-columns:25px 1fr;align-items:baseline;gap:9px;font-size:15px;line-height:1.39;color:var(--muted)}
+.next b{color:var(--ink);font-size:16px;display:block;margin-bottom:2px;letter-spacing:-.15px}
+.number{color:var(--brand)}
+.journey{display:grid;grid-template-columns:1fr 1fr 1fr;background:#e5efe5;border:0;padding:21px 25px;gap:24px}
+.phase+.phase{border-left:1px solid #bacfc1;padding-left:24px}
+.phase p{color:#39564c;font-size:15px;line-height:1.42}
+.phase h3{font-size:19px;margin-bottom:6px;letter-spacing:-.02em}
+#more{padding:0 40px 48px}
+a{color:var(--brand);text-underline-offset:3px;font-weight:600}
+.nav{border-bottom:1px solid var(--line);padding:4px 0 23px}
+.nav a{font-size:15px}
+.chapter{margin:34px 0 18px;scroll-margin-top:14px}
+.chapter h2{font-size:32px}
+.chapter p{margin-top:8px;max-width:80ch}
+.filters{margin:20px 0 14px;justify-content:space-between}
+button,select,input{font:inherit;font-size:15px;min-height:43px;background:var(--paper);color:var(--ink);padding:8px 14px;border-radius:11px;border:1px solid #ccdad1}
+button,select,summary{cursor:pointer}
+button:hover,select:hover{border-color:var(--brand)}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button span{font-size:13px;font-weight:500;margin-left:3px}
+.group{gap:6px}
+.filters label{min-width:0}
+input{max-width:245px}
+.filters button{font-weight:600}
+.blank{padding:25px;text-align:center}
+.list{overflow:hidden}
+details{border-bottom:1px solid var(--line)}
+details:last-of-type{border-bottom:0}
+summary{list-style:none;display:grid;grid-template-columns:40px minmax(0,1fr) 177px 147px 20px;align-items:center;gap:15px;padding:16px 22px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font-size:20px;color:var(--brand);line-height:1}
+details[open] summary:after{content:'−'}
+summary:hover,details[open] summary{background:#f4f9f5}
+summary:focus-visible{outline:2px solid var(--brand);outline-offset:-3px}
+.title{font-weight:620}
+.area,.index{font-size:14px}
+.index{font-weight:600;font-variant-numeric:tabular-nums}
+.badge{display:inline-flex;justify-self:start;align-items:center;gap:7px;background:var(--light);color:var(--dark);font-size:13px;line-height:1.4;padding:4px 10px;border-radius:16px;font-weight:600}
+.badge:before{content:'';width:7px;height:7px;border-radius:50%;background:var(--tone)}
+.inspect{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:19px 45px 22px 77px;font-size:15px}
+.inspect h4{margin:0 0 4px}.source{grid-column:1/-1;overflow-wrap:anywhere;border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:13px}
+.bank{margin-top:8px;color:#70450e}.bank b{display:inline-block;margin-right:6px;text-transform:uppercase;font-size:12px;letter-spacing:.5px}
+.gates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.gate{padding:23px;break-inside:avoid}
+.gate h3{font-size:21px;display:flex;align-items:center;gap:9px;margin-bottom:14px}
+.gate h3 span{font-size:13px;letter-spacing:.3px;padding:6px 9px;background:#ebf3e6;color:var(--brand);border-radius:7px}
+.gate p{font-size:15px;color:#365249}
+.gate p+p{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
+.gate p b{color:var(--ink)}
+.bottom{padding-top:25px;font-size:14px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[hidden]{display:none!important}
+@media(max-width:930px){
+ #overview{padding:22px 22px 18px}#more{padding:0 22px 32px}
+ .twocol{grid-template-columns:1fr}.gates{grid-template-columns:1fr}
+ summary{grid-template-columns:34px minmax(0,1fr) 130px 18px}.area{display:none}
+ .inspect{padding:16px 25px}.journey{gap:16px}.phase+.phase{padding-left:16px}
+}
+@media(max-width:620px){
+ #overview{padding:16px 12px}#more{padding:0 12px 24px}
+ .hero{padding:23px 19px;border-radius:16px}.lead{font-size:17px}
+ .top{margin-bottom:14px;gap:9px}.identity{font-size:16px}.meta{font-size:10px}
+ .box,.gate{padding:18px}.twocol{gap:12px;margin:12px 0}
+ .bar{grid-template-columns:90px minmax(0,1fr) 25px;gap:8px;font-size:13px}.bar b{font-size:18px}
+ .ticks{margin-left:98px;margin-right:33px}.axis{height:17px}
+ .journey,.inspect{grid-template-columns:1fr;padding:16px}
+ .phase+.phase{padding:14px 0 0;border-left:0;border-top:1px solid #bacfc1}
+ .chapter h2{font-size:28px}h2{font-size:23px}
+ .filters .group,.filters label,.filters input,.filters select{width:100%;max-width:none}
+ .filters .group:first-child{display:grid;grid-template-columns:1fr 1fr}
+ .filters button{padding:8px 4px;font-size:14px;min-height:44px}
+ summary{padding:14px;grid-template-columns:30px 1fr 15px;gap:6px}
+ .badge{grid-column:2}.title{font-size:15px}
+ summary:after{grid-column:3;grid-row:1}
+}
+@media print{
+ body{font-size:11pt;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ #overview,#more{padding:0}.nav,.filters,.bottom button,.bottom a{display:none}
+ .list{overflow:visible}details{break-inside:avoid}summary{padding:12px}
+ .inspect{padding:14px}.gate{break-inside:avoid}#gates{break-before:page}
+}
+</style></head><body><main>
+<section id="overview">
+<div class="top">
+ <div class="identity">
+ <svg aria-hidden="true" width="45" height="29" viewBox="0 0 45 29" fill="none"><rect width="45" height="29" rx="9" fill="#123e32"/><path d="M5 10h13l-1 6a4 4 0 0 1-4 3h-3a4 4 0 0 1-4-3zm35 0H27l1 6a4 4 0 0 0 4 3h3a4 4 0 0 0 4-3zm-22 3q4-4 9 0" stroke="#d2f887" stroke-width="2.3" stroke-linejoin="round"/></svg>
+ Lenskart &nbsp; / &nbsp; Vision Hack</div>
+ <div class="meta">Build status<span>19 Dec 2026</span></div>
+</div>
+<div class="hero">
+ <div class="flag">Local web demo &nbsp; · &nbsp; Test credits only</div>
+ <h1>Agentic Wallet</h1>
+ <p class="lead">Link a test bank, load credits and pay a demo merchant after review and a passkey. <strong>Real bank linking and payments to external QRs are unavailable.</strong></p>
+</div>
+<div class="twocol">
+ <div class="box">
+  <div class="kicker">Scope by status</div>
+  <div class="header"><h2>30 wallet capabilities</h2><small>Number of items</small></div>
+  <div class="chart" role="group" aria-label="Wallet capabilities by status">
+    <div class="bar row0"><span>Built in demo</span><div class="axis" aria-hidden="true"><i style="width:83.33333333333334%"></i></div><b>10</b></div><div class="bar row1"><span>Partial</span><div class="axis" aria-hidden="true"><i style="width:100%"></i></div><b>12</b></div><div class="bar row2"><span>Pending</span><div class="axis" aria-hidden="true"><i style="width:66.66666666666666%"></i></div><b>8</b></div>
+    <div class="ticks" aria-hidden="true"><span>0</span><span>3</span><span>6</span><span>9</span><span>12</span></div>
+  </div>
+  <p class="legend">Each item counts once. Partial work still needs verification or integration. The counts do not measure production readiness.</p>
+ </div>
+ <div class="box">
+  <div class="kicker">Next steps</div>
+  <h2>What to build next</h2>
+  <div class="actions">
+    <div class="next"><span class="number">01</span><div><b>Small speech model on the phone</b>Test English, Hindi and Hinglish in traffic. Keep payment details on the device.</div></div>
+    <div class="next"><span class="number">02</span><div><b>Gemini for online shopping</b>Find live offers with permission. Verify the seller, total and delivery time before checkout.</div></div>
+    <div class="next"><span class="number">03</span><div><b>Real bank and UPI access</b>Connect an issuer, verify merchants and match every payment to a confirmed outcome.</div></div>
+  </div>
+ </div>
+</div>
+<div class="journey">
+ <div class="phase"><h3>Offline · QR only</h3><p>Scan for up to 30 seconds, draft a fare or check the last synced receipt. Reconnect to confirm.</p></div>
+ <div class="phase"><h3>Demo · Send once</h3><p>₹500 + ₹50 top-up − ₹160 fare leaves ₹390. The daily limit allows another ₹140.</p></div>
+ <div class="phase"><h3>Real QR · Preview only</h3><p>A Paytm code was read five times. The wallet cannot confirm the payee or transfer money to it.</p></div>
+</div>
+</section>
+<div id="more">
+ <nav class="nav"><a href="#inventory">Inspect all 30 items ↓</a><a href="#gates">Review the six L5 requirements ↓</a></nav>
+ <section class="chapter" id="inventory">
+ <div class="kicker">Product and engineering</div>
+ <h2>Capability inventory</h2>
+ <p class="muted">Open an item for its current limits, the next check and the relevant project files. The overview above always covers the whole inventory.</p>
+ <div class="filters">
+   <div class="group" role="group" aria-label="Show items by status"><button data-pick="-1" aria-pressed="true">All <span>30</span></button><button data-pick="0" aria-pressed="false">Built in demo <span>10</span></button><button data-pick="1" aria-pressed="false">Partial <span>12</span></button><button data-pick="2" aria-pressed="false">Pending <span>8</span></button></div>
+   <div class="group"><label><span class="visually-hidden">Filter by area</span><select id="area"><option value="">All areas</option><option>Assistant</option><option>Payment</option><option>Payments partner</option><option>QR safety</option><option>Recovery</option><option>Research</option><option>Safety</option><option>Shopping</option></select></label>
+   <label><span class="visually-hidden">Find a capability</span><input type="search" placeholder="Find a capability" id="find" maxlength="80"></label></div>
+ </div>
+ <div class="header"><small id="result" role="status" aria-live="polite">30 items</small><button id="expand">Expand all</button></div>
+ </section>
+ <div class="list">
+<details data-state="0" data-area="QR safety" id="item-A1">
+<summary><span class="index">A1</span><span class="title">Scan and classify</span><span class="area">QR safety</span><span class="badge row0">Built in demo</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>The camera has 30 seconds after it starts. It stops on recognition or cancellation. Supported UPI codes open a local preview. Unrelated links and unsupported codes stop.</p></div>
+<div><h4>Next check</h4><p>Show a web link, the demo code and a UPI code side by side.</p></div>
+<div class="source"><b>Project files</b> &nbsp;public/upi.js · qr-guard.test.mjs</div>
+</div>
+</details>
+<details data-state="0" data-area="Payment" id="item-A2">
+<summary><span class="index">A2</span><span class="title">Open fare or fixed bill</span><span class="area">Payment</span><span class="badge row0">Built in demo</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>Ask for a missing fare. Use ₹85 for the fixed café sample. One-use invoices expire in five minutes.</p></div>
+<div><h4>Next check</h4><p>Issue a new bill and try to scan it twice.</p></div>
+<div class="source"><b>Project files</b> &nbsp;invoice.mjs · public/merchant.js</div>
+</div>
+</details>
+<details data-state="0" data-area="Payment" id="item-A3">
+<summary><span class="index">A3</span><span class="title">Payment commands</span><span class="area">Payment</span><span class="badge row0">Built in demo</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>English, Hindi and Hinglish text can start a scan, supply a fare, repeat, correct or cancel. Speech alone cannot approve.</p></div>
+<div><h4>Next check</h4><p>Try “send money”, “पैसे भेजो” or “pay karo”. For real audio see 04.</p></div>
+<div class="source"><b>Project files</b> &nbsp;public/payment-voice.js · evidence/voice.json</div>
+</div>
+</details>
+<details data-state="0" data-area="Payment" id="item-A4">
+<summary><span class="index">A4</span><span class="title">Review and confirm</span><span class="area">Payment</span><span class="badge row0">Built in demo</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>Review the recipient and amount. Send requires a fresh website passkey tied to the payment. Tests use a virtual authenticator.</p></div>
+<div><h4>Next check</h4><p>Change the amount during review. The old approval must stop.</p></div>
+<div class="source"><b>Project files</b> &nbsp;web.mjs · browser-payment-voice.mjs</div>
+</div>
+</details>
+<details data-state="0" data-area="Payment" id="item-A5">
+<summary><span class="index">A5</span><span class="title">Bank link and spending limits</span><span class="area">Payment</span><span class="badge row0">Built in demo</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>A fresh wallet starts at ₹500 in test credits. Payments stop above ₹200 each or ₹300 in a day. Link or unlink Vision Test Bank with a passkey. Each test load up to ₹500 requires a fresh approval.</p></div>
+<div><h4>Next check</h4><p>Try a ₹201 payment, then unlink the test bank. New loads must stop and the existing balance must remain.</p></div>
+<div class="source"><b>Project files</b> &nbsp;linked-account.mjs · browser-linked.mjs · public/spend.js</div>
+</div>
+</details>
+<details data-state="0" data-area="Recovery" id="item-A6">
+<summary><span class="index">A6</span><span class="title">Offline receipt check</span><span class="area">Recovery</span><span class="badge row0">Built in demo</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>An unlocked browser can read its encrypted journal, show the last confirmed balance and save a draft.</p></div>
+<div><h4>Next check</h4><p>Disconnect after a payment. Ask for the balance and avoid another send.</p></div>
+<div class="source"><b>Project files</b> &nbsp;public/journal.js · public/context.js</div>
+</div>
+</details>
+<details data-state="0" data-area="Recovery" id="item-A7">
+<summary><span class="index">A7</span><span class="title">Same-payment retry protection</span><span class="area">Recovery</span><span class="badge row0">Built in demo</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>Checking a lost reply by its original reference avoids a new debit. All 24 test wallets recovered after restart.</p></div>
+<div><h4>Next check</h4><p>Use Lose next payment reply. Check the original receipt.</p></div>
+<div class="source"><b>Project files</b> &nbsp;evidence/wallet-restart.json · browser-flows.mjs</div>
+</div>
+</details>
+<details data-state="0" data-area="Assistant" id="item-A8">
+<summary><span class="index">A8</span><span class="title">Conversation memory</span><span class="area">Assistant</span><span class="badge row0">Built in demo</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>A scripted desktop conversation retains facts across connectivity changes. One permitted live request retrieved city weather.</p></div>
+<div><h4>Next check</h4><p>Check an unknown fact and a poster instruction. Speech and poster input were simulated.</p></div>
+<div class="source"><b>Project files</b> &nbsp;track-eval.mjs · evidence/track-live.json</div>
+</div>
+</details>
+<details data-state="0" data-area="Recovery" id="item-01">
+<summary><span class="index">01</span><span class="title">Recent payment warning</span><span class="area">Recovery</span><span class="badge row0">Built in demo</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>A new ordinary scan for the same merchant and amount within two minutes prompts a receipt check. Separate invoice rules apply.</p></div>
+<div><h4>Next check</h4><p>Repeat the same fare immediately. Start a separate purchase only if intended.</p></div>
+<div class="source"><b>Project files</b> &nbsp;recent-payment.mjs · recent-payment.test.mjs</div>
+</div>
+</details>
+<details data-state="1" data-area="QR safety" id="item-02">
+<summary><span class="index">02</span><span class="title">Merchant lookup simulator</span><span class="area">QR safety</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>Two fictional merchants resolve locally. A separate test connector defines how a partner could respond.</p></div>
+<div><h4>Next check</h4><p>Exercise active, suspended and unknown accounts against partner test data.</p></div>
+<div class="source"><b>Project files</b> &nbsp;public/merchant.js · bank-port.mjs</div>
+</div>
+</details>
+<details data-state="0" data-area="Payment" id="item-03">
+<summary><span class="index">03</span><span class="title">Balanced test ledger</span><span class="area">Payment</span><span class="badge row0">Built in demo</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>The demo pairs a debit and an equal credit in one database transaction. A posting mismatch stops the operation.</p></div>
+<div><h4>Next check</h4><p>Verify both entries, rollback and restart recovery. No shop receives money.</p></div>
+<div class="source"><b>Project files</b> &nbsp;postings.mjs · postings.test.mjs</div>
+</div>
+</details>
+<details data-state="1" data-area="Assistant" id="item-04">
+<summary><span class="index">04</span><span class="title">Live multilingual speech</span><span class="area">Assistant</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>The transcript tests pass. The separate Chrome audio trial started listening but returned no words from a synthetic clip.</p></div>
+<div><h4>Next check</h4><p>Test a small on-device speech model for the three languages, including noise, paise and corrections. Keep payment speech and QR data local.</p></div>
+<div class="source"><b>Project files</b> &nbsp;public/senses.js · evidence/voice.json</div>
+</div>
+</details>
+<details data-state="2" data-area="Payments partner" id="item-05">
+<summary><span class="index">05</span><span class="title">Payer sandbox</span><span class="area">Payments partner</span><span class="badge row2">Pending</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>No issuer or payer-side test environment is connected. The bank connector is disabled by default.</p></div>
+<div><h4>Next check</h4><p>Obtain an issuer test account with permission to pay an external QR from prepaid value.</p></div>
+<div class="source"><b>Project files</b> &nbsp;bank-port.mjs · BANK-PATH.md</div>
+</div>
+</details>
+<details data-state="2" data-area="Payments partner" id="item-06">
+<summary><span class="index">06</span><span class="title">Verified external recipient</span><span class="area">Payments partner</span><span class="badge row2">Pending</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>A real Paytm screenshot was readable. Its label cannot establish a registered business or a bank-verified recipient.</p></div>
+<div><h4>Next check</h4><p>Resolve the address and merchant eligibility through a trusted partner. Block unknown or mismatched results.</p></div>
+<div class="source"><b>Project files</b> &nbsp;evidence/paytm-readonly.json · BANK-PATH.md</div>
+</div>
+</details>
+<details data-state="2" data-area="Payments partner" id="item-07">
+<summary><span class="index">07</span><span class="title">Real wallet funding</span><span class="area">Payments partner</span><span class="badge row2">Pending</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>The starting balance and top-ups are fictional. No funds enter from a real bank.</p></div>
+<div><h4>Next check</h4><p>Build issuer-approved owner checks, top-up status, balance reconciliation and failed top-up handling.</p></div>
+<div class="source"><b>Project files</b> &nbsp;server.mjs · BANK-PATH.md</div>
+</div>
+</details>
+<details data-state="2" data-area="Payments partner" id="item-08">
+<summary><span class="index">08</span><span class="title">Issuer authentication</span><span class="area">Payments partner</span><span class="badge row2">Pending</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>The local passkey cannot authorise a bank transaction. A glasses gesture alone is insufficient.</p></div>
+<div><h4>Next check</h4><p>Bind provider consent to the exact recipient, amount, account, expiry and transaction reference.</p></div>
+<div class="source"><b>Project files</b> &nbsp;web.mjs · bank-port.mjs</div>
+</div>
+</details>
+<details data-state="2" data-area="Payments partner" id="item-09">
+<summary><span class="index">09</span><span class="title">Merchant settlement</span><span class="area">Payments partner</span><span class="badge row2">Pending</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>No external payment is submitted. A demo receipt proves only a local ledger entry.</p></div>
+<div><h4>Next check</h4><p>In an approved sandbox, reconcile a unique submission with the recipient-side outcome.</p></div>
+<div class="source"><b>Project files</b> &nbsp;bank-port.mjs · BANK-PATH.md</div>
+</div>
+</details>
+<details data-state="1" data-area="Recovery" id="item-10">
+<summary><span class="index">10</span><span class="title">Uncertain bank outcomes</span><span class="area">Recovery</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>Local recovery and a simulated status lookup exist. A live provider cannot yet confirm a delayed result.</p></div>
+<div><h4>Next check</h4><p>Keep pending payments pending. Check the same reference after timeout, restart and out-of-order updates.</p></div>
+<div class="source"><b>Project files</b> &nbsp;bank-port.mjs · evidence/wallet-restart.json</div>
+</div>
+</details>
+<details data-state="2" data-area="Recovery" id="item-11">
+<summary><span class="index">11</span><span class="title">Refunds and disputes</span><span class="area">Recovery</span><span class="badge row2">Pending</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>There is no live reversal, partial refund or dispute process.</p></div>
+<div><h4>Next check</h4><p>Link each action to its receipt. Restrict and audit every adjustment independently.</p></div>
+<div class="source"><b>Project files</b> &nbsp;BANK-PATH.md</div>
+</div>
+</details>
+<details data-state="1" data-area="Safety" id="item-12">
+<summary><span class="index">12</span><span class="title">Lost-device protection</span><span class="area">Safety</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>A local operator can pause spending. Per-device pairing, removal and recovery are incomplete.</p></div>
+<div><h4>Next check</h4><p>Show lost-glasses revocation, including an approval already in progress.</p></div>
+<div class="source"><b>Project files</b> &nbsp;operator.mjs · web.mjs</div>
+</div>
+</details>
+<details data-state="1" data-area="Safety" id="item-13">
+<summary><span class="index">13</span><span class="title">Device privacy</span><span class="area">Safety</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>The browser encrypts its journal. Application code from the same origin can still use the local key.</p></div>
+<div><h4>Next check</h4><p>Move keys to device-backed storage. Test lock, deletion, telemetry redaction and access after loss.</p></div>
+<div class="source"><b>Project files</b> &nbsp;public/journal.js · README.md</div>
+</div>
+</details>
+<details data-state="1" data-area="Recovery" id="item-14">
+<summary><span class="index">14</span><span class="title">Offline restart</span><span class="area">Recovery</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>Warm reads work during an unlocked session. Cold unlock and final approval need the wallet service.</p></div>
+<div><h4>Next check</h4><p>Test phone restart offline and show last sync. Require fresh review on reconnect. Keep offline spending disabled.</p></div>
+<div class="source"><b>Project files</b> &nbsp;public/unlock.js · public/sw.js</div>
+</div>
+</details>
+<details data-state="1" data-area="Safety" id="item-15">
+<summary><span class="index">15</span><span class="title">Risk controls</span><span class="area">Safety</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>Fixed caps, a repeat warning and a pause switch exist. Live issuer controls and personal policies are missing.</p></div>
+<div><h4>Next check</h4><p>Test rapid attempts, lower owner limits and a step-up challenge before expanding access.</p></div>
+<div class="source"><b>Project files</b> &nbsp;recent-payment.mjs · public/spend.js</div>
+</div>
+</details>
+<details data-state="1" data-area="Assistant" id="item-16">
+<summary><span class="index">16</span><span class="title">Phone and glasses integration</span><span class="area">Assistant</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>A browser interface, an Android USB guide and a simulated event bridge exist. No physical run was recorded.</p></div>
+<div><h4>Next check</h4><p>Run on a trusted phone. Measure real audio latency, memory, battery and camera performance. Wire actual SDK events later.</p></div>
+<div class="source"><b>Project files</b> &nbsp;PHONE.md · wallet-bridge.mjs</div>
+</div>
+</details>
+<details data-state="1" data-area="Research" id="item-17">
+<summary><span class="index">17</span><span class="title">Phone-in-bag study</span><span class="area">Research</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>A paired comparison tool exists. The supplied study has zero participants. The use case comes from the builder.</p></div>
+<div><h4>Next check</h4><p>Compare phone in hand and phone in bag. Count eligibility, errors, time and every touch including authentication.</p></div>
+<div class="source"><b>Project files</b> &nbsp;FIELD.md · evidence/field-example.json</div>
+</div>
+</details>
+<details data-state="1" data-area="Safety" id="item-18">
+<summary><span class="index">18</span><span class="title">Failure monitoring</span><span class="area">Safety</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>Local traces, severity labels, release tests and an operator pause exist. Live monitoring is unproved.</p></div>
+<div><h4>Next check</h4><p>Assign an owner. Rehearse an alert, pause, reconciliation, regression test and controlled recovery.</p></div>
+<div class="source"><b>Project files</b> &nbsp;DECISIONS.md · operator.mjs</div>
+</div>
+</details>
+<details data-state="2" data-area="Shopping" id="item-19">
+<summary><span class="index">19</span><span class="title">Protected ride-home reserve</span><span class="area">Shopping</span><span class="badge row2">Pending</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>The wallet can explain available funds. A spoken savings goal does not reserve credits.</p></div>
+<div><h4>Next check</h4><p>Enforce an owner-approved minimum balance across concurrent checkouts, with explicit release.</p></div>
+<div class="source"><b>Project files</b> &nbsp;public/spend.js · public/context.js</div>
+</div>
+</details>
+<details data-state="1" data-area="Shopping" id="item-20">
+<summary><span class="index">20</span><span class="title">Product and price comparison</span><span class="area">Shopping</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>One reference photo, two cartons and sample sellers support price and speed comparisons. No live Gemini price search runs.</p></div>
+<div><h4>Next check</h4><p>Connect consented online product search through Gemini. Test unseen products and compare delivered totals. Do not send payment images or private details.</p></div>
+<div class="source"><b>Project files</b> &nbsp;fixtures/carton.png · README.md</div>
+</div>
+</details>
+<details data-state="2" data-area="Shopping" id="item-21">
+<summary><span class="index">21</span><span class="title">Verified store checkout</span><span class="area">Shopping</span><span class="badge row2">Pending</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>Only simulated offers can spend demo credits. There is no retailer order, delivery or return.</p></div>
+<div><h4>Next check</h4><p>Connect approved stores. Refresh price, stock, seller and ETA. Require new approval after any material change.</p></div>
+<div class="source"><b>Project files</b> &nbsp;README.md · web.mjs</div>
+</div>
+</details>
+<details data-state="1" data-area="Assistant" id="item-22">
+<summary><span class="index">22</span><span class="title">Spending questions</span><span class="area">Assistant</span><span class="badge row1">Partial</span></summary>
+<div class="inspect">
+<div><h4>What works today</h4><p>Basic balance, available allowance and recent payment questions work. Broader history summaries remain limited.</p></div>
+<div><h4>Next check</h4><p>Test time ranges, event totals and ambiguous merchant names without inventing receipt status.</p></div>
+<div class="source"><b>Project files</b> &nbsp;public/context.js · public/journal.js</div>
+</div>
+</details><div class="blank" hidden>No match. Try another area or clear your search.</div></div>
+ <section class="chapter" id="gates"><div class="kicker">What judges can verify</div><h2>Evidence needed for L5</h2>
+ <p class="muted">The six requirements below describe the evidence still needed. No judge score has been assigned.</p></section>
+ <div class="gates"><article class="gate">
+<h3><span>P1</span>Customer insight</h3>
+<p>The phone-in-bag story is clear. No paired user observations have been collected.</p><p><b>Evidence needed</b> &nbsp;Measure how often a merchant is eligible, how many touches remain and whether completion is faster than ordinary checkout.</p></article><article class="gate">
+<h3><span>P2</span>Agent design</h3>
+<p>The agent proposes. The server validates the amount, merchant, limits and passkey. Real voice, device and issuer trust are incomplete.</p><p><b>Evidence needed</b> &nbsp;Show a correction during readback, a changed quote, a disconnected device and a revoked approval. Demonstrate what stays local.</p></article><article class="gate">
+<h3><span>P3</span>Quality and launch</h3>
+<p>Labelled tests, recovery traces, hard stops and a pause switch are working locally.</p><p><b>Evidence needed</b> &nbsp;Run an incident drill from detection through safe restart. Show how a new failure becomes a permanent regression test.</p></article><article class="gate">
+<h3><span>P4</span>Business case</h3>
+<p>A cost and retention model runs on illustrative inputs. No Lenskart cohort or verified margin is available.</p><p><b>Evidence needed</b> &nbsp;Replace assumptions with actual eligible volume, service and support costs, and incremental contribution. Compare a receipt-only pilot.</p></article><article class="gate">
+<h3><span>P5</span>Live prototype</h3>
+<p>Desktop Chrome can finish the test-credit flow. A physical phone, working live speech and on-phone measurements are missing.</p><p><b>Evidence needed</b> &nbsp;Give a judge the phone. Run a fresh fare and a continuous 15-turn language, memory and network-switch test. Show latency, privacy and cost.</p></article><article class="gate">
+<h3><span>P6</span>Roadmap and ownership</h3>
+<p>The roadmap separates recovery, supervised checkout and partner payments. No stakeholder sign-off is recorded.</p><p><b>Evidence needed</b> &nbsp;Ask Product, Hardware, Payments, Security and Finance to approve a bounded pilot with a review date and explicit stop rules.</p></article></div>
+ <div class="bottom"><span>Source · Local build inventory &nbsp; / &nbsp; Chart compiled with Graphy</span><a href="#overview">Back to overview ↑</a></div>
+</div>
+</main>
+<script>
+const rows=Array.from(document.querySelectorAll('details')),picks=Array.from(document.querySelectorAll('[data-pick]'))
+const field=document.querySelector('#find'),area=document.querySelector('#area'),expand=document.querySelector('#expand')
+const norm=s=>s.trim().toLocaleLowerCase().normalize('NFC')
+let current='-1'
+function sync(){
+ const matches=rows.filter(r=>!r.hidden)
+ expand.disabled=!matches.length
+ expand.textContent=matches.length&&matches.every(r=>r.open)?'Collapse all':'Expand all'
+}
+function filter(){
+ const word=norm(field.value)
+ let count=0
+ rows.forEach(row=>{
+   row.hidden=(current!=='-1'&&row.dataset.state!==current)||(area.value&&row.dataset.area!==area.value)||!norm(row.textContent).includes(word)
+   if(!row.hidden)count++
+ })
+ picks.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.pick===current)))
+ document.querySelector('#result').textContent='Showing '+count+' of '+rows.length+' items'
+ document.querySelector('.blank').hidden=!!count
+ sync()
+}
+picks.forEach(b=>b.onclick=()=>{current=b.dataset.pick;filter()})
+rows.forEach(r=>r.ontoggle=sync)
+expand.onclick=()=>{const open=expand.textContent==='Expand all';for(const r of rows)if(!r.hidden)r.open=open;sync()}
+field.oninput=area.onchange=filter
+filter()
+</script></body></html>

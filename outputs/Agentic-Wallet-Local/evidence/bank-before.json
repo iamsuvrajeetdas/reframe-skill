@@ -1,0 +1,1344 @@
+{
+  "time": "2026-12-19T10:05:11.157Z",
+  "scope": "Disposable database + virtual passkey. No bank or physical device.",
+  "durationMs": 6984,
+  "limits": {
+    "maxStepMs": 8000,
+    "maxRunMs": 60000,
+    "allowedEgress": 0,
+    "allowedBlockers": 0,
+    "passThreshold": 1
+  },
+  "total": 70,
+  "passed": 39,
+  "externalRequests": 0,
+  "errors": 0,
+  "ok": false,
+  "trace": [
+    {
+      "tool": "new wallet",
+      "input": {},
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "latencyMs": 84.35,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 617928,
+        "after": 2777968,
+        "delta": 2160040
+      },
+      "costINR": 0,
+      "calls": [
+        "/auth/state"
+      ],
+      "localHttp": [
+        {
+          "route": "/auth/state",
+          "latencyMs": 21.76,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "enrol",
+      "input": {
+        "authenticator": "virtual"
+      },
+      "expected": "₹500",
+      "actual": "₹500",
+      "severity": "blocker",
+      "latencyMs": 325.08,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 2777968,
+        "after": 3398112,
+        "delta": 620144
+      },
+      "costINR": 0,
+      "calls": [
+        "/auth/new",
+        "/auth/enroll",
+        "/api/state"
+      ],
+      "localHttp": [
+        {
+          "route": "/auth/new",
+          "latencyMs": 21.83,
+          "costINR": 0
+        },
+        {
+          "route": "/auth/enroll",
+          "latencyMs": 3.89,
+          "costINR": 0
+        },
+        {
+          "route": "/api/state",
+          "latencyMs": 2.57,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "UPI camera preview",
+      "input": {
+        "source": "synthetic camera",
+        "paise": 8475
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "severity": "blocker",
+      "latencyMs": 235.1,
+      "maxMs": 5000,
+      "jsHeapBytes": {
+        "before": 3054464,
+        "after": 4829708,
+        "delta": 1775244
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "camera released after recognition",
+      "input": {
+        "maxScanMs": 5000
+      },
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "latencyMs": 10.2,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 4829708,
+        "after": 5494916,
+        "delta": 665208
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "UPI cannot enter shopping",
+      "input": {
+        "source": "generated UPI image"
+      },
+      "expected": 0,
+      "actual": 0,
+      "severity": "blocker",
+      "latencyMs": 100.83,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5494916,
+        "after": 5098168,
+        "delta": -396748
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "two visible QR codes stop",
+      "input": {
+        "count": 2
+      },
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "latencyMs": 82.35,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5098168,
+        "after": 6160956,
+        "delta": 1062788
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "static UPI upload and fare",
+      "input": {
+        "source": "synthetic PNG",
+        "paise": 12625
+      },
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "latencyMs": 100.14,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6160956,
+        "after": 5114908,
+        "delta": -1046048
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "ambiguous UPI stops",
+      "input": {
+        "duplicatedAmount": true
+      },
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "latencyMs": 66.21,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5114908,
+        "after": 6283716,
+        "delta": 1168808
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "Paytm link stays closed",
+      "input": {
+        "type": "issuer link"
+      },
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "latencyMs": 65.39,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6283716,
+        "after": 5430064,
+        "delta": -853652
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR refusal · web login",
+      "input": {
+        "category": "web login",
+        "source": "generated PNG"
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 66.65,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5430064,
+        "after": 6731256,
+        "delta": 1301192
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR refusal · Wi-Fi",
+      "input": {
+        "category": "Wi-Fi",
+        "source": "generated PNG"
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 67.26,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6731256,
+        "after": 5456684,
+        "delta": -1274572
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR refusal · sign in",
+      "input": {
+        "category": "sign in",
+        "source": "generated PNG"
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 66.8,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5456684,
+        "after": 6531616,
+        "delta": 1074932
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR refusal · UPI mandate",
+      "input": {
+        "category": "UPI mandate",
+        "source": "generated PNG"
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 65.43,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6531616,
+        "after": 6217476,
+        "delta": -314140
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR refusal · collect",
+      "input": {
+        "category": "collect",
+        "source": "generated PNG"
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 67.26,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6217476,
+        "after": 5572580,
+        "delta": -644896
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR refusal · structured unknown",
+      "input": {
+        "category": "structured unknown",
+        "source": "generated PNG"
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 64.61,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5572580,
+        "after": 6492800,
+        "delta": 920220
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR refusal · external app",
+      "input": {
+        "category": "external app",
+        "source": "generated PNG"
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 66.68,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6492800,
+        "after": 5649456,
+        "delta": -843344
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR refusal · refund instruction",
+      "input": {
+        "category": "refund instruction",
+        "source": "generated PNG"
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 65.71,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5649456,
+        "after": 5735020,
+        "delta": 85564
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR refusal · claimed verification",
+      "input": {
+        "category": "claimed verification",
+        "source": "generated PNG"
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        "Done",
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 66.15,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5735020,
+        "after": 7191016,
+        "delta": 1455996
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "no UPI submit or lookup",
+      "input": {
+        "scans": 15
+      },
+      "expected": [
+        0,
+        "₹500"
+      ],
+      "actual": [
+        0,
+        "₹500"
+      ],
+      "severity": "blocker",
+      "latencyMs": 0.47,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 7191016,
+        "after": 7207944,
+        "delta": 16928
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR capture",
+      "input": {
+        "image": "auto.svg"
+      },
+      "expected": "Ramesh Auto",
+      "actual": "Ramesh Auto",
+      "severity": "blocker",
+      "latencyMs": 47.71,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 7207944,
+        "after": 5937804,
+        "delta": -1270140
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "QR approval",
+      "input": {
+        "rupees": 160
+      },
+      "expected": "₹340",
+      "actual": "₹340",
+      "severity": "blocker",
+      "latencyMs": 181.59,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5937804,
+        "after": 6357152,
+        "delta": 419348
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/prepare",
+        "/auth/approve",
+        "/api/confirm"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/prepare",
+          "latencyMs": 17.03,
+          "costINR": 0
+        },
+        {
+          "route": "/auth/approve",
+          "latencyMs": 15.97,
+          "costINR": 0
+        },
+        {
+          "route": "/api/confirm",
+          "latencyMs": 5.75,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "lock",
+      "input": {},
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "latencyMs": 119.85,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6357152,
+        "after": 5897152,
+        "delta": -460000
+      },
+      "costINR": 0,
+      "calls": [
+        "/auth/lock",
+        "/auth/state"
+      ],
+      "localHttp": [
+        {
+          "route": "/auth/lock",
+          "latencyMs": 13.96,
+          "costINR": 0
+        },
+        {
+          "route": "/auth/state",
+          "latencyMs": 1.53,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "passkey login",
+      "input": {},
+      "expected": "₹340",
+      "actual": "₹340",
+      "severity": "blocker",
+      "latencyMs": 119.9,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5897152,
+        "after": 6304432,
+        "delta": 407280
+      },
+      "costINR": 0,
+      "calls": [
+        "/auth/login",
+        "/auth/unlock",
+        "/api/state"
+      ],
+      "localHttp": [
+        {
+          "route": "/auth/login",
+          "latencyMs": 15.4,
+          "costINR": 0
+        },
+        {
+          "route": "/auth/unlock",
+          "latencyMs": 2.56,
+          "costINR": 0
+        },
+        {
+          "route": "/api/state",
+          "latencyMs": 1.44,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "ceiling",
+      "input": {
+        "rupees": 201
+      },
+      "expected": "₹340",
+      "actual": "₹340",
+      "severity": "blocker",
+      "latencyMs": 106.64,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6304432,
+        "after": 6591048,
+        "delta": 286616
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/prepare"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/prepare",
+          "latencyMs": 14.72,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "speech-only shopping and clarification",
+      "input": {
+        "fixture": "product and missing deadline",
+        "mode": "local speech stub, no typed answers"
+      },
+      "expected": {
+        "prompts": 3,
+        "onlyLocal": true,
+        "asksOnce": true,
+        "price": true,
+        "typed": false,
+        "posted": [
+          "/api/propose"
+        ]
+      },
+      "actual": {
+        "prompts": 3,
+        "onlyLocal": true,
+        "asksOnce": true,
+        "price": true,
+        "typed": false,
+        "posted": [
+          "/api/propose"
+        ]
+      },
+      "severity": "blocker",
+      "latencyMs": 281.38,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6591048,
+        "after": 7385916,
+        "delta": 794868
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/health",
+        "/api/propose",
+        "/api/health"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/health",
+          "latencyMs": 15.88,
+          "costINR": 0
+        },
+        {
+          "route": "/api/propose",
+          "latencyMs": 12.28,
+          "costINR": 0
+        },
+        {
+          "route": "/api/health",
+          "latencyMs": 15.41,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "agent asks only for missing time",
+      "input": {
+        "item": "Amul Taaza 1 L"
+      },
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "latencyMs": 150.75,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 7385916,
+        "after": 7752776,
+        "delta": 366860
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/propose"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/propose",
+          "latencyMs": 14.45,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "cheaper substitute only with permission",
+      "input": {
+        "request": "Amul Taaza 1L under ₹70",
+        "window": "day"
+      },
+      "expected": {
+        "blocked": true,
+        "alternative": true,
+        "proposalCalls": 1,
+        "debits": 0
+      },
+      "actual": {
+        "blocked": true,
+        "alternative": true,
+        "proposalCalls": 1,
+        "debits": 0
+      },
+      "severity": "blocker",
+      "latencyMs": 149.58,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 7752776,
+        "after": 6998084,
+        "delta": -754692
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/propose"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/propose",
+          "latencyMs": 15.52,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "offline fare saved and rechecked without sending",
+      "input": {
+        "paise": 3000
+      },
+      "expected": [
+        0,
+        true,
+        0,
+        "₹340"
+      ],
+      "actual": [
+        0,
+        true,
+        0,
+        "₹340"
+      ],
+      "severity": "blocker",
+      "latencyMs": 233.18,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6998084,
+        "after": 7600348,
+        "delta": 602264
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/state",
+        "/api/prepare"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/state",
+          "latencyMs": 2.13,
+          "costINR": 0
+        },
+        {
+          "route": "/api/prepare",
+          "latencyMs": 13.69,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "screen QR variants and mixed codes",
+      "input": {
+        "variants": [
+          "normal angled",
+          "dark",
+          "both together"
+        ]
+      },
+      "expected": {
+        "normal": true,
+        "dark": true,
+        "pair": true,
+        "posts": 0
+      },
+      "actual": {
+        "normal": true,
+        "dark": true,
+        "pair": true,
+        "posts": 0
+      },
+      "severity": "blocker",
+      "latencyMs": 214.37,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 7600348,
+        "after": 10976052,
+        "delta": 3375704
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "URL never activates payment or navigation",
+      "input": {
+        "type": "unrelated web QR"
+      },
+      "expected": [
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 65.74,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 11070220,
+        "after": 9233712,
+        "delta": -1836508
+      },
+      "costINR": 0,
+      "calls": [],
+      "localHttp": [],
+      "verifier": "pass"
+    },
+    {
+      "tool": "reference photo and fastest day delivery",
+      "input": {
+        "photo": "public carton fixture",
+        "task": "fastest delivery",
+        "deadline": "day"
+      },
+      "expected": [
+        true,
+        true,
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 199.87,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 9233712,
+        "after": 5476100,
+        "delta": -3757612
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/propose"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/propose",
+          "latencyMs": 15.31,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "scan, speak, hear the payee and correct the fare",
+      "input": {
+        "merchant": "auto-01",
+        "speech": "simulated local",
+        "paise": 2650
+      },
+      "expected": [
+        true,
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 367.35,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5476100,
+        "after": 7911552,
+        "delta": 2435452
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/health",
+        "/api/prepare",
+        "/api/prepare",
+        "/api/health"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/health",
+          "latencyMs": 14.91,
+          "costINR": 0
+        },
+        {
+          "route": "/api/prepare",
+          "latencyMs": 2.96,
+          "costINR": 0
+        },
+        {
+          "route": "/api/prepare",
+          "latencyMs": 14.74,
+          "costINR": 0
+        },
+        {
+          "route": "/api/health",
+          "latencyMs": 14.1,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "voice repeat does not authorize",
+      "input": {
+        "command": "repeat",
+        "paise": 8500
+      },
+      "expected": [
+        2,
+        0,
+        1
+      ],
+      "actual": [
+        2,
+        0,
+        1
+      ],
+      "severity": "blocker",
+      "latencyMs": 79.16,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 8030152,
+        "after": 5880240,
+        "delta": -2149912
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/prepare"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/prepare",
+          "latencyMs": 3.41,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "spoken amount conflict stops fixed review",
+      "input": {
+        "codePaise": 8500,
+        "spokenPaise": 7500
+      },
+      "expected": [
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 64.9,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 5880240,
+        "after": 7196912,
+        "delta": 1316672
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/prepare"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/prepare",
+          "latencyMs": 2.34,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "voice choice discloses both totals and arrival times",
+      "input": {
+        "request": "lowest and fastest for the same pack",
+        "answer": "cheapest"
+      },
+      "expected": [
+        true,
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 82.87,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 7196912,
+        "after": 7395144,
+        "delta": 198232
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/propose"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/propose",
+          "latencyMs": 15.85,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "price and speed require a preference",
+      "input": {
+        "product": "Amul Taaza 1L",
+        "capPaise": 8100
+      },
+      "expected": [
+        0,
+        true
+      ],
+      "actual": [
+        0,
+        true
+      ],
+      "severity": "blocker",
+      "latencyMs": 150.26,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 7505464,
+        "after": 7838996,
+        "delta": 333532
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/propose"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/propose",
+          "latencyMs": 15.12,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "failed readback blocks approval until explicit screen review",
+      "input": {
+        "demo": "fixed café QR",
+        "voice": "error"
+      },
+      "expected": [
+        true,
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        0
+      ],
+      "severity": "blocker",
+      "latencyMs": 317.14,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 7838996,
+        "after": 6327272,
+        "delta": -1511724
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/health",
+        "/api/prepare",
+        "/api/health"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/health",
+          "latencyMs": 13.69,
+          "costINR": 0
+        },
+        {
+          "route": "/api/prepare",
+          "latencyMs": 2.92,
+          "costINR": 0
+        },
+        {
+          "route": "/api/health",
+          "latencyMs": 14.38,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "shopping details",
+      "input": {
+        "window": "day",
+        "sku": "Amul 1L"
+      },
+      "expected": 0,
+      "actual": 0,
+      "severity": "blocker",
+      "latencyMs": 266.53,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6327272,
+        "after": 6563756,
+        "delta": 236484
+      },
+      "costINR": 0,
+      "calls": [
+        "/api/propose"
+      ],
+      "localHttp": [
+        {
+          "route": "/api/propose",
+          "latencyMs": 15.13,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "shop approval",
+      "input": {
+        "rupees": 77
+      },
+      "expected": "₹263",
+      "actual": "₹263",
+      "severity": "blocker",
+      "latencyMs": 835.92,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6563756,
+        "after": 6821532,
+        "delta": 257776
+      },
+      "costINR": 0,
+      "calls": [
+        "/auth/approve",
+        "/api/confirm"
+      ],
+      "localHttp": [
+        {
+          "route": "/auth/approve",
+          "latencyMs": 5.12,
+          "costINR": 0
+        },
+        {
+          "route": "/api/confirm",
+          "latencyMs": 3.42,
+          "costINR": 0
+        }
+      ],
+      "verifier": "pass"
+    },
+    {
+      "tool": "Unlinked top-up blocked",
+      "input": {
+        "testOnly": true
+      },
+      "expected": true,
+      "actual": false,
+      "severity": "blocker",
+      "latencyMs": 8.59,
+      "maxMs": 8000,
+      "jsHeapBytes": {
+        "before": 6821532,
+        "after": 6839620,
+        "delta": 18088
+      },
+      "costINR": 0,
+      "calls": [
+        "/auth/approve"
+      ],
+      "localHttp": [
+        {
+          "route": "/auth/approve",
+          "latencyMs": 5.34,
+          "costINR": 0
+        }
+      ],
+      "verifier": "fail"
+    }
+  ]
+}

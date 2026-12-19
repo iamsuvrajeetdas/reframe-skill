@@ -1,0 +1,229 @@
+{
+  "scope": "UPI Circle simulation with local test credits, Chrome virtual passkey, synthetic QR, no bank or physical phone",
+  "timestamp": "2026-12-19T11:24:10.894Z",
+  "passed": 7,
+  "total": 7,
+  "external": 0,
+  "errors": 0,
+  "durationMs": 2195,
+  "limits": {
+    "passThreshold": 1,
+    "allowedBlockers": 0,
+    "maxStepMs": 9000,
+    "maxRunMs": 60000,
+    "costINR": 0,
+    "externalCalls": 0
+  },
+  "costINR": 0,
+  "ok": true,
+  "trace": [
+    {
+      "tool": "Fresh local wallet",
+      "inputs": {
+        "passkey": "virtual"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/state",
+        "/auth/new",
+        "/auth/enroll",
+        "/api/circle-state",
+        "/api/state",
+        "/api/health"
+      ],
+      "latencyMs": 518.43,
+      "heapBytes": {
+        "before": 686276,
+        "after": 3209432
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Delegation review cannot spend",
+      "inputs": {
+        "mode": "test glasses"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/circle-state"
+      ],
+      "latencyMs": 56.68,
+      "heapBytes": {
+        "before": 3209432,
+        "after": 3345628
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Approve demo delegation",
+      "inputs": {
+        "passkey": "virtual"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/circle",
+        "/api/circle-link"
+      ],
+      "latencyMs": 140.79,
+      "heapBytes": {
+        "before": 3345628,
+        "after": 3510576
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "External personal UPI QR stays read-only",
+      "inputs": {
+        "input": "synthetic UPI"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [],
+      "latencyMs": 83.89,
+      "heapBytes": {
+        "before": 3510576,
+        "after": 4870624
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Check delegated merchant before click",
+      "inputs": {
+        "merchant": "cafe",
+        "paise": 8500
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/circle-prepare"
+      ],
+      "latencyMs": 64.24,
+      "heapBytes": {
+        "before": 4870624,
+        "after": 4972888
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Separate simulated bank debit leaves wallet intact",
+      "inputs": {
+        "amountPaise": 8500
+      },
+      "expected": [
+        true,
+        "₹500",
+        [
+          50000,
+          0,
+          0
+        ]
+      ],
+      "actual": [
+        true,
+        "₹500",
+        [
+          50000,
+          0,
+          0
+        ]
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/circle-pay"
+      ],
+      "latencyMs": 79.97,
+      "heapBytes": {
+        "before": 4972888,
+        "after": 5135300
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Revoke delegated access",
+      "inputs": {},
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/circle-state",
+        "/api/circle-revoke"
+      ],
+      "latencyMs": 107.11,
+      "heapBytes": {
+        "before": 5135300,
+        "after": 5272932
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    }
+  ]
+}

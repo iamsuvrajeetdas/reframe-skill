@@ -1,0 +1,10 @@
+node_modules/
+runs/
+.env*
+*.sqlite*
+*.db*
+*.log
+results.json
+*.pem
+*.key
+.DS_Store

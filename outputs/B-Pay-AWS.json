@@ -1,0 +1,210 @@
+[
+  {
+    "stages": [
+      {
+        "name": "click to routed JPEG",
+        "ms": 44.29999999701977,
+        "heapBefore": 2977127,
+        "heapAfter": 5850018
+      },
+      {
+        "name": "identify",
+        "ms": 2848.1000000089407,
+        "heapBefore": 5850730,
+        "heapAfter": 5936093
+      },
+      {
+        "name": "compare",
+        "ms": 1.699999988079071,
+        "heapBefore": 5936385,
+        "heapAfter": 5943482
+      },
+      {
+        "name": "checkout",
+        "ms": 1.2000000029802322,
+        "heapBefore": 5943774,
+        "heapAfter": 5951871
+      },
+      {
+        "name": "approve",
+        "ms": 6.300000011920929,
+        "heapBefore": 6025159,
+        "heapAfter": 6048547
+      },
+      {
+        "name": "receipt",
+        "ms": 0.8999999910593033,
+        "heapBefore": 6049035,
+        "heapAfter": 6058676
+      }
+    ],
+    "delay": 49.5,
+    "clickToReceipt": 2953.6000000089407,
+    "receipt": {
+      "ok": true,
+      "mode": "aws",
+      "opening": 50000,
+      "debited": 6400,
+      "remaining": 43600,
+      "sku": "nandini",
+      "id": "68104f07-24ad-4846-bd42-21f752f3974d",
+      "saved": 1300,
+      "server": [
+        {
+          "name": "decode and resize",
+          "ms": 8.67270899999994,
+          "before": {
+            "rss": 90800128,
+            "heapUsed": 13916968,
+            "external": 4275316
+          },
+          "after": {
+            "rss": 93732864,
+            "heapUsed": 13955440,
+            "external": 5275316
+          },
+          "sampledPeakRSS": 93732864
+        },
+        {
+          "name": "local QR exclusion",
+          "ms": 36.15300000000002,
+          "before": {
+            "rss": 93749248,
+            "heapUsed": 13958192,
+            "external": 5275316
+          },
+          "after": {
+            "rss": 108003328,
+            "heapUsed": 18579720,
+            "external": 6516349
+          },
+          "sampledPeakRSS": 108003328
+        },
+        {
+          "name": "strip metadata and encode",
+          "ms": 3.194458000000168,
+          "before": {
+            "rss": 108003328,
+            "heapUsed": 18583776,
+            "external": 6516349
+          },
+          "after": {
+            "rss": 108871680,
+            "heapUsed": 10545464,
+            "external": 5048421
+          },
+          "sampledPeakRSS": 108871680
+        },
+        {
+          "name": "Bedrock recognition including CLI",
+          "ms": 2790.965666,
+          "before": {
+            "rss": 108871680,
+            "heapUsed": 10617720,
+            "external": 5048421
+          },
+          "after": {
+            "rss": 107020288,
+            "heapUsed": 11349064,
+            "external": 5119493
+          },
+          "sampledPeakRSS": 109084672
+        },
+        {
+          "name": "identify",
+          "ms": 2843.198208,
+          "before": {
+            "rss": 90390528,
+            "heapUsed": 13790408,
+            "external": 4234010
+          },
+          "after": {
+            "rss": 107085824,
+            "heapUsed": 11372520,
+            "external": 5119493
+          },
+          "sampledPeakRSS": 109084672
+        },
+        {
+          "name": "compare",
+          "ms": 0.7286659999999756,
+          "before": {
+            "rss": 107118592,
+            "heapUsed": 11454704,
+            "external": 5119495
+          },
+          "after": {
+            "rss": 107216896,
+            "heapUsed": 11484408,
+            "external": 5119495
+          },
+          "sampledPeakRSS": 107216896
+        },
+        {
+          "name": "checkout",
+          "ms": 0.3907920000001468,
+          "before": {
+            "rss": 107233280,
+            "heapUsed": 11551640,
+            "external": 5119497
+          },
+          "after": {
+            "rss": 107266048,
+            "heapUsed": 11569480,
+            "external": 5119497
+          },
+          "sampledPeakRSS": 107266048
+        },
+        {
+          "name": "approve",
+          "ms": 0.5290000000004511,
+          "before": {
+            "rss": 107331584,
+            "heapUsed": 11648368,
+            "external": 5119499
+          },
+          "after": {
+            "rss": 107380736,
+            "heapUsed": 11666736,
+            "external": 5119499
+          },
+          "sampledPeakRSS": 107380736
+        },
+        {
+          "name": "receipt",
+          "ms": 0.17324999999982538,
+          "before": {
+            "rss": 107380736,
+            "heapUsed": 11700648,
+            "external": 5119501
+          },
+          "after": {
+            "rss": 107413504,
+            "heapUsed": 11712440,
+            "external": 5119501
+          },
+          "sampledPeakRSS": 107413504
+        }
+      ],
+      "evidence": {
+        "calls": 1,
+        "http": [],
+        "mode": "aws",
+        "catalog": "snapshot",
+        "model": "amazon.nova-lite-v1:0",
+        "cliPeakRSS": 87261184,
+        "serviceMs": 466,
+        "usage": {
+          "input": 1366,
+          "output": 15
+        },
+        "observed": "Amul Taaza Homogenised Toned Milk, 1 L",
+        "category": "milk",
+        "label": "Amul Taaza Homogenised Toned Milk, 1 L",
+        "sources": [],
+        "queries": 0,
+        "bytes": 39858
+      }
+    }
+  }
+]

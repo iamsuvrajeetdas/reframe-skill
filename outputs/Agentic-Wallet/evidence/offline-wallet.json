@@ -1,0 +1,486 @@
+{
+  "scope": "Unlocked browser network disabled twice. Synthetic QR, typed amount, virtual passkey and fictional funds. No cold offline unlock or bank settlement.",
+  "timestamp": "2026-12-19T10:27:39.137Z",
+  "durationMs": 2023,
+  "limits": {
+    "passThreshold": 1,
+    "allowedBlockers": 0,
+    "maxStepMs": 8000,
+    "maxRunMs": 60000,
+    "externalCalls": 0,
+    "offlineRequests": 0,
+    "costINR": 0
+  },
+  "passed": 13,
+  "total": 13,
+  "externalCalls": 0,
+  "offlineRequests": 0,
+  "errors": 0,
+  "costINR": 0,
+  "ok": true,
+  "trace": [
+    {
+      "tool": "Unlock fresh wallet",
+      "input": {
+        "passkey": "virtual"
+      },
+      "expected": {
+        "balance": 50000,
+        "receipts": 0,
+        "legs": 0,
+        "paired": false,
+        "approvals": 0,
+        "submissions": 0
+      },
+      "actual": {
+        "balance": 50000,
+        "receipts": 0,
+        "legs": 0,
+        "paired": false,
+        "approvals": 0,
+        "submissions": 0
+      },
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 846.74,
+      "jsHeapBytes": {
+        "before": 686276,
+        "after": 3173800,
+        "delta": 2487524
+      },
+      "localPosts": [
+        "/auth/state",
+        "/auth/new",
+        "/auth/enroll",
+        "/api/state",
+        "/api/health"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Disconnect unlocked browser",
+      "input": {
+        "contextOffline": true,
+        "demoToggle": false
+      },
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 13.23,
+      "jsHeapBytes": {
+        "before": 3173800,
+        "after": 3342864,
+        "delta": 169064
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Decode known QR offline",
+      "input": {
+        "source": "generated PNG from demo auto QR"
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 122.06,
+      "jsHeapBytes": {
+        "before": 3342864,
+        "after": 4263648,
+        "delta": 920784
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Save offline fare",
+      "input": {
+        "paise": 16000
+      },
+      "expected": {
+        "draft": true,
+        "pending": false,
+        "balance": 50000,
+        "receipts": 0
+      },
+      "actual": {
+        "draft": true,
+        "pending": false,
+        "balance": 50000,
+        "receipts": 0
+      },
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 90.21,
+      "jsHeapBytes": {
+        "before": 4263648,
+        "after": 4863580,
+        "delta": 599932
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "No offline prepare, approval or debit",
+      "input": {},
+      "expected": [
+        0,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "actual": [
+        0,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 0.09,
+      "jsHeapBytes": {
+        "before": 4863580,
+        "after": 4863580,
+        "delta": 0
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Reconnect without approval",
+      "input": {
+        "contextOffline": false
+      },
+      "expected": [
+        true,
+        0,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "actual": [
+        true,
+        0,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 26.25,
+      "jsHeapBytes": {
+        "before": 4863580,
+        "after": 4963492,
+        "delta": 99912
+      },
+      "localPosts": [
+        "/api/state"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Deliberate fresh review",
+      "input": {
+        "paise": 16000
+      },
+      "expected": [
+        true,
+        true,
+        1,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "actual": [
+        true,
+        true,
+        1,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 48.94,
+      "jsHeapBytes": {
+        "before": 4963492,
+        "after": 5124412,
+        "delta": 160920
+      },
+      "localPosts": [
+        "/api/prepare"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Send once with passkey",
+      "input": {
+        "manualClick": true,
+        "virtualPasskey": true
+      },
+      "expected": [
+        true,
+        {
+          "balance": 34000,
+          "receipts": 1,
+          "legs": 2,
+          "paired": true,
+          "approvals": 1,
+          "submissions": 1
+        }
+      ],
+      "actual": [
+        true,
+        {
+          "balance": 34000,
+          "receipts": 1,
+          "legs": 2,
+          "paired": true,
+          "approvals": 1,
+          "submissions": 1
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 158.77,
+      "jsHeapBytes": {
+        "before": 5124412,
+        "after": 5350832,
+        "delta": 226420
+      },
+      "localPosts": [
+        "/auth/approve",
+        "/api/confirm"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Recipient can check own test credit only",
+      "input": {
+        "test": true
+      },
+      "expected": [
+        true,
+        16000,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        16000,
+        false,
+        false
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 0.91,
+      "jsHeapBytes": {
+        "before": 5350832,
+        "after": 5350832,
+        "delta": 0
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "One confirmed merchant debit in health check",
+      "input": {
+        "repeatPolls": 2
+      },
+      "expected": [
+        "ok",
+        1,
+        1,
+        0
+      ],
+      "actual": [
+        "ok",
+        1,
+        1,
+        0
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 14.32,
+      "jsHeapBytes": {
+        "before": 5350832,
+        "after": 5375504,
+        "delta": 24672
+      },
+      "localPosts": [
+        "/api/health",
+        "/api/health"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Disconnect after payment",
+      "input": {
+        "contextOffline": true
+      },
+      "expected": [
+        true,
+        {
+          "draft": false,
+          "pending": false,
+          "balance": 34000,
+          "receipts": 1
+        }
+      ],
+      "actual": [
+        true,
+        {
+          "draft": false,
+          "pending": false,
+          "balance": 34000,
+          "receipts": 1
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 3.47,
+      "jsHeapBytes": {
+        "before": 5375504,
+        "after": 5434184,
+        "delta": 58680
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Read disputed receipt offline",
+      "input": {
+        "question": "receipt inquiry",
+        "paise": 16000
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 111.49,
+      "jsHeapBytes": {
+        "before": 5434184,
+        "after": 5917356,
+        "delta": 483172
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Read last confirmed balance offline",
+      "input": {
+        "question": "balance inquiry"
+      },
+      "expected": [
+        true,
+        true,
+        1,
+        {
+          "balance": 34000,
+          "receipts": 1,
+          "legs": 2,
+          "paired": true,
+          "approvals": 1,
+          "submissions": 1
+        }
+      ],
+      "actual": [
+        true,
+        true,
+        1,
+        {
+          "balance": 34000,
+          "receipts": 1,
+          "legs": 2,
+          "paired": true,
+          "approvals": 1,
+          "submissions": 1
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 117.62,
+      "jsHeapBytes": {
+        "before": 5917356,
+        "after": 6370572,
+        "delta": 453216
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    }
+  ]
+}

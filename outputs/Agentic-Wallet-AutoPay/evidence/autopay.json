@@ -1,0 +1,639 @@
+{
+  "scope": "Local test credits, Chrome virtual passkey, synthetic QR, no bank or physical phone",
+  "timestamp": "2026-12-19T11:14:26.971Z",
+  "passed": 19,
+  "total": 19,
+  "external": 0,
+  "errors": 0,
+  "durationMs": 19015,
+  "limits": {
+    "passThreshold": 1,
+    "allowedBlockers": 0,
+    "maxStepMs": 9000,
+    "maxRunMs": 60000,
+    "costINR": 0,
+    "externalCalls": 0
+  },
+  "costINR": 0,
+  "ok": true,
+  "trace": [
+    {
+      "tool": "Default is manual",
+      "inputs": {
+        "passkey": "virtual"
+      },
+      "expected": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/state",
+        "/auth/new",
+        "/auth/enroll",
+        "/api/state",
+        "/api/health",
+        "/api/prepare"
+      ],
+      "latencyMs": 462.51,
+      "heapBytes": {
+        "before": 686276,
+        "after": 4969380
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Fake authorization blocked",
+      "inputs": {
+        "assertion": "absent"
+      },
+      "expected": [
+        false,
+        [
+          50000,
+          50000,
+          0,
+          0
+        ]
+      ],
+      "actual": [
+        false,
+        [
+          50000,
+          50000,
+          0,
+          0
+        ]
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/autopay-enable"
+      ],
+      "latencyMs": 14.46,
+      "heapBytes": {
+        "before": 4969380,
+        "after": 5091084
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Authorize a five-minute merchant allowance",
+      "inputs": {
+        "merchant": "cafe",
+        "amount": 10000
+      },
+      "expected": [
+        1,
+        [
+          50000,
+          50000,
+          0,
+          0
+        ]
+      ],
+      "actual": [
+        1,
+        [
+          50000,
+          50000,
+          0,
+          0
+        ]
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/autopay",
+        "/api/autopay-enable"
+      ],
+      "latencyMs": 217.05,
+      "heapBytes": {
+        "before": 5091084,
+        "after": 3970600
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Personal UPI remains read-only",
+      "inputs": {
+        "label": "lookalike"
+      },
+      "expected": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [],
+      "latencyMs": 66.28,
+      "heapBytes": {
+        "before": 3970600,
+        "after": 4048580
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Wrong merchant needs passkey",
+      "inputs": {
+        "merchant": "auto-01",
+        "amount": 3500
+      },
+      "expected": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/prepare"
+      ],
+      "latencyMs": 115.62,
+      "heapBytes": {
+        "before": 4048580,
+        "after": 4911288
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Hiding the wallet cancels a countdown",
+      "inputs": {
+        "visibility": "hidden"
+      },
+      "expected": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/prepare",
+        "/api/autopay-cancel"
+      ],
+      "latencyMs": 34.81,
+      "heapBytes": {
+        "before": 4911288,
+        "after": 5532052
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Failed readback requires manual review",
+      "inputs": {
+        "audio": false
+      },
+      "expected": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/health",
+        "/api/prepare",
+        "/api/autopay-cancel"
+      ],
+      "latencyMs": 165.23,
+      "heapBytes": {
+        "before": 5532052,
+        "after": 4814912
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Speaking during countdown cancels immediately",
+      "inputs": {
+        "voice": "speech start"
+      },
+      "expected": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/prepare",
+        "/api/autopay-cancel"
+      ],
+      "latencyMs": 64.9,
+      "heapBytes": {
+        "before": 4814912,
+        "after": 5252112
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "If voice cancellation is unavailable stop the countdown",
+      "inputs": {
+        "mic": false
+      },
+      "expected": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/prepare",
+        "/api/autopay-cancel",
+        "/api/health"
+      ],
+      "latencyMs": 167.54,
+      "heapBytes": {
+        "before": 5252112,
+        "after": 5710020
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Cancel in countdown",
+      "inputs": {
+        "merchant": "cafe"
+      },
+      "expected": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/prepare",
+        "/api/autopay-cancel"
+      ],
+      "latencyMs": 114.5,
+      "heapBytes": {
+        "before": 5710020,
+        "after": 6182460
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Cancelled order stays unpaid after five seconds",
+      "inputs": {},
+      "expected": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [],
+      "latencyMs": 5151.43,
+      "heapBytes": {
+        "before": 6182460,
+        "after": 6182460
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Scan once, post after cancellation window",
+      "inputs": {
+        "amount": 8500
+      },
+      "expected": [
+        true,
+        [
+          50000,
+          41500,
+          1,
+          1
+        ],
+        0,
+        8500
+      ],
+      "actual": [
+        true,
+        [
+          50000,
+          41500,
+          1,
+          1
+        ],
+        0,
+        8500
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/health",
+        "/api/prepare",
+        "/api/auto-confirm",
+        "/api/health"
+      ],
+      "latencyMs": 5550.41,
+      "heapBytes": {
+        "before": 6182460,
+        "after": 5457092
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Receipt identifies an automatic debit",
+      "inputs": {
+        "merchant": "cafe"
+      },
+      "expected": [
+        true,
+        [
+          50000,
+          41500,
+          1,
+          1
+        ]
+      ],
+      "actual": [
+        true,
+        [
+          50000,
+          41500,
+          1,
+          1
+        ]
+      ],
+      "severity": "blocker",
+      "calls": [],
+      "latencyMs": 147.31,
+      "heapBytes": {
+        "before": 5457092,
+        "after": 5595588
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Repeat needs new manual confirmation",
+      "inputs": {},
+      "expected": [
+        50000,
+        41500,
+        1,
+        1
+      ],
+      "actual": [
+        50000,
+        41500,
+        1,
+        1
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/prepare"
+      ],
+      "latencyMs": 79.94,
+      "heapBytes": {
+        "before": 5595588,
+        "after": 6056632
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Revoke consent",
+      "inputs": {},
+      "expected": [
+        50000,
+        41500,
+        1,
+        1
+      ],
+      "actual": [
+        50000,
+        41500,
+        1,
+        1
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/autopay-revoke"
+      ],
+      "latencyMs": 92.35,
+      "heapBytes": {
+        "before": 6056632,
+        "after": 6181104
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Over budget falls back to manual",
+      "inputs": {
+        "limit": 5000,
+        "amount": 5100
+      },
+      "expected": [
+        50000,
+        41500,
+        1,
+        1
+      ],
+      "actual": [
+        50000,
+        41500,
+        1,
+        1
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/autopay",
+        "/api/autopay-enable",
+        "/api/prepare"
+      ],
+      "latencyMs": 323.02,
+      "heapBytes": {
+        "before": 6181104,
+        "after": 5367444
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Variable fare and lost reply",
+      "inputs": {
+        "paise": 4800,
+        "localQR": true
+      },
+      "expected": [
+        50000,
+        36700,
+        2,
+        2
+      ],
+      "actual": [
+        50000,
+        36700,
+        2,
+        2
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/health",
+        "/api/local-mode",
+        "/api/state",
+        "/api/prepare",
+        "/api/auto-confirm"
+      ],
+      "latencyMs": 5513.64,
+      "heapBytes": {
+        "before": 5367444,
+        "after": 6200724
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Status lookup only after reconnect",
+      "inputs": {},
+      "expected": [
+        [
+          50000,
+          36700,
+          2,
+          2
+        ],
+        1
+      ],
+      "actual": [
+        [
+          50000,
+          36700,
+          2,
+          2
+        ],
+        1
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/status"
+      ],
+      "latencyMs": 53.83,
+      "heapBytes": {
+        "before": 6200724,
+        "after": 6291992
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Lock ends permission",
+      "inputs": {},
+      "expected": [
+        50000,
+        36700,
+        2,
+        2
+      ],
+      "actual": [
+        50000,
+        36700,
+        2,
+        2
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/lock",
+        "/auth/state",
+        "/auth/login",
+        "/auth/unlock",
+        "/api/state"
+      ],
+      "latencyMs": 253.97,
+      "heapBytes": {
+        "before": 6291992,
+        "after": 8533180
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    }
+  ]
+}

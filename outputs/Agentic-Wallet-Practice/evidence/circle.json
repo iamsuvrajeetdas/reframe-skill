@@ -1,0 +1,322 @@
+{
+  "scope": "UPI Circle simulation with local test credits, Chrome virtual passkey, synthetic QR, no bank or physical phone",
+  "timestamp": "2026-12-19T13:31:43.330Z",
+  "passed": 10,
+  "total": 10,
+  "external": 0,
+  "errors": 0,
+  "durationMs": 1996,
+  "limits": {
+    "passThreshold": 1,
+    "allowedBlockers": 0,
+    "maxStepMs": 9000,
+    "maxRunMs": 60000,
+    "costINR": 0,
+    "externalCalls": 0
+  },
+  "costINR": 0,
+  "ok": true,
+  "trace": [
+    {
+      "tool": "Fresh local wallet",
+      "inputs": {
+        "passkey": "virtual"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/state",
+        "/auth/new",
+        "/auth/enroll",
+        "/api/circle-state",
+        "/api/state",
+        "/api/health"
+      ],
+      "latencyMs": 417.62,
+      "heapBytes": {
+        "before": 686276,
+        "after": 3223788
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Cancel password manager without a debit",
+      "inputs": {
+        "simulate": "user dismissal"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/lock",
+        "/auth/state",
+        "/auth/login"
+      ],
+      "latencyMs": 174.13,
+      "heapBytes": {
+        "before": 3223788,
+        "after": 4909816
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Fresh unlock after cancellation",
+      "inputs": {
+        "method": "virtual passkey"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/unlock",
+        "/api/circle-state",
+        "/api/state"
+      ],
+      "latencyMs": 123.39,
+      "heapBytes": {
+        "before": 4909816,
+        "after": 5242464
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Unlock supports phone handoff",
+      "inputs": {
+        "method": "hybrid"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/lock",
+        "/auth/state",
+        "/auth/login",
+        "/auth/unlock",
+        "/api/circle-state",
+        "/api/state"
+      ],
+      "latencyMs": 234.79,
+      "heapBytes": {
+        "before": 5242464,
+        "after": 7250236
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Delegation review cannot spend",
+      "inputs": {
+        "mode": "test glasses"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/circle-state"
+      ],
+      "latencyMs": 37.16,
+      "heapBytes": {
+        "before": 7250236,
+        "after": 7418628
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Approve demo delegation",
+      "inputs": {
+        "passkey": "virtual"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/auth/circle",
+        "/api/circle-link"
+      ],
+      "latencyMs": 143.12,
+      "heapBytes": {
+        "before": 7418628,
+        "after": 6547868
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "External personal UPI QR stays read-only",
+      "inputs": {
+        "input": "synthetic UPI"
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [],
+      "latencyMs": 82.78,
+      "heapBytes": {
+        "before": 6547868,
+        "after": 7834976
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Check delegated merchant before click",
+      "inputs": {
+        "merchant": "cafe",
+        "paise": 8500
+      },
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/circle-prepare"
+      ],
+      "latencyMs": 57.59,
+      "heapBytes": {
+        "before": 7834976,
+        "after": 7937840
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Separate simulated bank debit leaves wallet intact",
+      "inputs": {
+        "amountPaise": 8500
+      },
+      "expected": [
+        true,
+        "₹500",
+        [
+          50000,
+          0,
+          0
+        ]
+      ],
+      "actual": [
+        true,
+        "₹500",
+        [
+          50000,
+          0,
+          0
+        ]
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/circle-pay"
+      ],
+      "latencyMs": 75.67,
+      "heapBytes": {
+        "before": 7937840,
+        "after": 8097492
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Revoke delegated access",
+      "inputs": {},
+      "expected": [
+        50000,
+        0,
+        0
+      ],
+      "actual": [
+        50000,
+        0,
+        0
+      ],
+      "severity": "blocker",
+      "calls": [
+        "/api/circle-state",
+        "/api/circle-revoke"
+      ],
+      "latencyMs": 106.33,
+      "heapBytes": {
+        "before": 8097492,
+        "after": 8255128
+      },
+      "costINR": 0,
+      "external": 0,
+      "verifier": "pass"
+    }
+  ]
+}

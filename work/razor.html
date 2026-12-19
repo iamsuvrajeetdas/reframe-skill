@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Razorpay ACE Marketplace — MCP</title>
+<meta name="description" content="Official documentation for the Razorpay ACE Marketplace MCP — a shopping connector that lets AI agents shop across hundreds of Indian D2C brands and check out with Razorpay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --primary:#1364F1; --primary-hover:#0E54CD; --accent:#4287FF;
+  --navy:#052761; --navy-deep:#021331;
+  --positive:#009954; --positive-bg:#E6F4ED;
+  --warn:#B4690E; --warn-bg:#FBF3E7;
+  --info-bg:#F5F9FF; --info-border:#D6E5FF;
+  --bg:#F4F6F8; --surface:#FFFFFF; --surface-2:#FAFBFC;
+  --border:#DEE1E3; --border-strong:#C8CDD0;
+  --text:#292F32; --text-strong:#191D1F; --muted:#6B7479;
+  --code-bg:#0E1E33; --code-text:#E8EEF7;
+  --radius:10px; --radius-sm:6px;
+  --font:"Inter","Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,"Roboto Mono",monospace;
+  --shadow:0 1px 2px rgba(16,32,64,.06),0 1px 3px rgba(16,32,64,.04);
+  --shadow-lg:0 10px 30px rgba(16,32,64,.10);
+  --maxw:1180px;
+}
+html{color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);
+  font-size:15.5px;line-height:1.65;-webkit-font-smoothing:antialiased;scroll-padding-top:24px}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{color:var(--text-strong);text-wrap:balance;line-height:1.25;letter-spacing:-.02em}
+code{font-family:var(--mono);font-size:.88em;background:color-mix(in srgb,var(--primary) 9%,transparent);
+  color:var(--text-strong);padding:.12em .4em;border-radius:4px}
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px;border-radius:4px}
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 88%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.topbar-in{max-width:var(--maxw);margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;color:var(--text-strong);font-size:15px}
+.brand svg{width:26px;height:26px;flex:none}
+.brand .sub{font-weight:500;color:var(--muted);font-size:12px;border-left:1px solid var(--border);padding-left:11px}
+.topbar .spacer{flex:1}
+.pill-live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--positive);
+  background:var(--positive-bg);padding:4px 10px;border-radius:999px}
+.pill-live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--positive)}
+.theme-btn{border:1px solid var(--border);background:var(--surface);color:var(--muted);border-radius:8px;
+  width:34px;height:34px;cursor:pointer;font-size:15px;display:grid;place-items:center}
+.theme-btn:hover{border-color:var(--border-strong);color:var(--text)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px;display:grid;grid-template-columns:232px 1fr;gap:40px;align-items:start}
+nav.toc{position:sticky;top:16px;padding:26px 0;font-size:13.5px;max-height:calc(100vh - 32px);overflow:auto}
+nav.toc .lbl{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+nav.toc a{display:block;color:var(--muted);padding:6px 12px;border-radius:6px;border-left:2px solid transparent}
+nav.toc a:hover{color:var(--text);background:var(--surface);text-decoration:none}
+nav.toc a.active{color:var(--primary);border-left-color:var(--primary);background:color-mix(in srgb,var(--primary) 7%,transparent);font-weight:600}
+main{padding:26px 0 90px;min-width:0}
+.hero{background:linear-gradient(140deg,var(--navy) 0%,var(--navy-deep) 100%);color:#EAF1FB;
+  border-radius:16px;padding:40px 38px;position:relative;overflow:hidden;box-shadow:var(--shadow-lg)}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;
+  background:radial-gradient(circle,rgba(66,135,255,.42),transparent 68%)}
+.hero h1{color:#fff;font-size:clamp(28px,4.4vw,42px);font-weight:800;margin:0 0 12px;max-width:16ch}
+.hero p{color:#B9CCE6;font-size:17px;max-width:60ch;margin:0 0 24px;position:relative}
+.hero .eyebrow{position:relative;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#7FB0FF;margin:0 0 14px}
+.hero-meta{position:relative;display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);color:#DCE8F7;padding:6px 12px;border-radius:999px}
+section{scroll-margin-top:84px;margin-top:52px}
+section>h2{font-size:25px;font-weight:750;margin:0 0 6px;display:flex;align-items:center;gap:11px}
+section>h2 .n{font-size:13px;font-weight:700;color:var(--primary);background:color-mix(in srgb,var(--primary) 11%,transparent);
+  width:26px;height:26px;border-radius:7px;display:grid;place-items:center;flex:none}
+section .lead{color:var(--muted);font-size:16px;margin:0 0 20px;max-width:66ch}
+h3{font-size:17px;margin:26px 0 8px}
+p{max-width:70ch}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.feat{display:flex;gap:13px;align-items:flex-start}
+.feat .ic{flex:none;width:38px;height:38px;border-radius:9px;display:grid;place-items:center;
+  background:color-mix(in srgb,var(--primary) 12%,transparent);color:var(--primary);font-size:19px}
+.feat h4{margin:2px 0 3px;font-size:15px}
+.feat p{margin:0;font-size:14px;color:var(--muted)}
+.code{background:var(--code-bg);color:var(--code-text);border-radius:10px;padding:16px 18px;font-family:var(--mono);
+  font-size:13.5px;line-height:1.7;overflow-x:auto;position:relative;border:1px solid rgba(255,255,255,.06)}
+.code .k{color:#7FB0FF}.code .s{color:#7BD88F}.code .c{color:#7A8AA0}
+.copy{position:absolute;top:9px;right:9px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+  color:#cfe0f5;font-size:11px;font-weight:600;padding:4px 9px;border-radius:6px;cursor:pointer;font-family:var(--font)}
+.copy:hover{background:rgba(255,255,255,.16)}
+.endpoint{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--border);
+  border-radius:10px;padding:12px 14px;box-shadow:var(--shadow)}
+.endpoint .u{font-family:var(--mono);font-size:14.5px;color:var(--text-strong);font-weight:600;word-break:break-all}
+.endpoint .tag{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--primary);
+  background:color-mix(in srgb,var(--primary) 10%,transparent);padding:3px 8px;border-radius:5px}
+.callout{border-radius:10px;padding:14px 16px 14px 18px;margin:18px 0;border:1px solid var(--info-border);
+  background:var(--info-bg);font-size:14.5px;border-left:4px solid var(--primary)}
+.callout.ok{background:var(--positive-bg);border-color:color-mix(in srgb,var(--positive) 30%,transparent);border-left-color:var(--positive)}
+.callout b{color:var(--text-strong)}
+.callout p{margin:0;max-width:none}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:10px;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:11px 15px;border-bottom:1px solid var(--border);vertical-align:top}
+thead th{background:var(--surface-2);color:var(--text-strong);font-weight:650;font-size:12.5px;
+  letter-spacing:.02em;position:sticky;top:0;z-index:1}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--surface-2)}
+td code{white-space:nowrap}
+.ro{color:var(--positive);font-weight:600;font-size:12px}
+.wr{color:var(--warn);font-weight:600;font-size:12px}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin:4px 0 20px}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 18px;box-shadow:var(--shadow);min-width:130px}
+.stat .num{font-size:26px;font-weight:800;color:var(--text-strong);font-variant-numeric:tabular-nums;line-height:1}
+.stat .cap{font-size:12.5px;color:var(--muted);margin-top:5px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.controls input,.controls select{font-family:var(--font);font-size:14px;padding:9px 12px;border:1px solid var(--border-strong);
+  border-radius:8px;background:var(--surface);color:var(--text)}
+.controls input{flex:1;min-width:200px}
+.controls input::placeholder{color:var(--muted)}
+#mcount{font-size:13px;color:var(--muted);margin-bottom:10px}
+.mtable-scroll{max-height:620px;overflow:auto;border:1px solid var(--border);border-radius:10px;box-shadow:var(--shadow)}
+.mtable-scroll table{font-size:13.5px}
+.cat{color:var(--muted);font-size:13px}
+.nores{padding:26px;text-align:center;color:var(--muted)}
+.join{background:linear-gradient(140deg,var(--navy) 0%,var(--navy-deep) 100%);color:#EAF1FB;border-radius:16px;
+  padding:34px 34px;box-shadow:var(--shadow-lg)}
+.join h2{color:#fff;margin:0 0 10px;font-size:23px}
+.join p{color:#BACDE7;max-width:62ch;margin:0 0 18px}
+.btn{display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--navy);font-weight:700;font-size:15px;
+  padding:12px 20px;border-radius:9px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.btn:hover{text-decoration:none}
+.kv{font-family:var(--mono);font-size:13px;color:#DCE8F7;background:rgba(255,255,255,.09);padding:2px 8px;border-radius:5px}
+footer{border-top:1px solid var(--border);margin-top:66px;padding:26px 0 10px;color:var(--muted);font-size:13px}
+footer .frow{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+footer a{color:var(--muted)}footer a:hover{color:var(--text)}
+.legal-links{display:flex;gap:18px;flex-wrap:wrap}
+.brandrow{display:flex;align-items:center;gap:11px;margin-bottom:22px}.brandrow svg{width:30px;height:30px;flex:none}.brandrow .bname{font-weight:700;font-size:17px;color:var(--text-strong)}
+@media (max-width:900px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  nav.toc{position:static;max-height:none;padding:14px 0;display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--border)}
+  nav.toc .lbl{display:none}
+  nav.toc a{white-space:nowrap;border-left:none;border-bottom:2px solid transparent;padding:6px 10px}
+  nav.toc a.active{border-left:none;border-bottom-color:var(--primary);background:none}
+  .grid2{grid-template-columns:1fr}
+  main{padding-top:8px}
+  .hero{padding:30px 22px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="toc" aria-label="On this page">
+    <p class="lbl">On this page</p>
+    <a href="#overview">Overview</a>
+    <a href="#connect">Connect</a>
+    <a href="#auth">Authentication</a>
+    <a href="#capabilities">Capabilities</a>
+    <a href="#examples">Example prompts</a>
+    <a href="#checkout">Payments &amp; safety</a>
+    <a href="#privacy">Data &amp; privacy</a>
+    <a href="#merchants">Merchant catalogue</a>
+    <a href="#join">List your store</a>
+    <a href="#support">Support &amp; legal</a>
+  </nav>
+
+  <main>
+    <div class="brandrow"><svg viewBox="0 0 24 26" aria-hidden="true"><g transform="translate(2.3,1.6) scale(0.93)"><polygon fill="#072654" points="11.19,9.03 7.94,21.47 0,21.47 1.61,15.35 11.19,9.03"/><polygon fill="#3395FF" points="18.4,0 12.76,21.47 8.89,21.47 12.7,6.93 6.86,10.78 7.9,6.95 18.4,0"/></g></svg><span class="bname">Razorpay ACE Marketplace</span><span class="pill-live">Live</span></div>
+    <div class="hero">
+      <p class="eyebrow">Official Documentation</p>
+      <h1>One connector. Hundreds of Indian brands.</h1>
+      <p>Razorpay ACE Marketplace is an MCP server that lets any AI agent or concierge shop across a growing catalogue of Indian D2C merchants — search products, build a cart, and check out securely with Razorpay — through a single integration.</p>
+      <div class="hero-meta">
+        <span class="chip">🔌 Model Context Protocol</span>
+        <span class="chip">🛍️ Multi-merchant shopping</span>
+        <span class="chip">🇮🇳 Indian D2C brands</span>
+        <span class="chip">🔒 Razorpay secure checkout</span>
+      </div>
+    </div>
+
+    <section id="overview">
+      <h2><span class="n">1</span> Overview</h2>
+      <p class="lead">Razorpay ACE Marketplace turns a fragmented catalogue of independent online stores into one shoppable surface for AI agents. Point your assistant at a single endpoint and it can discover products, compare options, manage a cart, and hand the shopper a secure Razorpay checkout — no per-merchant integration required.</p>
+      <div class="grid2">
+        <div class="feat"><div class="ic">🔎</div><div><h4>Search across stores</h4><p>One query returns matching products grouped by store, with prices, images and variants.</p></div></div>
+        <div class="feat"><div class="ic">🛒</div><div><h4>Cart &amp; checkout</h4><p>Add, update and review items per store, then pay on a Razorpay hosted checkout link or by scanning a UPI QR right in the chat.</p></div></div>
+        <div class="feat"><div class="ic">🏬</div><div><h4>Multi-platform</h4><p>Works across merchants on Shopify, Fynd and other commerce platforms — abstracted behind one protocol.</p></div></div>
+        <div class="feat"><div class="ic">🤝</div><div><h4>Built for concierges</h4><p>Designed for personal agents, chat assistants and concierge apps that want to offer real shopping.</p></div></div>
+      </div>
+      <div class="callout"><p><b>Who it's for.</b> AI platforms and concierge/agent builders that want to enable shopping across many Indian merchants without integrating each store individually. Merchants participate with their consent; the catalogue is expanding continuously.</p></div>
+    </section>
+
+    <section id="connect">
+      <h2><span class="n">2</span> Connect</h2>
+      <p class="lead">The server speaks the Model Context Protocol over <b>Streamable HTTP</b>. Add the endpoint below to any MCP-compatible assistant.</p>
+      <div class="endpoint">
+        <span class="tag">MCP Endpoint</span>
+        <span class="u" id="mcp-url">https://merchants.agent.razorpay.com/mcp</span>
+        <button class="copy" type="button" data-copy="https://merchants.agent.razorpay.com/mcp" style="position:static;margin-left:auto">Copy</button>
+      </div>
+      <div class="callout"><p><b>📖 Reading these docs?</b> They live at the same address as the MCP endpoint with the <code>/mcp</code> path removed. The connector URL is <code>https://merchants.agent.razorpay.com/mcp</code>; drop <code>/mcp</code> to reach this documentation.</p></div>
+      <h3>Generic MCP client</h3>
+      <div class="code"><button class="copy" type="button" data-copy='{
+  "type": "http",
+  "url": "https://merchants.agent.razorpay.com/mcp"
+}'>Copy</button><span class="c">// add to your MCP servers config</span>
+{
+  <span class="k">"type"</span>: <span class="s">"http"</span>,
+  <span class="k">"url"</span>: <span class="s">"https://merchants.agent.razorpay.com/mcp"</span>
+}</div>
+      <div class="callout"><p>Add this endpoint anywhere a Streamable-HTTP MCP server is supported — ChatGPT, Claude, Gemini, Grok, Mistral, Perplexity, and other MCP-compatible assistants and concierge apps.</p></div>
+    </section>
+
+    <section id="auth">
+      <h2><span class="n">3</span> Authentication</h2>
+      <p class="lead">Sign-in required — connect with OAuth 2.1.</p>
+      <div class="callout ok"><p><b>Every tool needs a signed-in shopper.</b> Add the MCP with <b>OAuth</b> authentication; the assistant asks the shopper to sign in with their phone number once, and every call after that carries their identity. Shoppers pay only on Razorpay's secure hosted checkout page or in their own UPI app — no payment credentials pass through the AI agent.</p></div>
+    </section>
+
+    <section id="capabilities">
+      <h2><span class="n">4</span> Capabilities</h2>
+      <p class="lead">The server exposes nine tools to every connection, plus four account tools once the shopper has signed in. Read-only tools discover and inspect products; write tools manage the cart and create a checkout. Every cart action is reversible, and a human always completes the payment — on the hosted page or in their UPI app.</p>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Tool</th><th>What it does</th><th>Type</th></tr></thead>
+        <tbody>
+          <tr><td><code>search_products</code></td><td>Find, browse or search products across the connected stores; brand, category, size and price filters in the shopper's own words.</td><td class="ro">Read</td></tr>
+          <tr><td><code>get_product_details</code></td><td>View full details, images and variants for a single product.</td><td class="ro">Read</td></tr>
+          <tr><td><code>view_cart</code></td><td>See current cart contents; optionally check delivery serviceability by pincode.</td><td class="ro">Read</td></tr>
+          <tr><td><code>get_order_status</code></td><td>Look up an order's items, shipping, payment and fulfilment status.</td><td class="ro">Read</td></tr>
+          <tr><td><code>add_to_cart</code></td><td>Add a product to the cart (creates a cart if none exists).</td><td class="wr">Write</td></tr>
+          <tr><td><code>update_cart_item</code></td><td>Change the quantity of a cart line item.</td><td class="wr">Write</td></tr>
+          <tr><td><code>remove_from_cart</code></td><td>Remove a product from the cart or reduce its quantity.</td><td class="wr">Write</td></tr>
+          <tr><td><code>clear_cart</code></td><td>Empty the cart of all items.</td><td class="wr">Write</td></tr>
+          <tr><td><code>create_checkout</code></td><td>Turn the cart into a Razorpay order. <code>payment_method: "magic"</code> returns a hosted checkout URL (all payment methods); <code>payment_method: "upi"</code> takes the delivery address and shows a UPI QR to scan, with an open-in-app button — one QR per store for a multi-store cart.</td><td class="wr">Write</td></tr>
+        </tbody>
+      </table></div>
+      <h3>With sign-in</h3>
+      <p>Listed only on an OAuth connection with a verified phone number; they act on the shopper's own Razorpay account.</p>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Tool</th><th>What it does</th><th>Type</th></tr></thead>
+        <tbody>
+          <tr><td><code>get_address</code></td><td>List the shopper's saved delivery addresses, to fill the address for a UPI checkout.</td><td class="ro">Read</td></tr>
+          <tr><td><code>get_offers</code></td><td>Show the coupons applied, available and nearly available for an order.</td><td class="ro">Read</td></tr>
+          <tr><td><code>apply_offer</code></td><td>Apply a coupon to an order and return the new total.</td><td class="wr">Write</td></tr>
+          <tr><td><code>remove_offer</code></td><td>Remove a coupon from an order and return the restored total.</td><td class="wr">Write</td></tr>
+        </tbody>
+      </table></div>
+      <div class="callout"><p><b>Rich results.</b> On hosts that support MCP UI, product searches render as an interactive product-list widget and a UPI checkout renders its QR codes inline, so shoppers see images, prices and the code to scan rather than plain text.</p></div>
+    </section>
+
+    <section id="examples">
+      <h2><span class="n">5</span> Example prompts</h2>
+      <p class="lead">Natural-language requests an assistant can fulfil with these tools.</p>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Shopper says</th><th>Tools used</th></tr></thead>
+        <tbody>
+          <tr><td>"Find me running shoes under ₹3,000."</td><td><code>search_products</code></td></tr>
+          <tr><td>"Show more details and colours for the second one."</td><td><code>get_product_details</code></td></tr>
+          <tr><td>"Add it to my cart in size 9."</td><td><code>add_to_cart</code></td></tr>
+          <tr><td>"What's in my cart, and can it ship to 560001?"</td><td><code>view_cart</code></td></tr>
+          <tr><td>"Looks good — let me pay."</td><td><code>create_checkout</code></td></tr>
+          <tr><td>"I'll pay by UPI — send it to my home address."</td><td><code>get_address</code>, <code>create_checkout</code></td></tr>
+          <tr><td>"Any coupons for this order?"</td><td><code>get_offers</code>, <code>apply_offer</code></td></tr>
+          <tr><td>"Where's my order?"</td><td><code>get_order_status</code></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="checkout">
+      <h2><span class="n">6</span> Payments &amp; safety</h2>
+      <p class="lead">Money only moves through Razorpay — on the hosted checkout or the shopper's own UPI app — with a human in the loop.</p>
+      <div class="grid2">
+        <div class="feat"><div class="ic">🔗</div><div><h4>Hosted checkout</h4><p><code>create_checkout</code> with <code>payment_method: "magic"</code> returns a Razorpay checkout URL. The shopper reviews the order, enters shipping details and pays there.</p></div></div>
+        <div class="feat"><div class="ic">📱</div><div><h4>UPI QR</h4><p>With <code>payment_method: "upi"</code> the shopper gives a delivery address, then scans the QR (or taps to open their UPI app) and approves the payment there. Several stores show one QR each.</p></div></div>
+        <div class="feat"><div class="ic">🛡️</div><div><h4>No credentials in-agent</h4><p>Card details, UPI PINs and bank logins never pass through the conversation or the protocol — they are entered only on Razorpay's PCI-DSS compliant page or in the shopper's UPI app.</p></div></div>
+        <div class="feat"><div class="ic">✅</div><div><h4>Human confirms payment</h4><p>The agent can build the order, but a person always completes the payment, on the hosted page or in their UPI app.</p></div></div>
+        <div class="feat"><div class="ic">↩️</div><div><h4>Reversible cart actions</h4><p>Add, update, remove and clear all operate on a working cart before any order is created.</p></div></div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2><span class="n">7</span> Data &amp; privacy</h2>
+      <p class="lead">The connector processes only what's needed to shop.</p>
+      <p>Requests carry the shopper's search terms and cart selections so the server can return matching products and create an order. For a UPI checkout the delivery address is sent with <code>create_checkout</code> (or read from the signed-in shopper's saved addresses) so the store can ship; payment details are entered only on Razorpay's secure hosted checkout or in the shopper's UPI app, governed by Razorpay's policies.</p>
+      <div class="callout"><p>Handling of personal and payment data is covered by the <a href="https://razorpay.com/privacy/" target="_blank" rel="noopener">Razorpay Privacy Policy</a> and <a href="https://razorpay.com/terms/" target="_blank" rel="noopener">Terms of Service</a>.</p></div>
+    </section>
+
+    <section id="merchants">
+      <h2><span class="n">8</span> Merchant catalogue</h2>
+      <p class="lead">Hundreds of Indian D2C brands are live and shoppable through Razorpay ACE Marketplace, and the catalogue grows as more merchants join. Ask for what you want; the server finds the stores that sell it.</p>
+    </section>
+
+    <section id="join">
+      <div class="join">
+        <h2>List your store on Razorpay ACE Marketplace</h2>
+        <p>Are you a Razorpay merchant who wants your products discoverable and shoppable across AI assistants and concierge apps? We'd love to add you to the catalogue.</p>
+        <p style="margin-bottom:22px">Write to <span class="kv">agentic-payments@razorpay.com</span> with the subject line <span class="kv">Participation in Agentic Commerce</span>.</p>
+        <a class="btn" href="mailto:agentic-payments@razorpay.com?subject=Participation%20in%20Agentic%20Commerce">✉️ Request participation</a>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2><span class="n">9</span> Support &amp; legal</h2>
+      <div class="grid2">
+        <div class="card"><h4 style="margin:0 0 6px">Support</h4><p style="margin:0;color:var(--muted);font-size:14.5px">Questions, issues or integration help: <a href="mailto:agentic-payments@razorpay.com">agentic-payments@razorpay.com</a></p></div>
+        <div class="card"><h4 style="margin:0 0 6px">Policies</h4><p style="margin:0;color:var(--muted);font-size:14.5px"><a href="https://razorpay.com/privacy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="https://razorpay.com/terms/" target="_blank" rel="noopener">Terms of Service</a></p></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="frow">
+        <div>© 2026 Razorpay. Razorpay ACE Marketplace — Agentic Commerce.</div>
+        <div class="legal-links">
+          <a href="https://razorpay.com/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://razorpay.com/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="mailto:agentic-payments@razorpay.com">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+</div>
+<script>
+(function(){
+  document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+    var t=b.getAttribute('data-copy');
+    var done=function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o;},1200);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done).catch(function(){});}
+    else{try{var el=document.createElement('textarea');el.value=t;el.style.position='fixed';el.style.opacity='0';
+      document.body.appendChild(el);el.select();document.execCommand('copy');document.body.removeChild(el);done();}catch(e){}}
+  });});
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){
+      links.forEach(function(l){l.classList.remove('active');});var a=map[e.target.id];if(a)a.classList.add('active');}});},
+      {rootMargin:'-80px 0px -70% 0px'});
+    document.querySelectorAll('main section').forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,862 @@
+{
+  "scope": "Browser disconnected twice, then simulated internet loss with loopback permitted. Synthetic QR, typed amount, virtual passkey and fictional funds. No cold offline unlock or bank settlement.",
+  "timestamp": "2026-12-19T10:55:08.772Z",
+  "durationMs": 3951,
+  "limits": {
+    "passThreshold": 1,
+    "allowedBlockers": 0,
+    "maxStepMs": 8000,
+    "maxRunMs": 60000,
+    "externalCalls": 0,
+    "offlineRequests": 0,
+    "costINR": 0
+  },
+  "passed": 24,
+  "total": 24,
+  "externalCalls": 0,
+  "offlineRequests": 0,
+  "errors": 0,
+  "costINR": 0,
+  "ok": true,
+  "trace": [
+    {
+      "tool": "Unlock fresh wallet",
+      "input": {
+        "passkey": "virtual"
+      },
+      "expected": {
+        "balance": 50000,
+        "receipts": 0,
+        "legs": 0,
+        "paired": false,
+        "approvals": 0,
+        "submissions": 0
+      },
+      "actual": {
+        "balance": 50000,
+        "receipts": 0,
+        "legs": 0,
+        "paired": false,
+        "approvals": 0,
+        "submissions": 0
+      },
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 884.01,
+      "jsHeapBytes": {
+        "before": 686276,
+        "after": 3175880,
+        "delta": 2489604
+      },
+      "localPosts": [
+        "/auth/state",
+        "/auth/new",
+        "/auth/enroll",
+        "/api/state",
+        "/api/health"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Disconnect unlocked browser",
+      "input": {
+        "contextOffline": true,
+        "demoToggle": false
+      },
+      "expected": true,
+      "actual": true,
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 9.73,
+      "jsHeapBytes": {
+        "before": 3175880,
+        "after": 3345188,
+        "delta": 169308
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Decode known QR offline",
+      "input": {
+        "source": "generated PNG from demo auto QR"
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 123.42,
+      "jsHeapBytes": {
+        "before": 3345188,
+        "after": 4238140,
+        "delta": 892952
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Save offline fare",
+      "input": {
+        "paise": 16000
+      },
+      "expected": {
+        "draft": true,
+        "pending": false,
+        "balance": 50000,
+        "receipts": 0
+      },
+      "actual": {
+        "draft": true,
+        "pending": false,
+        "balance": 50000,
+        "receipts": 0
+      },
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 92.46,
+      "jsHeapBytes": {
+        "before": 4238140,
+        "after": 4841796,
+        "delta": 603656
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "No offline prepare, approval or debit",
+      "input": {},
+      "expected": [
+        0,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "actual": [
+        0,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 0.1,
+      "jsHeapBytes": {
+        "before": 4841796,
+        "after": 4841796,
+        "delta": 0
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Reconnect without approval",
+      "input": {
+        "contextOffline": false
+      },
+      "expected": [
+        true,
+        0,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "actual": [
+        true,
+        0,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 26.01,
+      "jsHeapBytes": {
+        "before": 4841796,
+        "after": 4942424,
+        "delta": 100628
+      },
+      "localPosts": [
+        "/api/state"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Deliberate fresh review",
+      "input": {
+        "paise": 16000
+      },
+      "expected": [
+        true,
+        true,
+        1,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "actual": [
+        true,
+        true,
+        1,
+        {
+          "balance": 50000,
+          "receipts": 0,
+          "legs": 0,
+          "paired": false,
+          "approvals": 0,
+          "submissions": 0
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 50.9,
+      "jsHeapBytes": {
+        "before": 4942424,
+        "after": 5102444,
+        "delta": 160020
+      },
+      "localPosts": [
+        "/api/prepare"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Send once with passkey",
+      "input": {
+        "manualClick": true,
+        "virtualPasskey": true
+      },
+      "expected": [
+        true,
+        {
+          "balance": 34000,
+          "receipts": 1,
+          "legs": 2,
+          "paired": true,
+          "approvals": 1,
+          "submissions": 1
+        }
+      ],
+      "actual": [
+        true,
+        {
+          "balance": 34000,
+          "receipts": 1,
+          "legs": 2,
+          "paired": true,
+          "approvals": 1,
+          "submissions": 1
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 156,
+      "jsHeapBytes": {
+        "before": 5102444,
+        "after": 5331264,
+        "delta": 228820
+      },
+      "localPosts": [
+        "/auth/approve",
+        "/api/confirm"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Recipient can check own test credit only",
+      "input": {
+        "test": true
+      },
+      "expected": [
+        true,
+        16000,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        16000,
+        false,
+        false
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 2.34,
+      "jsHeapBytes": {
+        "before": 5331264,
+        "after": 5331264,
+        "delta": 0
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "One confirmed merchant debit in health check",
+      "input": {
+        "repeatPolls": 2
+      },
+      "expected": [
+        "ok",
+        1,
+        1,
+        0
+      ],
+      "actual": [
+        "ok",
+        1,
+        1,
+        0
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 12.71,
+      "jsHeapBytes": {
+        "before": 5331264,
+        "after": 5356140,
+        "delta": 24876
+      },
+      "localPosts": [
+        "/api/health",
+        "/api/health"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Disconnect after payment",
+      "input": {
+        "contextOffline": true
+      },
+      "expected": [
+        true,
+        {
+          "draft": false,
+          "pending": false,
+          "balance": 34000,
+          "receipts": 1
+        }
+      ],
+      "actual": [
+        true,
+        {
+          "draft": false,
+          "pending": false,
+          "balance": 34000,
+          "receipts": 1
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 3.16,
+      "jsHeapBytes": {
+        "before": 5356140,
+        "after": 5414940,
+        "delta": 58800
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Read disputed receipt offline",
+      "input": {
+        "question": "receipt inquiry",
+        "paise": 16000
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 112.86,
+      "jsHeapBytes": {
+        "before": 5414940,
+        "after": 5897868,
+        "delta": 482928
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Read last confirmed balance offline",
+      "input": {
+        "question": "balance inquiry"
+      },
+      "expected": [
+        true,
+        true,
+        1,
+        {
+          "balance": 34000,
+          "receipts": 1,
+          "legs": 2,
+          "paired": true,
+          "approvals": 1,
+          "submissions": 1
+        }
+      ],
+      "actual": [
+        true,
+        true,
+        1,
+        {
+          "balance": 34000,
+          "receipts": 1,
+          "legs": 2,
+          "paired": true,
+          "approvals": 1,
+          "submissions": 1
+        }
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 118.66,
+      "jsHeapBytes": {
+        "before": 5897868,
+        "after": 6351556,
+        "delta": 453688
+      },
+      "localPosts": [],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Enable local QR only",
+      "input": {
+        "internet": false,
+        "loopback": true
+      },
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 133.19,
+      "jsHeapBytes": {
+        "before": 6351556,
+        "after": 6622860,
+        "delta": 271304
+      },
+      "localPosts": [
+        "/api/state",
+        "/api/health",
+        "/api/local-mode",
+        "/api/state"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Server rejects local bank and shopping writes",
+      "input": {},
+      "expected": [
+        403,
+        403,
+        403,
+        403
+      ],
+      "actual": [
+        403,
+        403,
+        403,
+        403
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 12,
+      "jsHeapBytes": {
+        "before": 6622860,
+        "after": 6647804,
+        "delta": 24944
+      },
+      "localPosts": [
+        "/auth/approve",
+        "/api/propose",
+        "/api/fund",
+        "/api/link"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Fixed QR with no internet",
+      "input": {
+        "paise": 8500
+      },
+      "expected": [
+        true,
+        "Station Café",
+        1,
+        34000
+      ],
+      "actual": [
+        true,
+        "Station Café",
+        1,
+        34000
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 162.61,
+      "jsHeapBytes": {
+        "before": 6647804,
+        "after": 6216020,
+        "delta": -431784
+      },
+      "localPosts": [
+        "/api/prepare"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Offline local debit requires passkey and matched credit",
+      "input": {
+        "paise": 8500
+      },
+      "expected": [
+        true,
+        25500,
+        2,
+        3,
+        2,
+        8500
+      ],
+      "actual": [
+        true,
+        25500,
+        2,
+        3,
+        2,
+        8500
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 121.67,
+      "jsHeapBytes": {
+        "before": 6216020,
+        "after": 6413708,
+        "delta": 197688
+      },
+      "localPosts": [
+        "/auth/approve",
+        "/api/confirm"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Shared daily cap across transports",
+      "input": {
+        "paise": 5600
+      },
+      "expected": [
+        25500,
+        2
+      ],
+      "actual": [
+        25500,
+        2
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 181.91,
+      "jsHeapBytes": {
+        "before": 6413708,
+        "after": 4183424,
+        "delta": -2230284
+      },
+      "localPosts": [
+        "/api/prepare"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Variable QR with no internet",
+      "input": {
+        "paise": 5000
+      },
+      "expected": [
+        true,
+        20500,
+        3,
+        4,
+        3
+      ],
+      "actual": [
+        true,
+        20500,
+        3,
+        4,
+        3
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 317.84,
+      "jsHeapBytes": {
+        "before": 4183424,
+        "after": 4211024,
+        "delta": 27600
+      },
+      "localPosts": [
+        "/api/prepare",
+        "/auth/approve",
+        "/api/confirm"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Reconnect never resubmits local QR",
+      "input": {},
+      "expected": [
+        20500,
+        3,
+        3,
+        true
+      ],
+      "actual": [
+        20500,
+        3,
+        3,
+        true
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 99.81,
+      "jsHeapBytes": {
+        "before": 4211024,
+        "after": 4443256,
+        "delta": 232232
+      },
+      "localPosts": [
+        "/api/state",
+        "/api/health",
+        "/api/local-mode",
+        "/api/state"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Passkey link grants no funds",
+      "input": {
+        "testOnly": true
+      },
+      "expected": [
+        50000,
+        50000,
+        20500,
+        0
+      ],
+      "actual": [
+        50000,
+        50000,
+        20500,
+        0
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 194.63,
+      "jsHeapBytes": {
+        "before": 4443256,
+        "after": 4628884,
+        "delta": 185628
+      },
+      "localPosts": [
+        "/api/account",
+        "/auth/approve",
+        "/api/link"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Funding has matching bank and wallet entries",
+      "input": {
+        "paise": 6100
+      },
+      "expected": [
+        43900,
+        43900,
+        26600,
+        1
+      ],
+      "actual": [
+        43900,
+        43900,
+        26600,
+        1
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 202.78,
+      "jsHeapBytes": {
+        "before": 4628884,
+        "after": 4893380,
+        "delta": 264496
+      },
+      "localPosts": [
+        "/auth/approve",
+        "/api/fund"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Lose reply after local payment",
+      "input": {
+        "paise": 500,
+        "remainingDaily": 500
+      },
+      "expected": [
+        true,
+        26100,
+        4,
+        1
+      ],
+      "actual": [
+        true,
+        26100,
+        4,
+        1
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 411.86,
+      "jsHeapBytes": {
+        "before": 4893380,
+        "after": 4291608,
+        "delta": -601772
+      },
+      "localPosts": [
+        "/api/health",
+        "/api/local-mode",
+        "/api/state",
+        "/api/prepare",
+        "/auth/approve",
+        "/api/confirm"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    },
+    {
+      "tool": "Recover same debit with original bank load intact",
+      "input": {
+        "resends": 0
+      },
+      "expected": [
+        false,
+        43900,
+        43900,
+        26100,
+        1,
+        4,
+        1
+      ],
+      "actual": [
+        false,
+        43900,
+        43900,
+        26100,
+        1,
+        4,
+        1
+      ],
+      "severity": "blocker",
+      "costINR": 0,
+      "latencyMs": 62.88,
+      "jsHeapBytes": {
+        "before": 4291608,
+        "after": 4417388,
+        "delta": 125780
+      },
+      "localPosts": [
+        "/api/status"
+      ],
+      "externalCalls": 0,
+      "offlineRequests": 0,
+      "verifier": "pass"
+    }
+  ]
+}

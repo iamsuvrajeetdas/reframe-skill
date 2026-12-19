@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f7f3"><title>Agentic Wallet · Demo credits</title><link rel="stylesheet" href="/app.css"></head>
+<body>
+<main id="gate">
+<header><strong><span class="brand">A</span> Agentic Wallet</strong><small>LOCAL DEMO</small></header>
+<div class="intro"><small>PERSONAL WALLET</small><h1>Pay with your<br>phone in your bag.</h1>
+<p>Scan a QR. Hear the payee and total. Approve with your passkey.</p></div>
+<h2 id="welcome">Checking this wallet…</h2>
+<p id="authHint" role="status">Fictional credits only. Bank transfers are disabled.</p>
+<button class="primary" id="unlock" disabled>Please wait</button>
+<button id="unlockPhone" class="secondary" hidden>Use the passkey on my phone</button>
+<button id="cancelUnlock" class="secondary" hidden>Cancel sign-in</button>
+<p class="fine">No matching passkey? Open <strong>Start Practice.command</strong> in the project folder for a separate temporary wallet.</p>
+<p class="fine">Your browser handles verification. Agentic Wallet never needs your bank PIN, OTP or biometric data.</p>
+</main>
+<main id="workspace" hidden>
+<header><strong><span class="brand">A</span> Agentic Wallet</strong><button class="chip" id="lockWallet">Lock</button><button class="chip" id="sync">Connecting…</button></header>
+<div id="notice" role="status" hidden></div>
+<section id="wallet">
+<div class="card">
+<svg viewBox="0 0 280 192" fill="none" aria-hidden="true"><g stroke="#ccfa80" stroke-width="1.6" stroke-linejoin="round">
+<path d="M13 76 Q13 66 24 66L104 65Q115 65 116 73Q131 69 145 73Q146 66 159 65L235 67Q247 66 247 76L246 88 240 92 233 125Q228 144 190 144Q155 144 149 121L141 92Q137 83 129 84Q121 83 119 93L112 121Q105 144 68 144Q28 144 25 124L18 92 13 87Z"/>
+<path d="M28 88Q26 75 43 75L92 74Q112 74 108 94L102 118Q98 135 68 135Q38 135 35 119ZM153 94Q150 74 168 74L218 75Q236 75 232 88L225 119Q222 135 190 135Q160 135 158 118Z"/>
+<path d="M18 68L102 24Q115 17 143 30L209 59L180 59L134 40Q116 34 108 37L52 65M240 67L216 24Q212 17 198 17L140 21L156 29L195 29Q202 28 205 36L220 66"/>
+<circle cx="22" cy="78" r="4"/><circle cx="238" cy="78" r="4"/><path d="M49 100L62 86M57 105L75 85M177 100L190 86M185 105L203 85"/></g></svg>
+<small id="balanceLabel">Wallet balance</small><h1 id="balance">—</h1>
+<small id="available" aria-live="polite"></small><button id="add">＋ Add credits</button><div class="cardFoot"><span id="spent">₹300 daily limit</span><span>DEMO CREDITS</span></div></div>
+<button id="scan" class="primary"><span class="focusIcon">+</span> Scan a QR</button>
+<div class="grid"><button id="speakWallet" class="secondary">Speak to pay</button><button id="ask" class="secondary">Ask my wallet</button></div>
+<button class="secondary" id="circle">UPI Circle · Demo</button>
+<button class="link" id="autopay">Set up auto-pay</button>
+<button class="secondary" id="shop">Shop within my wallet</button><div class="between"><h2>Try a payment</h2><label class="link">Upload QR<input type="file" accept="image/*" id="file" hidden></label></div>
+<div class="grid"><button class="choice" id="auto"><i>🛺</i>Ramesh Auto<small>Enter fare →</small></button><button class="choice" id="cafe"><i>☕</i>Station Café<small>Pay ₹85 →</small></button></div>
+<div class="between"><h2>Recent activity</h2><button class="link" id="all">View all</button></div><div id="recent"></div>
+</section>
+<section id="activity" hidden><h2>Wallet activity</h2><p>Tap a payment for its demo receipt.</p><div id="rows"></div></section>
+<section id="lab" hidden><h2>Demo controls</h2>
+<p>Use these settings to test payment recovery. All transfers use fictional credits.</p>
+<label class="row">Local QR payments<input type="checkbox" id="localQR"></label>
+<p class="fine">Use test credits without internet while the local wallet is reachable. Bank loads and shopping stay off.</p>
+<label class="row">Disconnect wallet<input type="checkbox" id="offline"></label>
+<label class="row">Lose next payment reply<input type="checkbox" id="lost"></label>
+<label class="row">Local voice input &amp; read-back<input type="checkbox" id="voice" checked></label>
+<label class="row">Speech language<select id="lang"><option value="en-IN">English</option><option value="hi-IN">Hindi / Hinglish</option></select></label>
+<button id="setupSpeech" class="secondary">Install local speech pack</button><p id="packStatus" class="fine" role="status"></p>
+<h2>Wallet checks</h2><p id="health" role="status">Checking…</p><p id="storage"></p><h2>Scan from another screen</h2><div class="grid"><button class="choice" id="code1"><img src="/auto.svg" alt="Auto QR">Ramesh Auto</button><button class="choice" id="code2"><img src="/coffee.svg" alt="Café QR">Café · ₹85</button></div>
+<h2>Assistant trace</h2><p id="turnCost">0 questions · 0 external lookups · ₹0 API spend</p>
+<small>Current session. Timings use final text unless speech end is available. Audio starts at the browser’s playback event. No raw questions saved here.</small>
+<ol id="turnLog"></ol>
+<h2>Last session</h2><p>Elapsed time since the first action, on this device.</p><div id="timings"></div>
+</section>
+<footer>Test credits only · No real money</footer>
+<nav><button id="walletTab" data-tab="wallet" class="selected">Wallet</button><button data-tab="activity">Activity</button><button id="labTab" data-tab="lab">Demo lab</button></nav>
+</main>
+<dialog id="sheet"><div class="between"><small id="type">PAYMENT</small><button id="close" aria-label="Close">×</button></div><h2 id="title"></h2><p id="hint" role="status"></p>
+<video id="video" muted playsinline hidden></video><label id="scanUpload" class="link" hidden>Choose a QR image<input id="scanFile" type="file" hidden accept="image/*"></label><img id="qr" alt="Test merchant QR" hidden>
+<div id="autoSetup" hidden><label for="autoMerchant">Merchant</label>
+<select id="autoMerchant"><option value="">Choose merchant</option><option value="auto-01">Ramesh Auto</option><option value="cafe">Station Café</option></select>
+<label for="autoLimit">Total allowance in rupees</label><input id="autoLimit" inputmode="decimal" maxlength="6" autocomplete="off"></div>
+<div id="entry" hidden><label for="amount">Amount in rupees</label><div class="amountBox">₹<input id="amount" maxlength="200" autocomplete="off" inputmode="decimal" placeholder="0"></div><button id="mic" class="link">Speak amount</button></div>
+<div id="question" hidden><input id="query" autocomplete="off" maxlength="200" placeholder="Pay ₹160 or search for this" aria-label="Wallet question"><button class="link" id="askMic">Speak</button></div><div id="shopping" hidden>
+<div id="typedFallback" hidden><input id="utterance" aria-label="Request or reply" autocomplete="off" maxlength="200" placeholder="Your request"><button id="shopMic" class="link" type="button">Speak</button></div>
+<button id="photoCamera" class="link" type="button">Use camera</button>
+<button class="link" type="button" id="copyPhoto" hidden>Copy photo for Gemini</button>
+<a id="research" class="link" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer" hidden>Open Gemini · attach the photo yourself</a>
+<small id="listenState" role="status"></small>
+<div class="between"><label class="link">Show a product<input type="file" accept="image/png,image/jpeg" id="productFile" hidden></label><button class="link" type="button" id="typeInstead">Type instead</button></div>
+</div><div id="info"></div><button class="primary" id="action"></button><button id="back" class="secondary" hidden></button>
+</dialog>
+<script src="/jsQR.js"></script><script src="/passkeys.js"></script><script type="module" src="/unlock.js"></script></body></html>

@@ -1,0 +1,274 @@
+{
+  "scope": "One supplied screenshot, full-size file input in desktop Chrome, repeated five times. Disposable wallet, no provider lookups, no bank settlement, no microphone.",
+  "limits": {
+    "latencyMs": 3000,
+    "costINR": 0,
+    "networkRequestsAfterScan": 0,
+    "threshold": 1
+  },
+  "passed": 12,
+  "total": 12,
+  "ok": true,
+  "requests": 0,
+  "egress": 0,
+  "trace": [
+    {
+      "tool": "Read full supplied screenshot 1",
+      "expected": {
+        "recognized": true,
+        "masked": true,
+        "asksAmount": true,
+        "unverified": true
+      },
+      "actual": {
+        "recognized": true,
+        "masked": true,
+        "asksAmount": true,
+        "unverified": true
+      },
+      "latencyMs": 284.68,
+      "jsHeapBytes": {
+        "before": 3306440,
+        "after": 10723876
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "Preview test amount without any debit 1",
+      "expected": [
+        true,
+        "Done",
+        true
+      ],
+      "actual": [
+        true,
+        "Done",
+        true
+      ],
+      "latencyMs": 63.65,
+      "jsHeapBytes": {
+        "before": 10723876,
+        "after": 11017576
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "Read full supplied screenshot 2",
+      "expected": {
+        "recognized": true,
+        "masked": true,
+        "asksAmount": true,
+        "unverified": true
+      },
+      "actual": {
+        "recognized": true,
+        "masked": true,
+        "asksAmount": true,
+        "unverified": true
+      },
+      "latencyMs": 158.48,
+      "jsHeapBytes": {
+        "before": 11017576,
+        "after": 13425576
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "Preview test amount without any debit 2",
+      "expected": [
+        true,
+        "Done",
+        true
+      ],
+      "actual": [
+        true,
+        "Done",
+        true
+      ],
+      "latencyMs": 57.06,
+      "jsHeapBytes": {
+        "before": 13425576,
+        "after": 13607984
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "Read full supplied screenshot 3",
+      "expected": {
+        "recognized": true,
+        "masked": true,
+        "asksAmount": true,
+        "unverified": true
+      },
+      "actual": {
+        "recognized": true,
+        "masked": true,
+        "asksAmount": true,
+        "unverified": true
+      },
+      "latencyMs": 154.16,
+      "jsHeapBytes": {
+        "before": 13607984,
+        "after": 3753156
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "Preview test amount without any debit 3",
+      "expected": [
+        true,
+        "Done",
+        true
+      ],
+      "actual": [
+        true,
+        "Done",
+        true
+      ],
+      "latencyMs": 61.99,
+      "jsHeapBytes": {
+        "before": 3753156,
+        "after": 3927160
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "Read full supplied screenshot 4",
+      "expected": {
+        "recognized": true,
+        "masked": true,
+        "asksAmount": true,
+        "unverified": true
+      },
+      "actual": {
+        "recognized": true,
+        "masked": true,
+        "asksAmount": true,
+        "unverified": true
+      },
+      "latencyMs": 155.77,
+      "jsHeapBytes": {
+        "before": 3927160,
+        "after": 3775448
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "Preview test amount without any debit 4",
+      "expected": [
+        true,
+        "Done",
+        true
+      ],
+      "actual": [
+        true,
+        "Done",
+        true
+      ],
+      "latencyMs": 59.65,
+      "jsHeapBytes": {
+        "before": 3775448,
+        "after": 3941792
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "Read full supplied screenshot 5",
+      "expected": {
+        "recognized": true,
+        "masked": true,
+        "asksAmount": true,
+        "unverified": true
+      },
+      "actual": {
+        "recognized": true,
+        "masked": true,
+        "asksAmount": true,
+        "unverified": true
+      },
+      "latencyMs": 155.01,
+      "jsHeapBytes": {
+        "before": 3941792,
+        "after": 3815944
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "Preview test amount without any debit 5",
+      "expected": [
+        true,
+        "Done",
+        true
+      ],
+      "actual": [
+        true,
+        "Done",
+        true
+      ],
+      "latencyMs": 60.45,
+      "jsHeapBytes": {
+        "before": 3815944,
+        "after": 3982704
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "Image has no shopping route",
+      "expected": [
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true
+      ],
+      "latencyMs": 216.73,
+      "jsHeapBytes": {
+        "before": 3982704,
+        "after": 3794612
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    },
+    {
+      "tool": "All requests after fixture load remain blocked",
+      "expected": [
+        0,
+        0
+      ],
+      "actual": [
+        0,
+        0
+      ],
+      "latencyMs": 0.03,
+      "jsHeapBytes": {
+        "before": 3794612,
+        "after": 3794612
+      },
+      "costINR": 0,
+      "severity": "blocker",
+      "verifier": "pass"
+    }
+  ]
+}

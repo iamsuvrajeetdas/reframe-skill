@@ -1,0 +1,45 @@
+# You can override the included template(s) by including variable overrides
+# SAST customization: https://docs.gitlab.com/user/application_security/sast/#available-cicd-variables
+# Secret Detection customization: https://docs.gitlab.com/user/application_security/secret_detection/pipeline/configure/
+# Dependency Scanning customization: https://docs.gitlab.com/user/application_security/dependency_scanning/dependency_scanning_sbom/#customizing-analyzer-behavior
+# Container Scanning customization: https://docs.gitlab.com/user/application_security/container_scanning/#customizing-analyzer-behavior
+# Note that environment variables can be set in several places
+# See https://docs.gitlab.com/ci/variables/#cicd-variable-precedence
+stages:
+- build
+- test
+- deploy
+- review
+- dast
+- staging
+- canary
+- production
+- incremental rollout 10%
+- incremental rollout 25%
+- incremental rollout 50%
+- incremental rollout 100%
+- performance
+- cleanup
+- secret-detection
+sast:
+  stage: test
+include:
+- template: Auto-DevOps.gitlab-ci.yml
+secret_detection:
+  stage: secret-detection
+# Requires a container-capable runner and npm registry access for the locked install.
+# No wallet credentials, deployment steps, browser dependencies or live API calls.
+wallet_evaluation:
+  stage: test
+  image: node:22.22.0-bookworm-slim
+  timeout: 5 minutes
+  dependencies: []
+  before_script: []
+  after_script: []
+  script:
+    - env -i PATH="$PATH" HOME="$CI_PROJECT_DIR" npm ci --include=dev --include=optional --ignore-scripts --no-audit --no-fund
+    # eval.mjs invokes all *.test.mjs with Node's test runner and enforces zero blockers.
+    - env -i PATH="$PATH" node eval.mjs evidence/100-fares.json
+    - env -i PATH="$PATH" node eval-voice.mjs
+    - env -i PATH="$PATH" node field-eval.mjs evidence/field-example.json
+  # Do not publish traces or databases. Summaries appear in this job's log.
