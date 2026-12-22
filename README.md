@@ -9,7 +9,7 @@ The prototype runs in a browser with test credits and sample shops. It can read 
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
   S[Say Send money] --> Q[Scan UPI QR code]
   Q --> A{Amount in the QR?}
   A -- yes --> R[Wallet reads payee and amount back]
